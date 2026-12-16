@@ -52,6 +52,16 @@ In Russia il **вы** dura più a lungo che in Italia: i colleghi possono darsi 
 > Scrivi «cortesia» → ве́жливость
 ~ Дава́йте перейдём на «ты»! = Passiamo al tu!
 
+### Traduci
+Мы с ним уже́ перешли́ на «ты». = Io e lui siamo già passati al tu.
+Он о́чень ве́жливый ма́льчик. = È un bambino molto educato.
+Он был о́чень груб. = È stato molto sgarbato.
+К кому́ мне обраща́ться? = A chi devo rivolgermi?
+Не говори́ с незнако́мыми людьми́. = Non parlare con gli sconosciuti.
+Ве́жливость — э́то ва́жно. = La cortesia è importante.
+Мы с нача́льником на «ты». = Io e il capo ci diamo del tu.
+Как к вам обраща́ться? = Come devo chiamarla?
+
 ## Giorno 303 | Il russo dei documenti
 obiettivo: Compilare un modulo e capire il russo burocratico.
 breve: **анке́та** (questionario, modulo), **заявле́ние** (domanda scritta), **запо́лнить** (compilare), **по́дпись** (firma).
@@ -114,6 +124,16 @@ Comincia con **Прошу́…** (chiedo):
 > Scrivi «firma» → по́дпись
 ~ Запо́лните, пожа́луйста, анке́ту. = Compili il modulo, per favore.
 
+### Traduci
+Я запо́лнил анке́ту. | Я запо́лнила анке́ту. = Ho compilato il modulo.
+Где ва́ша по́дпись? = Dov'è la sua firma?
+Како́е у вас семе́йное положе́ние? = Qual è il suo stato civile?
+Мне нужна́ спра́вка от врача́. = Mi serve un certificato medico.
+Нужна́ печа́ть. = Serve il timbro.
+Я написа́л заявле́ние. | Я написа́ла заявле́ние. = Ho scritto la domanda.
+Он получи́л гражда́нство. = Ha ottenuto la cittadinanza.
+Запо́лните заявле́ние ру́чкой. = Compili la domanda a penna.
+
 ## Giorno 304 | Chiedere con gentilezza
 obiettivo: Fare richieste cortesi a sconosciuti e in ufficio.
 breve: **Не могли́ бы вы…?** = Potrebbe…? **Вы не подска́жете…?** = Mi saprebbe dire…?
@@ -169,6 +189,16 @@ breve: **У меня́ к вам про́сьба.** = Ho un favore da chiederle
 ? La richiesta più cortese è… {Не могли́ бы вы…? | Да́йте! | Хочу́…}
 > Scrivi «Sia gentile…» → Бу́дьте добры́
 ~ Извини́те за беспоко́йство. = Scusi il disturbo.
+
+### Traduci
+Не могли́ бы вы закры́ть окно́? = Potrebbe chiudere la finestra?
+Вы не подска́жете, где метро́? = Mi saprebbe dire dov'è la metro?
+Бу́дьте добры́, счёт. = Il conto, per cortesia.
+Я попроси́л дру́га позвони́ть. | Я попроси́ла дру́га позвони́ть. = Ho chiesto a un amico di chiamare.
+Мы вам о́чень благода́рны. = Le siamo molto grati.
+Прости́те за беспоко́йство. = Mi scusi il disturbo.
+Кака́я у тебя́ про́сьба? = Che favore mi chiedi?
+Подскажи́те, пожа́луйста, кото́рый час. = Mi sa dire che ore sono, per favore?
 
 ## Giorno 305 | Lamentarsi e scusarsi
 obiettivo: Fare un reclamo e chiedere scusa.
@@ -228,6 +258,16 @@ breve: Rispondere a una scusa: **Ничего́ стра́шного.** (Niente 
 > Scrivi «reclamo» → жа́лоба
 ~ Не беспоко́йтесь, всё в поря́дке. = Non si preoccupi, va tutto bene.
 
+### Traduci
+На что вы жа́луетесь? = Che disturbi ha?
+Я хочу́ написа́ть жа́лобу. = Voglio scrivere un reclamo.
+Извини́сь пе́ред сестро́й! = Chiedi scusa a tua sorella!
+Э́то не моя́ вина́. = Non è colpa mia.
+Я не винова́т! | Я не винова́та! = Non è colpa mia!
+Не беспоко́йтесь, я позвоню́. = Non si preoccupi, chiamerò.
+— Я опозда́л. — Быва́ет! = — Sono in ritardo. — Capita!
+Он попроси́л проще́ния. = Ha chiesto perdono.
+
 ## Giorno 306 | Errori tipici degli italiani
 obiettivo: Evitare gli errori che fanno quasi tutti gli italiani.
 breve: «Ho una macchina» non è **Я име́ю маши́ну** ma **У меня́ есть маши́на**. «Ho 30 anni» = **Мне три́дцать лет**.
@@ -285,6 +325,16 @@ breve: «Fare una domanda» = **зада́ть вопро́с** (non «спро�
 > Correggi: «Я помога́ю его́» → Я помога́ю ему́
 ~ Я хочу́, что́бы ты пришёл. = Voglio che tu venga.
 
+### Traduci
+Я хочу́ зада́ть вам вопро́с. = Vorrei farle una domanda.
+Я принима́ю душ ка́ждое у́тро. = Faccio la doccia ogni mattina.
+Я по оши́бке взял твой телефо́н. | Я по оши́бке взяла́ твой телефо́н. = Ho preso il tuo telefono per sbaglio.
+Ты всё сде́лал пра́вильно. | Ты всё сде́лала пра́вильно. = Hai fatto tutto correttamente.
+Ты непра́вильно пи́шешь э́то сло́во. = Scrivi questa parola in modo sbagliato.
+Э́то типи́чная оши́бка. = È un errore tipico.
+Как пра́вильно сказа́ть? = Come si dice correttamente?
+Пра́вильно ли я по́нял? | Пра́вильно ли я поняла́? = Ho capito bene?
+
 ## Giorno 307 | Prestiti: dal mondo al russo e ritorno
 obiettivo: Riconoscere le parole straniere nel russo di oggi.
 breve: Dall'inglese: **ме́неджер, о́фис, дедла́йн, уике́нд, бло́гер**. Diventano verbi russi: **гу́глить** (cercare su Google), **ла́йкать**.
@@ -338,6 +388,16 @@ E i verbi prendono i suffissi russi:
 > Scrivi «contabile» → бухга́лтер
 ~ Что ты де́лаешь на уике́нд? = Che cosa fai nel weekend?
 
+### Traduci
+Каки́е пла́ны на уике́нд? = Che programmi hai per il weekend?
+Дедла́йн за́втра! = La scadenza è domani!
+Я всё вре́мя гу́глю слова́. = Cerco sempre le parole su Google.
+Мой брат — бухга́лтер. = Mio fratello è contabile.
+Кто за рулём? = Chi è al volante?
+Како́й флаг у Росси́и? = Che bandiera ha la Russia?
+Ме́неджер отве́тил на моё письмо́. = Il manager ha risposto alla mia email.
+Я не люблю́ сиде́ть за рулём. = Non mi piace guidare.
+
 ## Giorno 308 | Ripasso e test del modulo 11
 obiettivo: Leggere un testo sulla cortesia russa e fare il test del modulo.
 
@@ -358,3 +418,11 @@ obiettivo: Leggere un testo sulla cortesia russa e fare il test del modulo.
 ? Come ci si rivolge a un capo? {con il «вы» e nome e patronimico | con il «ты» | solo con il cognome}
 ? Che cosa si chiede sull'autobus prima della fermata? {«Scusi, scende?» | «Che ore sono?» | «Posso sedermi?»}
 ? Dove sta, secondo Marco, la cortesia russa? {nei fatti | nel sorriso | nelle parole}
+
+### Traduci
+Ничего́ себе́! Ты же отли́чно говори́шь по-ру́сски! = Però! Ma tu parli benissimo russo!
+Кста́ти, ты не забы́л запо́лнить анке́ту? = A proposito, non hai dimenticato di compilare il modulo?
+Че́стно говоря́, мне всё равно́. = A dire il vero, per me è uguale.
+Не беспоко́йтесь, э́то не ва́ша вина́. = Non si preoccupi, non è colpa sua.
+Он по оши́бке позвони́л не тому́ челове́ку. = Per sbaglio ha chiamato la persona sbagliata.
+Бу́дьте добры́, покажи́те мне э́тот кошелёк. = Sia gentile, mi mostri questo portafoglio.

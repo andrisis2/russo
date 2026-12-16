@@ -70,7 +70,7 @@ _PRIMA = re.compile(r"([А-Яа-яЁё́]+) $")
 def dopo_proclitico(testo, start):
     """Vero se la parola che comincia in «start» segue un monosillabo accentato
     (не́ был, за́ городом, на́ дом): in quel caso è atona e non va accentata."""
-    m = _PRIMA.search(testo[max(0, start - 8):start])
+    m = _PRIMA.search(testo[max(0, start - 40):start])
     return bool(m) and ACC in m.group(1) and n_vocali(m.group(1)) == 1
 
 def hash36(s):
