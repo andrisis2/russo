@@ -65,6 +65,14 @@ Come in italiano, decina + unità: **два́дцать оди́н** (21), **т�
 > 40 in russo → со́рок
 vedi: numeri
 
+### Traduci
+Мой но́мер: два, два́дцать, со́рок, девяно́сто. = Il mio numero: due, venti, quaranta, novanta.
+Наш но́мер в гости́нице — сто двена́дцать. = La nostra camera in albergo è la centododici.
+Где но́мер со́рок оди́н? — Вот он. = Dov'è il numero quarantuno? — Eccolo.
+Э́то но́мер пятна́дцать и́ли пятьдеся́т? = È il numero quindici o cinquanta?
+На́ша кварти́ра — но́мер три́дцать де́вять. = Il nostro appartamento è il numero trentanove.
+Девяно́сто во́семь, девяно́сто де́вять, сто! = Novantotto, novantanove, cento!
+
 ## Giorno 37 | Che ore sono?
 obiettivo: Chiedere e dire l'ora.
 breve: **Ско́лько сейча́с вре́мени?** / **Кото́рый час?** — Che ore sono?
@@ -127,6 +135,15 @@ Per i minuti è lo stesso: **одна́ мину́та**, **две мину́т�
 ? «по́лночь» vuol dire… {mezzanotte | mezzogiorno | notte fonda}
 > Che ore sono? (in russo) → ско́лько вре́мени / ско́лько сейча́с вре́мени / кото́рый час
 vedi: numeri
+
+### Traduci
+Ско́лько вре́мени? — Ро́вно два часа́. = Che ore sono? — Le due in punto. // Два, три, четы́ре часа́; пять часо́в.
+Сейча́с час два́дцать. = Adesso è l'una e venti.
+Уро́к в три часа́. = La lezione è alle tre.
+Сейча́с по́лночь, а ты не до́ма! = È mezzanotte e tu non sei a casa!
+Конце́рт в во́семь часо́в. = Il concerto è alle otto.
+Сейча́с де́сять часо́в пятна́дцать мину́т. = Adesso sono le dieci e quindici.
+В по́лдень мы в кафе́. = A mezzogiorno siamo al bar.
 
 ## Giorno 38 | I giorni della settimana
 obiettivo: Dire i giorni della settimana e quando fai qualcosa.
@@ -199,6 +216,15 @@ I maschili e il neutro non cambiano; i femminili in **-а** fanno **-у**. E dav
 > Scrivi «ieri» in russo → вчера́
 ~ В суббо́ту и в воскресе́нье мы отдыха́ем. = Sabato e domenica ci riposiamo.
 
+### Traduci
+В понеде́льник я рабо́таю, а во вто́рник отдыха́ю. = Il lunedì lavoro e il martedì mi riposo.
+За́втра суббо́та! = Domani è sabato!
+В сре́ду я до́ма, а в четве́рг на рабо́те. = Il mercoledì sono a casa e il giovedì al lavoro.
+Сего́дня четве́рг и́ли пя́тница? = Oggi è giovedì o venerdì?
+В воскресе́нье мы всегда́ до́ма. = La domenica siamo sempre a casa.
+В пя́тницу конце́рт? — Нет, в суббо́ту. = Il concerto è venerdì? — No, sabato.
+Я рабо́таю в понеде́льник, в сре́ду и в пя́тницу. = Lavoro il lunedì, il mercoledì e il venerdì.
+
 ## Giorno 39 | Mattina, pomeriggio, sera
 obiettivo: Dire in che momento del giorno succede qualcosa.
 breve: у́тром (di mattina), днём (di pomeriggio), ве́чером (di sera), но́чью (di notte).
@@ -258,6 +284,16 @@ Queste forme in **-ом/-ём/-ью** rispondono a **когда́?** (quando?). 
 ? Di notte: {но́чью | ночь | ночно́й}
 > Scrivi «di sera» in russo → ве́чером
 ~ Снача́ла я рабо́таю, пото́м отдыха́ю. = Prima lavoro, poi mi riposo.
+
+### Traduci
+У́тром я чита́ю журна́л, а ве́чером смотрю́ телеви́зор. = La mattina leggo una rivista e la sera guardo la televisione.
+Днём па́па на рабо́те. = Di giorno il papà è al lavoro.
+Снача́ла я де́лаю уро́ки, а пото́м смотрю́ телеви́зор. = Prima faccio i compiti e poi guardo la televisione. // Де́лать уро́ки: fare i compiti.
+Но́чью ко́шка всегда́ на крова́ти. = Di notte la gatta è sempre sul letto.
+В выходны́е мы отдыха́ем на мо́ре. = Nel fine settimana ci riposiamo al mare.
+Ты рабо́таешь ра́но у́тром? = Lavori la mattina presto?
+Он всегда́ рабо́тает по́здно ве́чером. = Lavora sempre la sera tardi.
+Снача́ла уро́к, а пото́м музе́й. = Prima la lezione e poi il museo.
 
 ## Giorno 40 | La mia giornata
 obiettivo: Raccontare una giornata tipo.
@@ -326,6 +362,16 @@ I tre verbi sono regolari, come **чита́ть**: **я за́втракаю, �
 ? Ты ещё ___ ? = Dormi ancora? {спишь | спит | сплю}
 ~ Я встаю́ в семь часо́в. = Mi alzo alle sette.
 
+### Traduci
+Я встаю́ ра́но, в шесть часо́в. = Mi alzo presto, alle sei.
+Где вы обе́даете? — В кафе́, в це́нтре. = Dove pranzate? — Al bar, in centro.
+Де́ти спят, а мы у́жинаем. = I bambini dormono e noi ceniamo.
+В воскресе́нье мы гуля́ем в па́рке. = La domenica passeggiamo nel parco.
+Ты за́втракаешь до́ма? = Fai colazione a casa?
+В суббо́ту я встаю́ по́здно. = Il sabato mi alzo tardi.
+У́жин в во́семь часо́в. = La cena è alle otto.
+В пя́тницу мы у́жинаем в рестора́не. = Il venerdì ceniamo al ristorante.
+
 ## Giorno 41 | Ho un fratello: у меня есть
 obiettivo: Dire che cosa hai (e chiedere agli altri).
 breve: «Avere» si dice **у меня́ есть** (alla lettera «presso di me c'è»).
@@ -389,6 +435,17 @@ La cosa posseduta resta al **nominativo** (la forma del dizionario).
 > Scrivi «io ho» in russo → у меня́ есть
 ~ У меня́ есть иде́я! = Ho un'idea!
 
+### Traduci
+У меня́ есть сестра́, а у него́ есть брат. = Io ho una sorella e lui ha un fratello.
+У тебя́ есть вопро́с? — Да, есть. = Hai una domanda? — Sì.
+У нас есть иде́я! = Abbiamo un'idea!
+У него́ есть маши́на? — Нет. = Lui ha la macchina? — No.
+У вас есть де́ньги? = Avete dei soldi?
+Сего́дня пра́здник! = Oggi è festa!
+У неё есть соба́ка и ко́шка. = Lei ha un cane e una gatta.
+У меня́ пробле́ма. = Ho un problema.
+Э́то хоро́ший вопро́с! = È una bella domanda!
+
 ## Giorno 42 | Ripasso della settimana
 obiettivo: Leggere il racconto di una giornata.
 
@@ -410,3 +467,11 @@ obiettivo: Leggere il racconto di una giornata.
 ? Dove pranza? {al bar | a casa | in ufficio}
 ? Chi è Šarik? {il suo cane | suo fratello | un collega}
 ? Che cosa fa nel fine settimana? {si alza tardi | lavora | si alza alle sei}
+
+### Traduci
+В суббо́ту я встаю́ в де́вять часо́в. = Il sabato mi alzo alle nove.
+У тебя́ есть вре́мя в сре́ду ве́чером? = Hai tempo mercoledì sera?
+Ско́лько вре́мени? — Ро́вно по́лдень. = Che ore sono? — Mezzogiorno in punto.
+Снача́ла мы гуля́ем, пото́м обе́даем в рестора́не. = Prima passeggiamo, poi pranziamo al ristorante.
+У нас есть иде́я: в воскресе́нье — музе́й! = Abbiamo un'idea: domenica, il museo!
+За́втра понеде́льник: я встаю́ ра́но. = Domani è lunedì: mi alzo presto.

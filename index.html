@@ -1598,6 +1598,54 @@
   .gd-title{margin:0;font-size:24px;font-weight:800;letter-spacing:-.5px;line-height:1.2}
   .gd-obj{margin:0;font-size:14.5px;color:var(--text2);line-height:1.5}
   .gd-stato{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+  .gd-avanti{margin:4px 0 0;display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--text2);background:var(--accent2-soft);border-radius:12px;padding:8px 11px}
+  .gd-avanti .i{width:16px;height:16px;flex:0 0 auto;margin-top:1px;color:var(--accent2)}
+
+  /* Traduci tu: frasi da dire in russo */
+  .tile[data-mode="traduci"]{--tc:#6b5bd6} .tile[data-mode="traduci"] .ico{background:linear-gradient(135deg,#9a8cff,#5a48d0)}
+  .tr-card{gap:10px}
+  .tr-card .big-it{line-height:1.25}
+  .tr-da{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+  .tr-card>.btn.sm{flex:0 0 auto;min-height:38px;margin-top:2px}
+  .tr-aiuti{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:2px;animation:rise .2s ease both}
+  .tr-w{display:flex;flex-direction:column;align-items:center;gap:1px;border:1px solid var(--line);background:var(--card2);color:var(--text);border-radius:12px;padding:6px 10px;font:inherit;line-height:1.2;cursor:pointer}
+  .tr-w b{font-size:15px}
+  .tr-w small{font-size:11px;color:var(--muted);font-weight:600}
+  .tr-w:active{transform:scale(.97)}
+  .tr-azioni{display:flex;flex-direction:column;gap:10px}
+  .tr-sol{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:16px;padding:13px 15px;box-shadow:var(--shadow-sm);animation:rise .2s ease both}
+  .tr-sol.esatta{border-left-color:var(--good)}
+  .tr-sol .lab{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--accent2)}
+  .tr-sol.esatta .lab{color:var(--good)}
+  .tr-sol .ru{font-size:21px;font-weight:700;margin-top:4px;line-height:1.4;cursor:pointer}
+  .tr-sol .ru .ok{color:var(--good)} .tr-sol .ru .no{color:var(--bad);text-decoration:underline wavy;text-decoration-thickness:1px;text-underline-offset:3px}
+  .tr-tu{font-size:13px;color:var(--muted);margin-bottom:6px;line-height:1.4}
+  .tr-alt{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line2)}
+  .tr-alt .lab{font-size:11px}
+  .tr-alt .ru2{font-size:16px;font-weight:600;margin-top:3px;line-height:1.4;cursor:pointer;color:var(--text2)}
+  .tr-voti{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:11px 11px 12px;box-shadow:var(--shadow-sm);animation:rise .2s ease both}
+  .tr-voti-q{font-size:13px;font-weight:700;color:var(--muted);text-align:center}
+  .tr-voti .row .btn{min-height:54px;padding:10px 8px;font-size:14.5px}
+  .tr-voti .btn.quasi{background:var(--gold-soft);border-color:transparent;color:var(--warn);box-shadow:none}
+  .tr-voti .btn.sugg{box-shadow:0 0 0 2px currentColor}
+  input.winput.tr-input{margin-top:0;height:56px;font-size:19px;letter-spacing:0;text-align:left;padding:0 14px}
+  .tr-voti .row .btn{min-width:0;padding:10px 6px;gap:6px}
+  @media (max-width:440px){ .tr-voti .kbd-hint{display:none!important} }
+  .tr-lim{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+  .tr-lim-k{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:center}
+  .tr-step{display:grid;grid-template-columns:52px 1fr 52px;align-items:center;gap:8px}
+  .tr-step .btn{min-height:46px;padding:0;font-size:22px}
+  .tr-step .btn:disabled{opacity:.35}
+  .tr-step-n{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+  .tr-step-n b{font-size:30px;font-weight:800;letter-spacing:-.5px;line-height:1.1}
+  .tr-step-n span{font-size:13px;color:var(--text2);line-height:1.3}
+  .tr-lim .textbtn{align-self:center;margin-top:4px}
+  .tr-lim-nota{align-self:center;display:flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:var(--good);margin-top:4px}
+  .tr-lim-nota .i{width:14px;height:14px;stroke-width:3}
+  .tr-opz{display:flex;flex-direction:column;gap:8px}
+  .tr-opz-k{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .tr-opz .seg button .i{width:15px;height:15px;vertical-align:-2px}
+  .tr-sett .gd-row .pill{flex:0 0 auto}
   .gd-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;width:100%;margin-top:4px}
   .gd-nav .btn{min-height:46px;font-size:14px;padding:8px 12px}
   .gd-nav .btn .i{width:17px;height:17px}
@@ -2875,6 +2923,8 @@ function renderHome(){
   const top = $(`<div class="home-top list" style="gap:12px"></div>`);
   if(CORSO){
     top.appendChild(makeCorsoHero());
+    const tr = makeTraduciTile();
+    if(tr) top.appendChild(tr);
     top.appendChild(makeAllenamentoTile());
   } else {
     top.appendChild(makeDailyHero());
@@ -3063,6 +3113,7 @@ function start(mode){
     if(mode==="frasi") return runFrasiHub();
     if(mode==="giochi") return runGiochi();
     if(mode==="corso") return runCorso();
+    if(mode==="traduci") return runTraduci();
   }, mode);
 }
 
@@ -6555,7 +6606,7 @@ function updExtra(fn){
 const contaExtra = (campo, ok) => { if(ok) updExtra(s=>{ s[campo] = (s[campo]||0) + 1; }); };
 
 // Le sezioni nuove hanno l'etichetta «Nuovo» in home finché non si aprono.
-const NUOVE_SEZIONI = ["dialoghi","frasario","compose","numeri","percorso","letture","cultura","palestra","lampo"];
+const NUOVE_SEZIONI = ["dialoghi","frasario","compose","numeri","percorso","letture","cultura","palestra","lampo","traduci"];
 function sezioniViste(){ try{ return JSON.parse(localStorage.getItem("russo_sezioni_viste")||"[]"); }catch(e){ return []; } }
 function segnaSezioneVista(mode){
   if(!NUOVE_SEZIONI.includes(mode)) return;
@@ -7656,6 +7707,8 @@ function voceDaId(id){
   if(f) return {ru:f.ru, it:f.it, fonte:'Frasi'};
   const e = esesStore().frasi.find(x=>x.id===id);
   if(e) return {ru:e.ru, it:e.it, fonte:'Le mie frasi'};
+  const t = CORSO && CORSO.traduci && CORSO.traduci[id];
+  if(t) return {ru:senzaAccento(t.ru), it:t.it, fonte:'Traduci tu'};
   return null;
 }
 
@@ -8604,9 +8657,10 @@ const giorniModulo = m => { const out = []; for(let s=(m-1)*4+1; s<=m*4; s++) ou
 // Indici e innesto nel resto dell'app: le parole del corso entrano nel
 // Vocabolario, in «Spiega», nelle flashcard; le frasi negli esempi.
 function integraCorso(db, c){
-  c.byG = {}; c.parole = {}; c.frasi = {}; c.esercizi = {}; c.domande = {};
+  c.byG = {}; c.parole = {}; c.frasi = {}; c.esercizi = {}; c.domande = {}; c.traduci = {};
   c.giorni.forEach(d=>{
     c.byG[d.g] = d;
+    (d.traduci||[]).forEach(t=>{ if(!c.traduci[t.id]) c.traduci[t.id] = Object.assign({g:d.g}, t); });
     (d.parole||[]).forEach(p=>{ if(!c.parole[p.id]) c.parole[p.id] = Object.assign({g:d.g}, p); });
     (d.frasi||[]).forEach(f=>{ if(!c.frasi[f.id]) c.frasi[f.id] = Object.assign({g:d.g}, f); });
     (d.esercizi||[]).forEach(e=>{ c.esercizi[e.id] = Object.assign({g:d.g}, e); });
@@ -8614,6 +8668,7 @@ function integraCorso(db, c){
   });
   c.listaParole = Object.values(c.parole).sort((a,b)=>a.g-b.g);
   c.listaFrasi = Object.values(c.frasi).sort((a,b)=>a.g-b.g);
+  c.listaTraduci = Object.values(c.traduci).sort((a,b)=>a.g-b.g);
   const voci = new Map((db.voci||[]).map(v=>[v.id, v]));
   c.listaParole.forEach(p=>{
     const v = voci.get(p.id);
@@ -8629,9 +8684,9 @@ function integraCorso(db, c){
     db.frasi.push({id:f.id, ru:senzaAccento(f.ru), acc:f.ru, it:f.it, tag:['corso'], corso:f.g});
   });
   CORSO = c;
-  // le sessioni di ripasso dei giorni passati non servono più
+  // le sessioni di ripasso (e di «Traduci tu») dei giorni passati non servono più
   try{ const s = sessCorso(); let cambiato = false;
-    Object.keys(s).forEach(k=>{ if(k.startsWith('rip:') && k !== 'rip:'+todayStr()){ delete s[k]; cambiato = true; } });
+    Object.keys(s).forEach(k=>{ if((k.startsWith('rip:') && k !== 'rip:'+todayStr()) || (k.startsWith('tr:') && !k.startsWith('tr:'+todayStr()+':'))){ delete s[k]; cambiato = true; } });
     if(cambiato) localStorage.setItem(CORSO_SESS_KEY, JSON.stringify(s));
   }catch(e){}
 }
@@ -8670,17 +8725,20 @@ const PASSI_INFO = {
   riepilogo:['📋', 'Riepilogo della settimana'],
   lettura:  ['📰', 'Lettura'],
   test:     ['🧪', 'Test della settimana'],
+  traduci:  ['🗣️', 'Traduci tu'],
   modulo:   ['🏅', 'Test del modulo'],
   esame:    ['🎓', 'Esame finale'],
 };
 function passiDi(d){
   if(!d) return [];
-  if(d.tipo === 'esame') return [d.lezione ? 'lezione' : null, d.lettura ? 'lettura' : null, 'esame'].filter(Boolean);
+  const trad = (d.traduci||[]).length ? 'traduci' : null;
+  if(d.tipo === 'esame') return [d.lezione ? 'lezione' : null, d.lettura ? 'lettura' : null, 'esame', trad].filter(Boolean);
   if(d.tipo === 'ripasso' || d.tipo === 'test'){
     const p = ['riepilogo'];
     if(d.lettura) p.push('lettura');
     p.push('test');
     if(d.tipo === 'test') p.push('modulo');
+    if(trad) p.push(trad);
     p.push('ripasso');
     return p;
   }
@@ -8689,10 +8747,12 @@ function passiDi(d){
   if((d.parole||[]).length) p.push('parole');
   if((d.frasi||[]).length) p.push('frasi');
   if((d.esercizi||[]).length || (d.parole||[]).length) p.push('esercizi');
+  if(trad) p.push(trad);
   p.push('ripasso');
   return p;
 }
-const passoFacoltativo = p => p === 'ripasso';
+// Facoltativi: non servono per «completare» il giorno
+const passoFacoltativo = p => p === 'ripasso' || p === 'traduci';
 const passiCore = d => passiDi(d).filter(p=>!passoFacoltativo(p));
 const passiFattiG = g => new Set(((infoG(g)||{}).p)||[]);
 function prossimoPasso(g, dopo){
@@ -8773,6 +8833,14 @@ function giornoCorrente(){
   if(!CORSO) return null;
   const s = corsoStato();
   if(!s.cur) return null;
+  // un giorno lontano aperto per sbaglio: si torna a dove si era arrivati
+  const rientro = giornoFuoriStrada(s);
+  if(rientro){
+    const da = s.cur;
+    updCorso(x=>{ x.saltoCorretto = {da, a:rientro, il:todayStr()}; x.cur = rientro; });
+    s.cur = rientro;
+    setTimeout(()=>toast(`🧭 Il corso riprende dal <b>giorno ${rientro}</b>, l'ultimo a cui eri arrivato`), 600);
+  }
   let g = Math.max(1, Math.min(365, s.cur));
   const i = s.g[g];
   const quando = i && (i.f || i.n);
@@ -8782,7 +8850,45 @@ function giornoCorrente(){
   }
   return g;
 }
-function impostaCorrente(g){ updCorso(s=>{ s.cur = g; s.avviato = s.avviato || todayStr(); }); }
+// Il giorno scelto da te («Riparti da questo giorno», il punto di partenza)
+// resta quello del corso finché non vai avanti tu: si ricorda in «scelto».
+function impostaCorrente(g){ updCorso(s=>{ s.cur = g; s.scelto = g; s.avviato = s.avviato || todayStr(); }); }
+
+// Giorni «toccati»: fatti, segnati come noti o almeno iniziati
+const toccatoIn = (s, g) => { const i = s.g[g]; return !!(i && (i.f || i.n || (i.p && i.p.length))); };
+const SALTO_MAX = 7;          // oltre una settimana di vuoto, due gruppi di giorni sono separati
+// I giorni toccati, a gruppi di giorni vicini. Un gruppo è «solido» se ha almeno
+// un giorno finito facendo i passi, o più di due giorni: non è un tocco per sbaglio.
+function gruppiStudio(s){
+  const gg = Object.keys(s.g).map(Number).filter(k=>k>=1 && k<=365 && toccatoIn(s, k)).sort((a,b)=>a-b);
+  const out = [];
+  gg.forEach(k=>{
+    const ul = out[out.length-1];
+    if(ul && k - ul.fine <= SALTO_MAX){ ul.fine = k; ul.giorni.push(k); }
+    else out.push({inizio:k, fine:k, giorni:[k]});
+  });
+  out.forEach(gr=>{ gr.solido = gr.giorni.length > 2 || gr.giorni.some(k=>s.g[k].f); });
+  return out;
+}
+// Il primo giorno da fare dopo un gruppo (o il suo ultimo giorno, se è a metà)
+function dopoGruppo(s, gr){ let k = gr.fine; while(k <= 365 && fattoIn(s, k)) k++; return Math.min(365, k); }
+// Il giorno del corso è finito lontano, oltre i giorni studiati davvero (un
+// giorno aperto per curiosità o per sbaglio, con le versioni di prima
+// dell'app)? Allora il giorno a cui si era arrivati, altrimenti null.
+// I progressi del giorno lontano restano dove sono.
+function giornoFuoriStrada(s){
+  const c = s.cur;
+  if(!c || s.scelto === c) return null;
+  const gruppi = gruppiStudio(s);
+  const mio = gruppi.find(gr=>gr.inizio <= c && c - gr.fine <= SALTO_MAX);
+  if(mio && mio.solido) return null;
+  const prima = gruppi.filter(gr=>gr !== mio && gr.fine < c && gr.solido && gr.fine >= (s.scelto || 0));
+  if(!prima.length) return null;
+  const k = dopoGruppo(s, prima[prima.length-1]);
+  return k < c ? k : null;
+}
+// Il primo giorno non ancora fatto a partire da g
+function primoDaFare(s, g){ let k = g; while(k <= 365 && fattoIn(s, k)) k++; return Math.min(365, k); }
 
 // Ciò che è già entrato nello studio: le parole dei giorni fatti (o iniziati)
 function introdottiCorso(){
@@ -9174,7 +9280,7 @@ function runSessioneCorso(o){
     sessSet(o.chiave, S);
   }
   const stage = header(o.titolo, {narrow:true});
-  if(!S.items.length){ sessSet(o.chiave, null); return o.fine(stage, 0, 0); }
+  if(!S.items.length){ sessSet(o.chiave, null); return o.fine(stage, 0, 0, []); }
   const bar = progressBar(stage);
   const wrap = $(`<div class="list" style="gap:12px"></div>`); stage.appendChild(wrap);
   let onKey = null;
@@ -9186,7 +9292,7 @@ function runSessioneCorso(o){
     if(S.pos >= S.items.length){
       document.removeEventListener('keydown', keyh);
       sessSet(o.chiave, null);
-      return o.fine(stage, S.ok, S.tot);
+      return o.fine(stage, S.ok, S.tot, S.items);
     }
     bar.style.width = (S.pos/S.items.length*100)+'%'; bar.setNum(S.pos, S.items.length);
     wrap.innerHTML = '';
@@ -9249,7 +9355,7 @@ function fineDiPasso(g, passo, stage, ok, tot, info){
     b.onclick = ()=>sostituisci(()=>runGiorno(g+1));
     btns.appendChild(b);
   }
-  if(info.riprova){ const r = $(`<button class="btn block" type="button">${ic('refresh')} Riprova</button>`); r.onclick = info.riprova; btns.appendChild(r); }
+  if(info.riprova){ const r = $(`<button class="btn block" type="button">${ic('refresh')} </button>`); r.append(info.riprovaLabel || 'Riprova'); r.onclick = info.riprova; btns.appendChild(r); }
   const back = $(`<button class="btn block" type="button">${ic('back')} ${g ? `Torna al giorno ${g}` : 'Indietro'}</button>`);
   back.onclick = goBack;
   btns.appendChild(back);
@@ -9407,14 +9513,22 @@ function apriPasso(g, p){
   if(p === 'frasi') return runFrasiCorso(g);
   if(p === 'esercizi') return runEserciziCorso(g);
   if(p === 'ripasso') return runRipassoCorso(g);
+  if(p === 'traduci') return runTraduciGiorno(g);
   if(p === 'riepilogo') return runRiepilogo(g);
   if(p === 'lettura') return runLetturaCorso(g);
   if(p === 'test' || p === 'modulo' || p === 'esame') return runTestCorso(g, p);
   return runGiorno(g);
 }
 function avviaPassoCorso(g, p){
-  // aprire un giorno più avanti (non ancora fatto) lo rende il giorno corrente
-  updCorso(s=>{ if(!s.cur || (g > s.cur && !fattoIn(s, g))) s.cur = g; s.avviato = s.avviato || todayStr(); });
+  // Il giorno del corso va avanti solo in ordine: al giorno dopo, o al primo
+  // non ancora fatto. Un giorno lontano aperto per curiosità (o toccato per
+  // sbaglio) non diventa il giorno di oggi: per saltare avanti c'è «Riparti
+  // da questo giorno».
+  updCorso(s=>{
+    if(!s.cur) s.cur = g;
+    else if(g > s.cur && !fattoIn(s, g) && g <= Math.max(s.cur + 1, primoDaFare(s, s.cur))) s.cur = g;
+    s.avviato = s.avviato || todayStr();
+  });
   navigateTo(()=>apriPasso(g, p));
 }
 // Dopo un passo senza punteggio (lezione, frasi, riepilogo): dritti al successivo
@@ -9654,6 +9768,7 @@ function descPasso(d, p){
   if(p === 'test') return 'Domande su tutta la settimana';
   if(p === 'modulo') return 'Domande su tutto il modulo (4 settimane)';
   if(p === 'esame') return 'Domande su tutto il corso';
+  if(p === 'traduci') return `${plur((d.traduci||[]).length, 'frase', 'frasi')} da dire in russo, con le parole fin qui`;
   return '';
 }
 const VEDI = {
@@ -9708,6 +9823,12 @@ function runGiorno(g){
   if(info.f) stato.innerHTML = `<span class="pill green">${ic('check')} Fatto il ${fmtData(info.f)}</span>`;
   else if(info.n) stato.innerHTML = `<span class="pill gold">⭐ Segnato come già noto</span>`;
   else stato.innerHTML = `<span class="pill${nf ? ' blue' : ''}">${nf} di ${core.length} passi</span>` + (g === s.cur ? ` <span class="pill red">Oggi</span>` : '');
+  // un giorno più avanti del tuo: si può guardare e fare, ma il corso resta dov'è
+  if(s.cur && g > Math.max(s.cur + 1, primoDaFare(s, s.cur)) && !info.f && !info.n){
+    const av = $(`<p class="gd-avanti">${ic('target')} <span></span></p>`);
+    av.querySelector('span').textContent = `Sei al giorno ${s.cur}: questo è più avanti. Puoi guardarlo e farlo lo stesso, il corso resta al giorno ${s.cur}. Per spostarti qui, in fondo c'è «Riparti da questo giorno».`;
+    head.appendChild(av);
+  }
   attivaRuTap(head);
   stage.appendChild(head);
 
@@ -9793,6 +9914,8 @@ function runCorso(apri){
   rip.querySelector('.d').textContent = n ? `${n > 20 ? 'Più di 20' : n} cose da ripassare adesso` : 'Sei in pari: niente da ripassare adesso';
   rip.onclick = ()=>navigateTo(()=>runRipassoCorso(null));
   stage.appendChild(rip);
+  const tr = makeTraduciTile();
+  if(tr) stage.appendChild(tr);
 
   stage.appendChild($(`<div class="sec-h">Il programma · 13 moduli</div>`));
   const modAperto = apri ? moduloDi(apri) : m;
@@ -9878,7 +10001,7 @@ function scegli(titolo, testo, bottoni){
 
 // ---------- Il primo avvio ----------
 function avviaCorso(g, notiPrima){
-  updCorso(s=>{ s.avviato = s.avviato || todayStr(); s.cur = g; });
+  updCorso(s=>{ s.avviato = s.avviato || todayStr(); s.cur = g; s.scelto = g; });
   if(notiPrima && g > 1){ const prima = []; for(let k=1; k<g; k++) prima.push(k); segnaNoti(prima, true); impostaCorrente(g); }
   // dritti al giorno scelto; «Indietro» riporta alla panoramica del corso
   if(_navStack.length >= 2) sostituisci(()=>runGiorno(g));
@@ -10011,6 +10134,407 @@ function makeCorsoProgressCard(){
     <button class="btn blue block" type="button" style="margin-top:12px">${ic('map')} Apri il corso</button></div>`);
   c.querySelector('button').onclick = ()=>start('corso');
   return c;
+}
+
+// ================= TRADUCI TU =================
+// Frasi da dire in russo partendo dall'italiano, fatte solo con le parole (e
+// la grammatica) dei giorni del corso fino al tuo: nei sorgenti sono la
+// sezione «### Traduci» di ogni giorno (corso/FORMATO.md). Prima la pensi (o
+// la dici ad alta voce, o la scrivi), poi guardi la soluzione e dici tu
+// com'è andata: giusta, quasi o sbagliata. Le sbagliate tornano presto, le
+// giuste sempre più di rado: la stessa ripetizione dilazionata del resto
+// dell'app (id «ct…» in russo_srs_v1).
+const TRAD_KEY = 'russo_traduci_v1';            // {modo:'mente'|'scrivi', n:10}
+function tradSet(){
+  try{ return Object.assign({modo:'mente', n:10}, JSON.parse(localStorage.getItem(TRAD_KEY)||'{}')); }
+  catch(e){ return {modo:'mente', n:10}; }
+}
+function setTrad(k, v){ const s = tradSet(); s[k] = v; try{ localStorage.setItem(TRAD_KEY, JSON.stringify(s)); }catch(e){} }
+// Fin dove arrivano le frasi: il giorno del corso, se le sue parole le hai già
+// viste (o il giorno è fatto); altrimenti il giorno prima.
+function limiteTraduci(){
+  if(!CORSO) return 0;
+  const g = giornoCorrente(); if(!g) return 0;
+  const i = infoG(g) || {}, p = new Set(i.p||[]);
+  return (i.f || i.n || p.has('parole') || p.has('esercizi') || p.has('traduci')) ? g : g - 1;
+}
+const frasiTraduci = lim => (CORSO && CORSO.listaTraduci || []).filter(t=>t.g <= lim);
+const tradVista = id => !!(srs[id] && srs[id].seen);
+function statoTraduci(lim){
+  let nuove = 0, dovute = 0, sapute = 0;
+  const pool = frasiTraduci(lim);
+  pool.forEach(t=>{ if(!tradVista(t.id)) nuove++; else { if(isDue(t.id)) dovute++; if(box(t.id) >= 1) sapute++; } });
+  return {tot:pool.length, nuove, dovute, sapute};
+}
+// Il voto: 2 giusta, 1 quasi (non sale di casella e torna domani), 0 sbagliata
+function gradeTraduci(id, v){
+  if(v !== 1) return grade(id, v === 2);
+  const s = srs[id] || {box:0, seen:0, correct:0};
+  s.box = Math.max(1, (s.box||0) - 1); s.due = Date.now() + DAY_MS;
+  s.seen = (s.seen||0) + 1; s.correct = (s.correct||0) + 1; s.last = Date.now();
+  srs[id] = s; saveSrs();
+  recordActivity(true);
+}
+// Una sessione: prima le frasi da rivedere (non quelle appena fatte), poi le
+// nuove, una dagli ultimi sette giorni e una da quelli prima; se non bastano,
+// quelle viste da più tempo.
+function componiTraduci(lim, n, tipo){
+  const pool = frasiTraduci(lim), ora = Date.now();
+  const appena = t => srs[t.id] && srs[t.id].last && ora - srs[t.id].last < 15*60000;
+  let dov = pool.filter(t=>tradVista(t.id) && isDue(t.id)).sort((a,b)=>dueScore(b.id)-dueScore(a.id));
+  if(dov.filter(t=>!appena(t)).length >= Math.min(n, dov.length) / 2) dov = dov.filter(t=>!appena(t));
+  if(tipo === 'ripasso') return dov.slice(0, n).map(t=>({t:'tr', id:t.id}));
+  const nuove = pool.filter(t=>!tradVista(t.id));
+  const recenti = shuffle(nuove.filter(t=>t.g > lim - 7)), vecchie = shuffle(nuove.filter(t=>t.g <= lim - 7));
+  const scelte = [];
+  const metaDov = tipo === 'nuove' ? 0 : Math.ceil(n/2);
+  dov.slice(0, metaDov).forEach(t=>scelte.push(t));
+  while(scelte.length < n && (recenti.length || vecchie.length)){
+    if(recenti.length) scelte.push(recenti.shift());
+    if(scelte.length < n && vecchie.length) scelte.push(vecchie.shift());
+  }
+  if(tipo !== 'nuove'){
+    dov.slice(metaDov).forEach(t=>{ if(scelte.length < n) scelte.push(t); });
+    if(scelte.length < n){
+      const usate = new Set(scelte.map(t=>t.id));
+      pool.filter(t=>!usate.has(t.id) && !appena(t))
+        .sort((a,b)=>((srs[a.id]||{}).last||0) - ((srs[b.id]||{}).last||0))
+        .slice(0, n - scelte.length).forEach(t=>scelte.push(t));
+    }
+  }
+  return shuffle(scelte).map(t=>({t:'tr', id:t.id}));
+}
+// Confronto parola per parola (accenti, maiuscole, ё/е e punteggiatura non contano):
+// le parole della soluzione che ci sono anche in quello che hai detto o scritto.
+function normTrad(s){ return normYo(senzaAccento(String(s||'')).replace(/\d+/g, n=>' '+numRu(+n)+' ').toLowerCase()).replace(/[^а-я0-9]+/g, ' ').split(' ').filter(Boolean); }
+function confrontaTrad(detto, atteso){
+  const detti = new Set(normTrad(detto));
+  let ok = 0, tot = 0;
+  const html = String(atteso).split(/\s+/).map(w=>{
+    const n = normTrad(w);
+    if(!n.length) return esc(w);
+    tot++;
+    const hit = n.every(x=>detti.has(x));
+    if(hit) ok++;
+    return `<span class="${hit ? 'ok' : 'no'}">${esc(w)}</span>`;
+  }).join(' ');
+  return {html, pct: tot ? Math.round(ok/tot*100) : 0};
+}
+const ugualeTrad = (a, b) => normTrad(a).join(' ') === normTrad(b).join(' ');
+
+// La frase da tradurre, dentro le sessioni del corso
+CORSO_RENDER.tr = function(it, ctx){
+  const t = CORSO.traduci && CORSO.traduci[it.id]; if(!t) return false;
+  const modo = tradSet().modo, giuste = [t.ru, ...(t.alt||[])];
+  ctx.kick.querySelector('span').textContent = '🗣️ Come si dice in russo?';
+  const d = giornoC(t.g);
+  const card = $(`<div class="qcard tr-card"><div class="big-it"></div><div class="tr-da"></div></div>`);
+  const itEl = card.querySelector('.big-it');
+  itEl.textContent = t.it;
+  itEl.style.fontSize = Math.max(19, 27 - Math.max(0, t.it.length-28)*0.22) + 'px';
+  card.querySelector('.tr-da').textContent = `Giorno ${t.g}` + (d ? ` · ${d.titolo}` : '');
+  ctx.wrap.appendChild(card);
+  // aiutino: le parole del corso che servono, in disordine e come nel dizionario
+  const aiuti = (t.w||[]).map(id=>CORSO.parole[id]).filter(Boolean);
+  let aiutoBtn = null;
+  if(aiuti.length){
+    aiutoBtn = $(`<button class="btn soft sm" type="button">${ic('bulb')} Aiutino: le parole</button>`);
+    aiutoBtn.onclick = ()=>{
+      aiutoBtn.remove(); aiutoBtn = null;
+      const box = $(`<div class="tr-aiuti"></div>`);
+      shuffle(aiuti).forEach(p=>{
+        const b = $(`<button class="tr-w" type="button"><b lang="ru"></b><small></small></button>`);
+        b.querySelector('b').textContent = p.ru; b.querySelector('small').textContent = p.it;
+        b.onclick = ()=>speak(p.ru);
+        box.appendChild(b);
+      });
+      card.appendChild(box);
+    };
+    card.appendChild(aiutoBtn);
+  }
+  let finito = false, rec = null;
+  const ferma = ()=>{ if(rec){ try{ rec.abort(); }catch(_){} rec = null; } };
+  const vota = v=>{
+    if(finito) return; finito = true;
+    ferma();
+    it.v = v;
+    gradeTraduci(t.id, v);
+    haptic(v > 0);
+    ctx.fatto(v > 0 ? 1 : 0, 1);
+  };
+  // la soluzione; con «detto» (a voce o scritto) le parole giuste in verde.
+  // Restituisce quanto ci si avvicina (%) alla traduzione più simile.
+  const mostra = (detto, esatta)=>{
+    if(aiutoBtn){ aiutoBtn.remove(); aiutoBtn = null; }
+    const sol = $(`<div class="tr-sol"><div class="lab">In russo</div><div class="ru" lang="ru" role="button" tabindex="0" title="Ascolta"></div></div>`);
+    const ruEl = sol.querySelector('.ru');
+    let pct = null;
+    if(detto && detto.trim()){
+      const best = giuste.map(r=>[r, confrontaTrad(detto, r)]).sort((a,b)=>b[1].pct-a[1].pct)[0];
+      pct = esatta ? 100 : best[1].pct;
+      ruEl.innerHTML = confrontaTrad(detto, t.ru).html;
+      if(modo !== 'scrivi'){   // scrivendo, quello che hai scritto è già nel campo qui sopra
+        const tu = $(`<div class="tr-tu"></div>`);
+        tu.textContent = `Ho sentito: «${detto.trim()}»`;
+        sol.insertBefore(tu, sol.firstChild);
+      }
+      if(esatta) sol.querySelector('.lab').textContent = '✓ Perfetto!';
+    } else ruEl.textContent = t.ru;
+    sol.classList.toggle('esatta', !!esatta);
+    ruEl.onclick = ()=>speak(t.ru);
+    if((t.alt||[]).length){
+      const a = $(`<div class="tr-alt"><div class="lab">Va bene anche</div></div>`);
+      t.alt.forEach(x=>{ const r = $(`<div class="ru2" lang="ru"></div>`); r.textContent = x; r.onclick = ()=>speak(x); a.appendChild(r); });
+      sol.appendChild(a);
+    }
+    ctx.wrap.appendChild(sol);
+    if(t.nota){ const n = $(`<div class="nota-box">💡<div></div></div>`); n.querySelector('div').textContent = t.nota; ctx.wrap.appendChild(n); }
+    ctx.wrap.appendChild(azioniTesto(senzaAccento(t.ru), t.it));
+    speak(t.ru);
+    return pct;
+  };
+  // «Com'è andata?»: decidi tu (in russo spesso si può dire in più modi)
+  const voti = suggerito=>{
+    const box = $(`<div class="tr-voti"><div class="tr-voti-q">Com'è andata?</div><div class="row"></div></div>`);
+    const row = box.querySelector('.row');
+    [[0, 'Sbagliata', 'bad', 'x'], [1, 'Quasi', 'quasi', 'rotate'], [2, 'Giusta', 'good', 'check']].forEach(([v, lab, cls, icona])=>{
+      const b = $(`<button class="btn ${cls}" type="button">${ic(icona)} ${lab}<span class="kbd-hint">${v+1}</span></button>`);
+      if(suggerito === v) b.classList.add('sugg');
+      b.onclick = ()=>{ box.remove(); vota(v); };
+      row.appendChild(b);
+    });
+    ctx.wrap.appendChild(box);
+    ctx.keys(e=>{ const k = parseInt(e.key, 10); if(k>=1 && k<=3){ e.preventDefault(); row.children[k-1].click(); } });
+  };
+  const suggerimento = pct => pct === null ? undefined : pct >= 90 ? 2 : pct >= 60 ? 1 : 0;
+
+  if(modo === 'scrivi'){
+    const inp = $(`<input class="winput tr-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" lang="ru" aria-label="La frase in russo">`);
+    ctx.wrap.appendChild(inp);
+    let chiuso = false;
+    const ctl = campoCirillico(inp, ()=>inp.classList.remove('ok','ko'), ()=>chiuso);
+    inp.after(ctl.prev); ctx.wrap.appendChild(ctl.box);
+    const row = $(`<div class="row"></div>`);
+    const nonso = $(`<button class="btn" type="button" style="flex:0 0 auto">Non la so</button>`);
+    const check = $(`<button class="btn primary" type="button">${ic('check')} Verifica</button>`);
+    row.append(nonso, check); ctx.wrap.appendChild(row);
+    ctl.tieni(nonso); ctl.tieni(check);
+    check.onclick = ()=>{
+      if(chiuso) return;
+      const scritto = ctl.testo();
+      if(!scritto.trim()) return;
+      chiuso = true; ctl.fine(); row.remove();
+      const esatta = giuste.some(r=>ugualeTrad(r, scritto));
+      inp.classList.add(esatta ? 'ok' : 'ko');
+      const pct = mostra(scritto, esatta);
+      if(esatta) vota(2); else voti(suggerimento(pct));
+    };
+    nonso.onclick = ()=>{ if(chiuso) return; chiuso = true; ctl.fine(); row.remove(); mostra(null); vota(0); };
+    inp.onkeydown = e=>{
+      // dopo la verifica: 1-3 per il voto, Invio per andare avanti
+      const v = ctx.wrap.querySelector('.tr-voti .row');
+      if(chiuso && v && /^[1-3]$/.test(e.key)){ e.preventDefault(); v.children[+e.key-1].click(); return; }
+      if(e.key !== 'Enter') return;
+      e.preventDefault();
+      if(!chiuso) check.onclick();
+      else { const n = ctx.wrap.querySelector('.btn.primary.block'); if(n) n.click(); }
+    };
+    ctl.fuoco();
+    return;
+  }
+
+  // a mente o a voce
+  const azioni = $(`<div class="tr-azioni"></div>`);
+  const si = $(`<button class="btn primary block" type="button">${ic('check')} La so: controlla<span class="kbd-hint">Invio</span></button>`);
+  const no = $(`<button class="btn block" type="button">Non la so: fammela vedere</button>`);
+  si.onclick = ()=>{ azioni.remove(); mostra(null); voti(); };
+  no.onclick = ()=>{ azioni.remove(); mostra(null); vota(0); };
+  azioni.appendChild(si);
+  if(SpeechRec){
+    const mic = $(`<button class="btn soft block" type="button">${ic('mic')} Dilla ad alta voce</button>`);
+    const live = $(`<div class="mic-res"></div>`);
+    const etichetta = `${ic('mic')} Dilla ad alta voce`;
+    mic.onclick = ()=>{
+      if(rec){ try{ rec.stop(); }catch(_){} return; }
+      stopSpeech();
+      mic.classList.add('rec'); mic.innerHTML = `${ic('stop')} Ascolto… parla adesso`;
+      live.textContent = '';
+      rec = ascoltaRusso((testo, err)=>{
+        rec = null; mic.classList.remove('rec'); mic.innerHTML = etichetta;
+        if(finito) return;
+        if(!testo){
+          live.innerHTML = `<span class="mr-no">${err==='not-allowed'||err==='service-not-allowed' ? 'Microfono non consentito.' : err==='network' ? MIC_SENZA_RETE : 'Non ho sentito: riprova.'}</span>`;
+          return;
+        }
+        azioni.remove();
+        const esatta = giuste.some(r=>ugualeTrad(r, testo));
+        voti(suggerimento(mostra(testo, esatta)));
+      }, parz=>{ live.textContent = parz; });
+    };
+    azioni.append(mic, live);
+  }
+  azioni.appendChild(no);
+  ctx.wrap.appendChild(azioni);
+  ctx.keys(e=>{ if(e.key === 'Enter'){ e.preventDefault(); si.click(); } });
+  onLeave(ferma);
+};
+
+// Fine di una sessione: il punteggio e le frasi da rivedere (sbagliate o «quasi» almeno una volta)
+function frasiDaRivedere(items){
+  const voto = {};
+  (items||[]).forEach(it=>{ if(it && it.v !== undefined) voto[it.id] = Math.min(it.v, voto[it.id] === undefined ? 2 : voto[it.id]); });
+  return Object.keys(voto).filter(id=>voto[id] < 2).map(id=>CORSO.traduci[id]).filter(Boolean);
+}
+function aggiungiDaRivedere(stage, items){
+  const rivedi = frasiDaRivedere(items);
+  if(!rivedi.length) return;
+  const c = $(`<div class="pcard"><h3>${ic('refresh')} Da rivedere <span class="pill red">${rivedi.length}</span></h3><div class="kw-list"></div></div>`);
+  rivedi.forEach(t=>c.querySelector('.kw-list').appendChild(kwRow(t.ru, t.it)));
+  const btns = stage.querySelector('.list');
+  stage.insertBefore(c, btns || null);
+}
+// Sessione libera: tipo 'mix' (da rivedere + nuove), 'nuove', 'ripasso', 'giorno'
+function runTraduciSessione(cfg){
+  const n = cfg.n || tradSet().n;
+  const chiave = `tr:${todayStr()}:${cfg.tipo}:${cfg.tipo === 'giorno' ? cfg.g : cfg.lim}:${n}`;
+  const titolo = cfg.tipo === 'giorno' ? `Traduci · giorno ${cfg.g}` : cfg.tipo === 'ripasso' ? 'Traduci · da rivedere' : 'Traduci tu';
+  runSessioneCorso({chiave, titolo, ripeti:true,
+    crea: ()=>cfg.tipo === 'giorno' ? shuffle(((giornoC(cfg.g)||{}).traduci)||[]).map(t=>({t:'tr', id:t.id})) : componiTraduci(cfg.lim, n, cfg.tipo),
+    fine: (st, ok, tot, items)=>{
+      if(!tot){
+        st.innerHTML = '';
+        return emptyDone(st, '✨', cfg.tipo === 'ripasso' ? 'Niente da rivedere' : 'Niente da fare qui',
+          cfg.tipo === 'ripasso' ? 'Le frasi sbagliate tornano qui quando è il momento di riprovarle.' : 'Non ci sono frasi per questa scelta.');
+      }
+      const pct = Math.round(ok/tot*100);
+      fineDiPasso(null, 'traduci', st, ok, tot, {
+        titolo: pct >= 90 ? 'Отлично!' : pct >= 70 ? 'Molto bene!' : pct >= 50 ? 'Buon allenamento!' : 'Continua così!',
+        testo: `${ok} frasi giuste su ${tot}.`,
+        riprova: ()=>sostituisci(()=>runTraduciSessione(cfg)), riprovaLabel: cfg.tipo === 'giorno' ? 'Ancora queste frasi' : 'Altre frasi'});
+      aggiungiDaRivedere(st, items);
+    }});
+}
+// Il passo «Traduci tu» di un giorno del corso: tutte le sue frasi
+function runTraduciGiorno(g){
+  const d = giornoC(g);
+  runSessioneCorso({chiave:`trg:${g}`, titolo:`Giorno ${g} · Traduci tu`, ripeti:true,
+    crea: ()=>shuffle((d && d.traduci) || []).map(t=>({t:'tr', id:t.id})),
+    fine: (st, ok, tot, items)=>{
+      fineDiPasso(g, 'traduci', st, ok, tot, {testo: tot ? `${ok} frasi giuste su ${tot}.` : ''});
+      aggiungiDaRivedere(st, items);
+    }});
+}
+
+// La sezione: fino a quale giorno, come rispondere, quante frasi, giorno per giorno
+function runTraduci(lim){
+  const stage = header('Traduci tu');
+  if(!CORSO || !(CORSO.listaTraduci||[]).length)
+    return emptyDone(stage, '📡', 'Frasi non disponibili', 'Le frasi da tradurre arrivano con il corso: controlla la connessione e usa «Aggiorna app».');
+  const mio = limiteTraduci();
+  const L = Math.max(1, Math.min(365, lim || mio || 1));
+  const set = tradSet(), st = statoTraduci(L);
+  stage.appendChild($(`<p class="sg-intro">Leggi la frase in italiano e <b>costruiscila tu in russo</b>, solo con le parole e i verbi del corso fino al giorno ${L}. Pensala o dilla ad alta voce, poi controlla e di' tu com'è andata: le frasi sbagliate tornano finché non le sai.</p>`));
+  if(!mio) stage.appendChild($(`<div class="nota-box">🧭<div>Non hai ancora cominciato il corso: scegli tu fino a quale giorno arrivare con le frasi.</div></div>`));
+
+  // fino a quale giorno
+  const dL = giornoC(L);
+  const lc = $(`<div class="pcard tr-lim"><div class="tr-lim-k">Le parole fino al giorno</div>
+    <div class="tr-step"><button class="btn sm" type="button" aria-label="Un giorno prima">‹</button>
+      <div class="tr-step-n"><b>${L}</b><span></span></div>
+      <button class="btn sm" type="button" aria-label="Un giorno dopo">›</button></div>
+    <div class="sett"><div><b>${st.tot}</b><span>frasi</span></div><div><b>${st.dovute}</b><span>da rivedere</span></div><div><b>${st.nuove}</b><span>mai fatte</span></div></div>
+  </div>`);
+  lc.querySelector('.tr-step-n span').textContent = dL ? dL.titolo : '';
+  const [meno, piu] = lc.querySelectorAll('.tr-step .btn');
+  if(L <= 1) meno.disabled = true;
+  if(L >= 365) piu.disabled = true;
+  meno.onclick = ()=>sostituisci(()=>runTraduci(L - 1));
+  piu.onclick = ()=>sostituisci(()=>runTraduci(L + 1));
+  if(mio && L !== mio){
+    const torna = $(`<button class="textbtn" type="button">${ic('target')} Torna al tuo giorno (${mio})</button>`);
+    torna.onclick = ()=>sostituisci(()=>runTraduci(mio));
+    lc.appendChild(torna);
+  } else if(mio) lc.appendChild($(`<div class="tr-lim-nota">${ic('check')} Il tuo giorno del corso</div>`));
+  stage.appendChild(lc);
+
+  // via!
+  const go = $(`<button class="btn primary block" type="button">${ic('play')} Allenati: ${Math.min(set.n, st.tot)} frasi</button>`);
+  go.onclick = ()=>navigateTo(()=>runTraduciSessione({tipo:'mix', lim:L}));
+  stage.appendChild(go);
+
+  // come rispondere e quante frasi
+  const opz = $(`<div class="pcard tr-opz"><div class="tr-opz-k">Come rispondi</div><div class="seg"></div>
+    <div class="tr-opz-k">Frasi per giro</div><div class="seg sm"></div></div>`);
+  const [segModo, segN] = opz.querySelectorAll('.seg');
+  [['mente', `${ic('chat')} A mente o a voce`], ['scrivi', `${ic('pen')} Scrivendo`]].forEach(([k, lab])=>{
+    const b = $(`<button type="button">${lab}</button>`);
+    if(set.modo === k) b.classList.add('on');
+    b.onclick = ()=>{ setTrad('modo', k); segModo.querySelectorAll('button').forEach(x=>x.classList.toggle('on', x===b)); };
+    segModo.appendChild(b);
+  });
+  [5, 10, 20].forEach(k=>{
+    const b = $(`<button type="button">${k}</button>`);
+    if(set.n === k) b.classList.add('on');
+    b.onclick = ()=>{ setTrad('n', k); sostituisci(()=>runTraduci(L)); };
+    segN.appendChild(b);
+  });
+  stage.appendChild(opz);
+
+  // altre scelte
+  const list = $(`<div class="list"></div>`);
+  const voce = (e, t, dd, fn)=>{
+    const b = $(`<button class="tile wide" type="button"><div class="ico">${e}</div><div class="txt"><div class="t"></div><div class="d"></div></div></button>`);
+    b.querySelector('.t').textContent = t; b.querySelector('.d').textContent = dd;
+    b.onclick = fn; list.appendChild(b);
+  };
+  if(st.dovute) voce('🔁', 'Solo quelle da rivedere', `${plur(st.dovute, 'frase sbagliata o in scadenza', 'frasi sbagliate o in scadenza')}`, ()=>navigateTo(()=>runTraduciSessione({tipo:'ripasso', lim:L})));
+  if(st.nuove) voce('🆕', 'Solo frasi nuove', `${plur(st.nuove, 'frase che non hai mai fatto', 'frasi che non hai mai fatto')}`, ()=>navigateTo(()=>runTraduciSessione({tipo:'nuove', lim:L})));
+  if(dL && (dL.traduci||[]).length) voce('📅', `Le frasi del giorno ${L}`, `${plur(dL.traduci.length, 'frase', 'frasi')} · ${dL.titolo}`, ()=>navigateTo(()=>runTraduciSessione({tipo:'giorno', g:L})));
+  if(list.children.length) stage.appendChild(list);
+
+  // giorno per giorno, dalla settimana più recente
+  stage.appendChild($(`<div class="sec-h">Giorno per giorno</div>`));
+  for(let sw = settimanaDi(L); sw >= 1; sw--){
+    const giorni = giorniSettimana(sw).filter(d=>d.g <= L && (d.traduci||[]).length);
+    if(!giorni.length) continue;
+    const tutte = giorni.flatMap(d=>d.traduci);
+    const ok = tutte.filter(t=>tradVista(t.id) && box(t.id) >= 1).length;
+    const det = $(`<details class="mod-card tr-sett"><summary><span class="mc-txt"><span class="mc-k"></span><b></b><span class="mc-bar"><i></i></span></span><span class="mc-n"></span></summary><div class="mc-body"></div></details>`);
+    det.querySelector('.mc-k').textContent = `Settimana ${sw}`;
+    det.querySelector('b').textContent = settInfo(sw).titolo || '';
+    det.querySelector('.mc-bar i').style.width = (ok/tutte.length*100) + '%';
+    det.querySelector('.mc-n').textContent = `${ok}/${tutte.length}`;
+    let pronto = false;
+    const riempi = ()=>{
+      if(pronto) return; pronto = true;
+      const body = det.querySelector('.mc-body');
+      giorni.slice().reverse().forEach(d=>{
+        const k = d.traduci.filter(t=>tradVista(t.id) && box(t.id) >= 1).length;
+        const r = $(`<button class="gd-row${k === d.traduci.length ? ' ok' : k ? ' via' : ''}" type="button"><span class="gr-dot"></span><span class="gr-t"></span><span class="pill"></span></button>`);
+        r.querySelector('.gr-dot').innerHTML = k === d.traduci.length ? ic('check') : d.g;
+        r.querySelector('.gr-t').textContent = d.tipo === 'lezione' ? d.titolo : `${d.g} · ${d.titolo}`;
+        r.querySelector('.pill').textContent = `${k}/${d.traduci.length}`;
+        r.onclick = ()=>navigateTo(()=>runTraduciSessione({tipo:'giorno', g:d.g}));
+        body.appendChild(r);
+      });
+    };
+    det.addEventListener('toggle', ()=>{ if(det.open) riempi(); });
+    if(sw === settimanaDi(L)){ det.open = true; riempi(); }
+    stage.appendChild(det);
+  }
+}
+// In home e nella panoramica del corso
+function makeTraduciTile(){
+  if(!CORSO || !(CORSO.listaTraduci||[]).length) return null;
+  const L = limiteTraduci(); if(L < 1) return null;
+  const st = statoTraduci(L); if(!st.tot) return null;
+  const nuovo = !sezioniViste().includes('traduci') ? `<span class="nuovo">Nuovo</span>` : '';
+  const el = $(`<button class="tile wide feat" data-mode="traduci" type="button"><div class="ico">${ic('chat')}</div>
+    <div class="txt"><div class="t">Traduci tu</div><div class="d"></div></div>${nuovo}</button>`);
+  el.querySelector('.d').textContent = st.dovute ? `${plur(st.dovute, 'frase da rivedere', 'frasi da rivedere')} · parole fino al giorno ${L}`
+    : `${st.tot} frasi da dire in russo, con le parole fino al giorno ${L}`;
+  el.onclick = ()=>start('traduci');
+  return el;
 }
 
 // ================= HOME: «Oggi per te», livello, Cremlino vivo =================

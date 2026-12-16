@@ -35,6 +35,10 @@ Le parole russe nel testo si toccano per ascoltarle.
 ### Frasi
 Э́то моя́ ма́ма. = Questa è mia mamma. // nota facoltativa
 
+### Traduci
+Мы живём в це́нтре. = Abitiamo in centro.
+Я живу́ в Москве́. | Живу́ в Москве́. = Vivo a Mosca. // nota facoltativa
+
 ### Esercizi
 ? Domanda {risposta giusta | sbagliata | sbagliata} = traduzione // spiegazione
 ? Я ___ в Москве́. {живу́ | живёт | живёшь} = Vivo a Mosca.
@@ -48,6 +52,16 @@ Le parole russe nel testo si toccano per ascoltarle.
   `v impf` / `v pf` (verbi), `agg avv pron num prep cong part inter espr nome`.
   L'accento si segna con l'acuto combinante (U+0301) sulla vocale: `молоко́`.
   Una parola si introduce **una volta sola** in tutto il corso (lo script avvisa).
+- **Traduci**: le frasi della sezione «Traduci tu» dell'app, da dire in russo
+  partendo dall'italiano. Sono frasi **nuove** (non quelle del giorno) e
+  usano **solo parole già introdotte** fino a quel giorno (anche quelle del
+  giorno stesso) e solo la grammatica già spiegata: lo script controlla le
+  parole (con pymorphy3) e avvisa per ogni parola che arriva più avanti o che
+  non è nel corso. I nomi di persona e alcune città italiane sono liberi
+  (`NOMI_OK` nello script). Altre traduzioni giuste dopo ` | ` (la prima è
+  quella che si mostra). L'italiano deve togliere i dubbi: «(Lei)», «(voi)»,
+  «(lui)», «(a un amico)»… Lo script calcola le «parole-aiuto» di ogni frase
+  (le parole del corso che usa) e il loro id va nel campo `w`.
 - **Esercizi**: `?` scelta multipla (la prima opzione è quella giusta: l'app
   le mescola; `___` nella domanda viene riempito con la risposta), `>` risposta
   da scrivere (alternative separate da ` / `), `~` frase da ricomporre,

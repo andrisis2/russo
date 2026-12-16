@@ -69,6 +69,16 @@ Il verbo **жить** (vivere) è della prima coniugazione, ma con la radice **�
 > мы (жить) → живём
 ~ Где ты живёшь? = Dove vivi?
 
+### Traduci
+Я живу́ в Ри́ме, а мой брат живёт в Москве́. = Io abito a Roma, mio fratello invece abita a Mosca.
+Где рабо́тает твоя́ сестра́? — В ба́нке. = Dove lavora tua sorella? — In banca.
+Мы сейча́с в теа́тре. | Сейча́с мы в теа́тре. = Adesso siamo a teatro.
+Ма́ма в магази́не, а па́па в о́фисе. = La mamma è al negozio e il papà è in ufficio.
+Ты живёшь в це́нтре? — Нет, не в це́нтре. = Abiti in centro? — No, non in centro.
+Они́ студе́нты, они́ у́чат ру́сский язы́к в университе́те. = Sono studenti, studiano il russo all'università.
+Где вы живёте? — В Ри́ме. = Dove abitate? — A Roma.
+Мой друг — программи́ст, он рабо́тает в о́фисе в це́нтре. = Il mio amico è programmatore, lavora in un ufficio in centro.
+
 ## Giorno 30 | в o на?
 obiettivo: Scegliere tra «в» e «на» per dire dove sei.
 breve: **в** = dentro (edifici, stanze, città, paesi): в ба́нке, в Росси́и.
@@ -127,6 +137,16 @@ Alcuni posti vogliono **на** senza una vera ragione:
 > вокза́л → на … → на вокза́ле
 > пло́щадь → на … → на пло́щади
 ~ Де́ти на уро́ке. = I bambini sono a lezione.
+
+### Traduci
+Где па́па? — Он на рабо́те. = Dov'è il papà? — È al lavoro.
+Де́ти сейча́с на уро́ке. = Adesso i bambini sono a lezione.
+Мой брат и мой друг на стадио́не. = Mio fratello e il mio amico sono allo stadio.
+Ты на вокза́ле? — Нет, я на по́чте. = Sei alla stazione? — No, sono alla posta.
+Сего́дня мы на вы́ставке в музе́е. = Oggi siamo a una mostra al museo. // в музе́е (dentro), на вы́ставке (a un evento).
+Она́ на конце́рте, а он до́ма. = Lei è al concerto e lui è a casa.
+Где ты? — Я на у́лице, на пло́щади. = Dove sei? — Sono fuori, in piazza. // На у́лице: per strada, all'aperto.
+Учи́тельница на уро́ке, а де́ти на у́лице. = La maestra è a lezione e i bambini sono fuori.
 
 ## Giorno 31 | La casa
 obiettivo: Descrivere casa tua e dire dove sono le cose.
@@ -188,6 +208,16 @@ Attenzione alle parole in **-ь** femminili: **дверь → на две́ри*
 > Scrivi «porta» in russo → дверь
 > Scrivi «sedia» in russo → стул
 ~ Ко́шка на дива́не. = La gatta è sul divano.
+
+### Traduci
+Где ко́шка? — Она́ в спа́льне, на крова́ти. = Dov'è la gatta? — È in camera da letto, sul letto.
+На́ша кварти́ра но́вая и о́чень краси́вая. = Il nostro appartamento è nuovo e molto bello.
+Где ма́ма? — На ку́хне. А па́па? — В спа́льне. = Dov'è la mamma? — In cucina. E il papà? — In camera da letto.
+Кни́га на столе́, а журна́л на дива́не. = Il libro è sul tavolo e la rivista sul divano.
+В спа́льне крова́ть и шкаф. = In camera da letto ci sono un letto e un armadio.
+Э́то ва́ша кварти́ра? — Да, на́ша. = È il vostro appartamento? — Sì, è nostro.
+Где телефо́н? — Он на сту́ле. = Dov'è il telefono? — È sulla sedia.
+Моя́ ко́мната ма́ленькая, но окно́ большо́е. = La mia stanza è piccola, ma la finestra è grande.
 
 ## Giorno 32 | Il prepositivo in -и e in -у
 obiettivo: Conoscere le forme speciali del prepositivo.
@@ -252,6 +282,16 @@ Una trentina di nomi maschili molto comuni, quando indicano **dove**, prendono *
 > мост → на … → на мосту́
 ~ Де́ти в саду́. = I bambini sono in giardino.
 
+### Traduci
+Мы живём в Ита́лии, в Ри́ме. = Abitiamo in Italia, a Roma.
+Мой друг рабо́тает в аэропорту́. = Il mio amico lavora all'aeroporto.
+Где де́ти? — Они́ в саду́. = Dove sono i bambini? — Sono in giardino.
+Соба́ка на полу́, а ко́шка на дива́не. = Il cane è sul pavimento e la gatta sul divano.
+Где мой телефо́н? — В шкафу́. = Dov'è il mio telefono? — Nell'armadio.
+Мы на мосту́, а там, на берегу́, музе́й. = Siamo sul ponte, e là sulla riva c'è il museo.
+Наш дом в лесу́. = La nostra casa è nel bosco.
+Мой брат живёт в Росси́и, в Москве́. = Mio fratello abita in Russia, a Mosca.
+
 ## Giorno 33 | Parlare di qualcosa: о + prepositivo
 obiettivo: Dire di che cosa parli, pensi, sogni.
 breve: о + prepositivo = di, su (argomento): говори́ть о рабо́те, ду́мать о ма́ме.
@@ -308,6 +348,16 @@ Un verbo della prima coniugazione con la **с** che diventa **ш**: **пишу́
 ? Они́ ___ о мо́ре. = Sognano il mare. {мечта́ют | мечта́ет | мечта́ем}
 > ты (писа́ть) → пи́шешь
 ~ Я мечта́ю о мо́ре. = Sogno il mare.
+
+### Traduci
+О чём вы говори́те? — О рабо́те. = Di che cosa parlate? — Del lavoro.
+Я ча́сто ду́маю о тебе́. = Penso spesso a te.
+Она́ расска́зывает о Москве́. = Lei racconta di Mosca.
+Мы мечта́ем о до́ме на мо́ре. = Sogniamo una casa al mare. // Мечта́ть о + prepositivo: sognare qualcosa.
+Он пи́шет о жи́зни в Ита́лии. = Scrive della vita in Italia.
+Э́то интере́сная исто́рия о Росси́и. = È una storia interessante sulla Russia.
+Что ты зна́ешь об Ита́лии? = Che cosa sai dell'Italia? // Об davanti a vocale.
+Мы говори́м о нём, а не о ней. = Parliamo di lui, non di lei.
 
 ## Giorno 34 | In città
 obiettivo: Chiedere dov'è un posto in città.
@@ -374,6 +424,16 @@ Ricordati le preposizioni: **в апте́ке**, **в больни́це**, **�
 > ры́нок → на … → на ры́нке
 ~ Скажи́те, пожа́луйста, где здесь апте́ка? = Scusi, dov'è una farmacia qui?
 
+### Traduci
+Скажи́те, пожа́луйста, где здесь больни́ца? = Scusi, dov'è l'ospedale qui?
+Здесь есть библиоте́ка? — Да, есть, на пло́щади. = C'è una biblioteca qui? — Sì, c'è, in piazza.
+Моя́ сестра́ — врач, она́ рабо́тает в больни́це. = Mia sorella è medico, lavora in ospedale.
+Мы сейча́с на ры́нке. | Сейча́с мы на ры́нке. = Adesso siamo al mercato.
+Где ты живёшь? — В гости́нице. = Dove abiti? — In albergo.
+Здесь есть апте́ка? — Нет, но в це́нтре есть. = C'è una farmacia qui? — No, ma in centro sì.
+Ба́бушка сейча́с в це́ркви. = La nonna adesso è in chiesa.
+Ма́ма на ры́нке, а па́па в апте́ке. = La mamma è al mercato e il papà in farmacia.
+
 ## Giorno 35 | Ripasso della settimana
 obiettivo: Leggere la descrizione di una città e di una vita.
 
@@ -395,3 +455,12 @@ obiettivo: Leggere la descrizione di una città e di una vita.
 ? Dove vive suo fratello? {a San Pietroburgo | a Mosca | al sud}
 ? Dove vivono i suoi genitori? {al sud, al mare | in centro a Mosca | in Italia}
 ? Che cosa sogna a volte Anna? {una casa in riva al mare | un appartamento grande | un lavoro nuovo}
+
+### Traduci
+Мой брат живёт в Ита́лии и рабо́тает в аэропорту́. = Mio fratello abita in Italia e lavora all'aeroporto.
+О чём ты мечта́ешь? — О кварти́ре в це́нтре. = Che cosa sogni? — Un appartamento in centro.
+Скажи́те, пожа́луйста, здесь есть по́чта? = Scusi, c'è un ufficio postale qui?
+Сего́дня мы в теа́тре, а они́ на конце́рте. = Oggi noi siamo a teatro e loro a un concerto.
+Где ко́шка? — На ку́хне, на столе́! = Dov'è la gatta? — In cucina, sul tavolo!
+Он ча́сто расска́зывает о жи́зни в Росси́и. = Racconta spesso della vita in Russia.
+Де́ти на у́лице, а ба́бушка в саду́. = I bambini sono fuori e la nonna in giardino.

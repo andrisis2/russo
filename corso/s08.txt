@@ -60,6 +60,16 @@ Il passato non cambia secondo la persona (io, tu, lui), ma secondo il **genere**
 ? Il passato russo cambia secondo… {il genere e il numero | la persona | il tempo}
 ~ Что ты де́лал вчера́? = Che cosa hai fatto ieri?
 
+### Traduci
+Вчера́ ве́чером я чита́л журна́л. | Вчера́ ве́чером я чита́ла журна́л. = Ieri sera ho letto una rivista.
+Мы уже́ обе́дали. = Abbiamo già pranzato.
+Ра́ньше мы жи́ли в це́нтре. = Prima abitavamo in centro.
+Ты ещё рабо́таешь? = Lavori ancora?
+Она́ неда́вно смотре́ла фильм о Москве́. = Di recente ha visto un film su Mosca.
+Ты давно́ живёшь в Москве́? = Abiti a Mosca da tanto?
+Что вы де́лали вчера́ ве́чером? — Мы гуля́ли. = Che cosa avete fatto ieri sera? — Siamo andati a fare una passeggiata.
+Де́ти уже́ спа́ли. = I bambini dormivano già.
+
 ## Giorno 51 | Был, была, было, были
 obiettivo: Dire dove sei stato e com'era.
 breve: быть (essere) al passato: был, была́, бы́ло, бы́ли.
@@ -119,6 +129,16 @@ Quando non c'è un soggetto, si usa il neutro **бы́ло**:
 > Scrivi «ferie» (dal lavoro) in russo → о́тпуск
 ~ Мы бы́ли на вечери́нке. = Siamo stati a una festa.
 
+### Traduci
+Где вы бы́ли в суббо́ту? — Мы бы́ли в гостя́х. = Dove siete stati sabato? — Eravamo da amici.
+Вчера́ у нас была́ вечери́нка. = Ieri abbiamo fatto una festa. // Alla lettera: «ieri da noi c'era una festa».
+В о́тпуске я был в Ита́лии. | В о́тпуске я была́ в Ита́лии. = In ferie sono stato in Italia.
+Ба́бушка была́ в дере́вне. = La nonna era in campagna.
+Де́ти бы́ли в шко́ле. = I bambini erano a scuola.
+В музе́е бы́ло о́чень интере́сно. = Al museo è stato molto interessante.
+Мой брат был в о́тпуске в Росси́и. = Mio fratello è stato in ferie in Russia.
+Вы бы́ли в Москве́? — Да, давно́. = È mai stato a Mosca? — Sì, tanto tempo fa. (Lei)
+
 ## Giorno 52 | Che tempo fa?
 obiettivo: Parlare del tempo.
 breve: **Кака́я сего́дня пого́да?** — Che tempo fa oggi?
@@ -177,6 +197,16 @@ Al passato con **бы́ло**: **Вчера́ бы́ло хо́лодно.** —
 ? «ве́тер» vuol dire… {vento | sera | vetro}
 > Scrivi «neve» in russo → снег
 ~ Сего́дня тепло́, све́тит со́лнце. = Oggi fa caldo, c'è il sole.
+
+### Traduci
+Кака́я пого́да в Москве́? — Хо́лодно. = Che tempo fa a Mosca? — Fa freddo.
+Сего́дня идёт снег. = Oggi nevica.
+В Ри́ме жа́рко, а в Москве́ идёт дождь. = A Roma fa molto caldo, a Mosca invece piove.
+Вчера́ бы́ло хо́лодно, а сего́дня тепло́. = Ieri faceva freddo, oggi invece fa caldo.
+Идёт дождь: мы до́ма. = Piove: siamo a casa.
+Мне жа́рко, а тебе́ хо́лодно? = Io ho caldo, e tu hai freddo? // Alla lettera: «a me è caldo, a te è freddo?».
+Кака́я хоро́шая пого́да! = Che bel tempo!
+На у́лице ве́тер и снег. = Fuori c'è vento e nevica.
 
 ## Giorno 53 | Stagioni e mesi
 obiettivo: Dire le stagioni e i mesi e quando succede qualcosa.
@@ -246,6 +276,15 @@ Sono tutti **maschili** e si scrivono con la **minuscola**:
 > Scrivi «primavera» in russo → весна́
 ~ Зимо́й в Москве́ хо́лодно, а ле́том тепло́. = D'inverno a Mosca fa freddo, e d'estate caldo.
 
+### Traduci
+Зимо́й в Москве́ хо́лодно. = D'inverno a Mosca fa freddo.
+Ле́том мы отдыха́ем на мо́ре. = D'estate andiamo in vacanza al mare.
+О́сенью ча́сто идёт дождь. = In autunno piove spesso.
+Весно́й в Москве́ тепло́. = In primavera a Mosca fa caldo.
+Я люблю́ ле́то, а моя́ сестра́ лю́бит зи́му. = Io amo l'estate e mia sorella ama l'inverno.
+Ка́ждый год мы отдыха́ем в Росси́и. = Ogni anno andiamo in vacanza in Russia.
+Мой брат был в Ита́лии ме́сяц. = Mio fratello è stato in Italia un mese.
+
 ## Giorno 54 | Il futuro: буду + infinito
 obiettivo: Dire che cosa farai.
 breve: Futuro composto: **бу́ду, бу́дешь, бу́дет, бу́дем, бу́дете, бу́дут** + infinito.
@@ -303,6 +342,16 @@ Da solo vuol dire «sarò, sarai…»: **За́втра я бу́ду до́ма
 > они́ (быть, futuro) → бу́дут
 ~ За́втра я бу́ду рабо́тать. = Domani lavorerò.
 
+### Traduci
+За́втра мы бу́дем отдыха́ть. = Domani ci riposeremo.
+Что ты бу́дешь де́лать в суббо́ту? = Che cosa farai sabato?
+Послеза́втра я бу́ду до́ма. = Dopodomani sarò a casa.
+Ско́ро бу́дет зима́. = Presto sarà inverno.
+Я обяза́тельно бу́ду учи́ть ру́сский язы́к ка́ждый день. = Studierò senz'altro il russo ogni giorno.
+Наве́рное, за́втра бу́дет дождь. = Probabilmente domani pioverà.
+Каки́е у тебя́ пла́ны? — Я бу́ду гуля́ть в па́рке. = Che programmi hai? — Andrò a passeggiare nel parco.
+Ве́чером мы бу́дем смотре́ть телеви́зор. = Stasera guarderemo la televisione.
+
 ## Giorno 55 | Passato, presente e futuro insieme
 obiettivo: Usare i tre tempi nella stessa conversazione.
 breve: Passato: я чита́л(а) · presente: я чита́ю · futuro: я бу́ду чита́ть.
@@ -356,6 +405,15 @@ breve: обы́чно = di solito · тепе́рь = adesso, ora (rispetto a pr
 ? «обы́чно» vuol dire… {di solito | ovviamente | raramente}
 ~ Ра́ньше я жил в Ри́ме, а тепе́рь живу́ в Москве́. = Prima vivevo a Roma, adesso vivo a Mosca.
 
+### Traduci
+Обы́чно я встаю́ в семь часо́в. = Di solito mi alzo alle sette.
+Ра́ньше я рабо́тал в ба́нке, а тепе́рь рабо́таю в шко́ле. | Ра́ньше я рабо́тала в ба́нке, а тепе́рь рабо́таю в шко́ле. = Prima lavoravo in banca, adesso lavoro in una scuola.
+Позавчера́ я был в теа́тре. | Позавчера́ я была́ в теа́тре. = L'altro ieri sono stato a teatro.
+Он всё вре́мя говори́т о рабо́те. = Parla sempre di lavoro.
+Вчера́ я рабо́тал, сего́дня отдыха́ю, а за́втра бу́ду гуля́ть. | Вчера́ я рабо́тала, сего́дня отдыха́ю, а за́втра бу́ду гуля́ть. = Ieri ho lavorato, oggi mi riposo e domani andrò a passeggio.
+У меня́ был кот, а тепе́рь есть соба́ка. = Avevo un gatto, adesso ho un cane.
+Обы́чно мы у́жинаем до́ма, но сего́дня бу́дем у́жинать в рестора́не. = Di solito ceniamo a casa, ma oggi ceneremo al ristorante.
+
 ## Giorno 56 | Ripasso e test del modulo 2
 obiettivo: Leggere un racconto al passato e fare il test del modulo.
 
@@ -376,3 +434,11 @@ obiettivo: Leggere un racconto al passato e fare il test del modulo.
 ? Che tempo faceva sabato? {pioveva, faceva freddo | c'era il sole | nevicava}
 ? Che cosa ha fatto domenica? {ha passeggiato con un'amica | è rimasta a casa | ha lavorato}
 ? Che cosa farà sabato prossimo? {si riposerà in dacia | andrà a una festa | lavorerà}
+
+### Traduci
+Ле́том я бу́ду жить в дере́вне. = D'estate vivrò in campagna.
+Ты уме́ешь пла́вать? — Да, я ча́сто пла́ваю в мо́ре. = Sai nuotare? — Sì, nuoto spesso in mare.
+Где вы бы́ли в выходны́е? — На конце́рте. = Dove siete stati nel fine settimana? — A un concerto.
+Мне нра́вится твоя́ кварти́ра: она́ больша́я и краси́вая. = Mi piace il tuo appartamento: è grande e bello.
+Мы хоти́м есть: где здесь рестора́н? = Abbiamo fame: dov'è un ristorante qui?
+В понеде́льник я бу́ду на рабо́те в во́семь часо́в. = Lunedì sarò al lavoro alle otto.
