@@ -63,6 +63,17 @@ Nei casi obliqui il nome va al **plurale** nello stesso caso: **с двумя́ 
 > три (strumentale) → тремя́
 ~ Мы пое́хали в Петербу́рг вдвоём. = Siamo andati a San Pietroburgo in due.
 
+### Traduci
+У меня́ нет ни одного́ дру́га в э́том го́роде. = Non ho neanche un amico in questa città.
+Говори́те по одному́! = Parlate uno alla volta!
+Мы живём вдвоём. = Viviamo in due.
+Мы пошли́ в кино́ втроём. = Siamo andati al cinema in tre.
+У нас одина́ковые телефо́ны. = Abbiamo telefoni uguali.
+Э́то был интере́сный слу́чай. = È stato un caso interessante.
+Я позвони́л двум друзья́м. | Я позвони́ла двум друзья́м. = Ho chiamato due amici.
+Мы говори́ли с тремя́ студе́нтами. = Abbiamo parlato con tre studenti.
+Я был в четырёх стра́нах. | Я была́ в четырёх стра́нах. = Sono stato in quattro paesi.
+
 ## Giorno 310 | Declinare i numeri dal cinque in su
 obiettivo: Declinare i numeri grandi nei casi più frequenti.
 breve: Da 5 a 20 e il 30 si declinano come **ночь**: **пять → пяти́, пятью́**; **во́семь → восьми́, восемью́**.
@@ -116,6 +127,17 @@ Nella lingua scritta si declina **ogni** parte: **с двадцатью́ пят
 ? «со́тни тури́стов» vuol dire… {centinaia di turisti | cento turisti | un turista su cento}
 > пять (strumentale) → пятью́
 ~ Магази́н рабо́тает с девяти́ до восьми́. = Il negozio è aperto dalle nove alle otto.
+
+### Traduci
+Ско́лько сто́ит деся́ток яи́ц? = Quanto costa una decina di uova?
+На конце́рте бы́ли со́тни люде́й. = Al concerto c'erano centinaia di persone.
+Кака́я э́то ци́фра? = Che cifra è questa?
+Посчита́й, ско́лько у нас де́нег. = Conta quanti soldi abbiamo.
+Посчита́й до десяти́! = Conta fino a dieci!
+Я позвоню́ тебе́ по́сле шести́. = Ti chiamo dopo le sei.
+Он живёт в пяти́ мину́тах от шко́лы. = Abita a cinque minuti dalla scuola.
+Мы жда́ли бо́льше сорока́ мину́т. = Abbiamo aspettato più di quaranta minuti.
+Мне ну́жно бо́льше ста рубле́й. = Mi servono più di cento rubli.
 
 ## Giorno 311 | Collettivi e frazioni
 obiettivo: Usare i numeri collettivi, le frazioni e i decimali.
@@ -176,6 +198,17 @@ I decimali: **2,5** = **две це́лых пять деся́тых** (nel par
 > Scrivi «la metà» → полови́на
 ~ Нас бы́ло тро́е. = Eravamo in tre.
 
+### Traduci
+У мое́й сестры́ тро́е дете́й. = Mia sorella ha tre figli.
+Нас бы́ло че́тверо: я, брат и две сестры́. = Eravamo in quattro: io, mio fratello e due sorelle.
+Пришли́ тро́е студе́нтов. = Sono venuti tre studenti.
+Мы бы́ли в по́езде дво́е су́ток. = Siamo stati in treno per due giorni interi.
+Я учу́ ру́сский полтора́ го́да. = Studio russo da un anno e mezzo.
+Полови́на студе́нтов не пришла́. = La metà degli studenti non è venuta.
+Мне ну́жно два с полови́ной килогра́мма. = Mi servono due chili e mezzo.
+Я ждал че́тверть ча́са. | Я ждала́ че́тверть ча́са. = Ho aspettato un quarto d'ora.
+Дро́би — э́то тру́дно. = Le frazioni sono difficili.
+
 ## Giorno 312 | Date e secoli
 obiettivo: Dire date complete, periodi e secoli.
 breve: Solo l'anno: **в** + prepositivo: **в две ты́сячи пя́том году́** (nel 2005).
@@ -229,6 +262,16 @@ Il numero dell'anno è un **ordinale**: si declina solo l'ultima parte.
 ? «до на́шей э́ры» vuol dire… {avanti Cristo | dopo Cristo | nel nostro secolo}
 > Scrivi «millennio» → тысячеле́тие
 ~ Како́го числа́ твой день рожде́ния? = Che giorno è il tuo compleanno?
+
+### Traduci
+Како́го числа́ у тебя́ экза́мен? = Che giorno hai l'esame?
+Мы познако́мились тре́тьего ию́ня. = Ci siamo conosciuti il 3 giugno.
+Кака́я сего́дня да́та? = Che data è oggi?
+Э́то бы́ло в середи́не про́шлого ве́ка. = È successo a metà del secolo scorso.
+Э́тот храм постро́или в тре́тьем ве́ке до на́шей э́ры. = Questo tempio è stato costruito nel terzo secolo avanti Cristo.
+Я бу́ду в Москве́ с пе́рвого по деся́тое ию́ня. = Sarò a Mosca dal primo al dieci giugno.
+В конце́ го́да мы пое́дем в Рим. = Alla fine dell'anno andremo a Roma.
+Мы живём в тре́тьем тысячеле́тии. = Viviamo nel terzo millennio.
 
 ## Giorno 313 | Misure e distanze
 obiettivo: Parlare di misure, pesi e distanze.
@@ -290,6 +333,16 @@ breve: **ве́сить** = pesare (avere un peso): **Чемода́н ве́с�
 > Scrivi «distanza» → расстоя́ние
 ~ Магази́н в двух шага́х от до́ма. = Il negozio è a due passi da casa.
 
+### Traduci
+Ско́лько ве́сит э́тот арбу́з? = Quanto pesa quest'anguria?
+Расстоя́ние от до́ма до шко́лы — два киломе́тра. = La distanza da casa a scuola è di due chilometri.
+Ско́лько гра́ммов са́хара ну́жно? = Quanti grammi di zucchero servono?
+Кака́я длина́ э́той реки́? = Quanto è lungo questo fiume?
+Ширина́ ко́мнаты — три ме́тра. = La larghezza della stanza è di tre metri.
+Высота́ э́того до́ма — три́дцать ме́тров. = Questa casa è alta trenta metri.
+Я ве́шу пятьдеся́т пять килогра́ммов. = Peso cinquantacinque chili.
+Ещё пять сантиме́тров! = Altri cinque centimetri!
+
 ## Giorno 314 | Conti e sconti
 obiettivo: Fare i conti e parlare di prezzi, sconti e risparmi.
 breve: **ски́дка** = sconto: **ски́дка два́дцать проце́нтов**; **распрода́жа** = saldi.
@@ -347,6 +400,17 @@ breve: **сэконо́мить** = risparmiare; **копи́ть на** + accus
 > Scrivi «sconto» → ски́дка
 ~ Я коплю́ на но́вый телефо́н. = Sto mettendo da parte i soldi per un telefono nuovo.
 
+### Traduci
+Ско́лько с меня́ за ко́фе? = Quanto le devo per il caffè?
+Есть ски́дка для студе́нтов? = C'è uno sconto per gli studenti?
+В суббо́ту начина́ется распрода́жа. = Sabato cominciano i saldi.
+Мы ко́пим на кварти́ру. = Mettiamo da parte i soldi per un appartamento.
+Как сэконо́мить де́ньги? = Come risparmiare soldi?
+Ка́жется, я переплати́л. | Ка́жется, я переплати́ла. = Mi sa che ho pagato troppo.
+Пять умно́жить на четы́ре — два́дцать. = Cinque per quattro fa venti.
+Раздели́ де́ньги на трои́х. = Dividi i soldi in tre.
+Кака́я сто́имость биле́та? = Quanto costa il biglietto?
+
 ## Giorno 315 | Ripasso della settimana
 obiettivo: Leggere una storia piena di numeri e di conti.
 
@@ -367,3 +431,11 @@ obiettivo: Leggere una storia piena di numeri e di conti.
 ? Quanto metteva da parte ogni mese? {cinquemila rubli | cinquantamila rubli | millecinquecento rubli}
 ? Che sconto c'era a maggio sui biglietti? {il 30% | il 10% | il 50%}
 ? Dopo quanti mesi Ira ha avuto tutti i soldi? {dieci | sei | dodici}
+
+### Traduci
+В магази́не не́ было ни одного́ челове́ка. = Nel negozio non c'era nessuno.
+Мы е́хали дво́е су́ток. = Abbiamo viaggiato per due giorni interi.
+Ско́лько ве́сит э́тот паке́т? = Quanto pesa questo sacchetto?
+На распрода́же я сэконо́мил мно́го де́нег. | На распрода́же я сэконо́мила мно́го де́нег. = Ai saldi ho risparmiato molti soldi.
+Како́го числа́ ты прие́дешь? = Che giorno arrivi?
+Посчита́й, ско́лько э́то сто́ит со ски́дкой. = Calcola quanto costa con lo sconto.

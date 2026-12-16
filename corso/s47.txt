@@ -58,6 +58,17 @@ breve: **Вре́мя лети́т!** — Il tempo vola! **Часы́ спеша
 > Scrivi «Il tempo vola!» → Вре́мя лети́т!
 ~ Тебе́ о́чень идёт э́то пла́тье! = Questo vestito ti sta benissimo!
 
+### Traduci
+Тебе́ иду́т э́ти очки́! = Questi occhiali ti stanno bene!
+— Встре́тимся в шесть? — Идёт! = — Ci vediamo alle sei? — Affare fatto!
+Речь идёт о но́вом прое́кте. = Si tratta del nuovo progetto.
+Как у тебя́ иду́т дела́ с ру́сским? = Come vanno le cose con il russo?
+Вре́мя лети́т! Уже́ дека́брь. = Il tempo vola! È già dicembre.
+Э́ти часы́ всегда́ спеша́т. = Questo orologio va sempre avanti.
+Я спешу́, поговори́м пото́м. = Ho fretta, parliamo dopo.
+Мои́ часы́ отстаю́т. = Il mio orologio va indietro.
+Что идёт в кино́? = Cosa danno al cinema?
+
 ## Giorno 324 | Passare, uscire, venire in mente
 obiettivo: Capire i verbi di moto con prefisso in senso figurato.
 breve: **пройти́** = passare: **Боль прошла́.** (Il dolore è passato.) **Как прошёл день?** (Com'è andata la giornata?)
@@ -109,6 +120,16 @@ breve: **прийти́ в го́лову** = venire in mente: **Мне приш
 > Scrivi «pensiero» → мысль
 ~ Мне пришла́ в го́лову хоро́шая мысль. = Mi è venuta in mente una buona idea.
 
+### Traduci
+Как прошёл экза́мен? = Com'è andato l'esame?
+Мы до́лго про́бовали, но ничего́ не вы́шло. = Abbiamo provato a lungo, ma non ne è venuto fuori niente.
+Как тебе́ пришла́ в го́лову э́та иде́я? = Come ti è venuta in mente quest'idea?
+Ты с ума́ сошла́? Уже́ по́лночь! = Sei impazzita? È già mezzanotte!
+Ле́том со́лнце захо́дит по́здно. = D'estate il sole tramonta tardi.
+Заходи́ ко мне ве́чером! = Passa da me stasera!
+Всё прошло́, я здоро́в. | Всё прошло́, я здоро́ва. = È passato tutto, sto bene.
+Его́ но́вая кни́га вы́шла в ма́е. = Il suo nuovo libro è uscito a maggio.
+
 ## Giorno 325 | Portare addosso, guidare, comportarsi
 obiettivo: Usare носи́ть, води́ть, вести́ e везти́ in senso figurato.
 breve: **носи́ть** = indossare abitualmente: **Она́ но́сит очки́.** — Porta gli occhiali.
@@ -159,6 +180,16 @@ Il multidirezionale **носи́ть** indica anche ciò che si porta di solito:
 ? «Мне везёт» vuol dire… {sono fortunato | mi trasportano | mi annoio}
 > Scrivi «Comportati bene!» → Веди́ себя́ хорошо́!
 ~ Тебе́ повезло́: ты успе́л на после́дний по́езд! = Ti è andata bene: hai preso l'ultimo treno!
+
+### Traduci
+Де́ти вели́ себя́ о́чень хорошо́. = I bambini si sono comportati molto bene.
+Ты ведёшь дневни́к? = Tieni un diario?
+Он всегда́ но́сит костю́м. = Porta sempre il completo.
+Мой брат хорошо́ во́дит маши́ну. = Mio fratello guida bene.
+Ему́ всегда́ везёт! = Lui è sempre fortunato!
+Нам повезло́ с пого́дой. = Siamo stati fortunati con il tempo.
+Каку́ю переда́чу ты смо́тришь? = Che programma stai guardando?
+Ма́ма ведёт дете́й в шко́лу. = La mamma porta i bambini a scuola.
 
 ## Giorno 326 | Tutti i prefissi in una tabella
 obiettivo: Avere sotto gli occhi tutti i prefissi di moto con le loro preposizioni.
@@ -214,6 +245,16 @@ A piedi: **-ходи́ть** (**входи́ть, выходи́ть, подхо
 ? Il prefisso «об-» vuol dire… {fare il giro | entrare | allontanarsi}
 > е́хать + под- → подъе́хать
 ~ Здесь про́бка, дава́й объе́дем. = Qui c'è traffico, facciamo il giro.
+
+### Traduci
+Отойди́ от окна́! = Allontanati dalla finestra!
+Мы обошли́ весь музе́й. = Abbiamo girato tutto il museo.
+Где мне сойти́? = Dove devo scendere?
+Я зае́ду за тобо́й в семь. = Passo a prenderti alle sette.
+Мы подъе́хали к Москве́ ве́чером. = Siamo arrivati vicino a Mosca di sera.
+Мы объе́хали всю Ита́лию. = Abbiamo girato tutta l'Italia.
+Подойди́ к ма́ме! = Vai dalla mamma!
+Он вы́шел из до́ма в во́семь. = È uscito di casa alle otto.
 
 ## Giorno 327 | I 14 verbi di moto
 obiettivo: Conoscere tutte le coppie di verbi di moto.
@@ -276,6 +317,16 @@ breve: La regola è sempre la stessa: la prima forma = una direzione, adesso; la
 > Scrivi «strisciare» (in una direzione) → ползти́
 ~ Мы це́лый день броди́ли по го́роду. = Abbiamo girovagato per la città tutto il giorno.
 
+### Traduci
+Мой сын ещё не хо́дит, а то́лько по́лзает. = Mio figlio non cammina ancora, gattona soltanto.
+Смотри́, что́-то ползёт! = Guarda, qualcosa striscia!
+Не лезь на де́рево! = Non arrampicarti sull'albero!
+Я люблю́ броди́ть по Ри́му. = Mi piace girovagare per Roma.
+Не гони́, я бою́сь! = Non correre, ho paura!
+Он ка́тит велосипе́д. = Spinge la bicicletta.
+Почему́ ты та́щишь домо́й э́тот ста́рый стол? = Perché ti trascini a casa questo vecchio tavolo?
+Не лезь в мои́ дела́! = Non immischiarti nei miei affari!
+
 ## Giorno 328 | Tradurre il movimento
 obiettivo: Tradurre bene i verbi italiani di movimento.
 breve: «Andare» dipende dal mezzo: **идти́** (a piedi), **е́хать** (con un mezzo), **лете́ть** (in aereo).
@@ -331,6 +382,16 @@ breve: «Salire» le scale = **подня́ться**; «scendere» = **спус
 > Scrivi «mettersi in viaggio» → отпра́виться
 ~ Как до вас добра́ться? = Come si arriva da voi?
 
+### Traduci
+Как добра́ться до вокза́ла? = Come si arriva alla stazione?
+Мы добрали́сь до до́ма по́здно но́чью. = Siamo arrivati a casa tardi di notte.
+У́тром мы отпра́вились на мо́ре. = La mattina siamo partiti per il mare.
+Мы подняли́сь на пя́тый эта́ж пешко́м. = Siamo saliti al quinto piano a piedi.
+Спусти́сь к нам! = Scendi da noi!
+Когда́ ты прилети́шь в Москву́? = Quando arrivi a Mosca?
+Мы прилете́ли в Москву́ но́чью. = Siamo arrivati a Mosca di notte.
+Он улете́л в Рим. = È partito in aereo per Roma.
+
 ## Giorno 329 | Ripasso della settimana
 obiettivo: Leggere un testo sulla vita che scorre, pieno di verbi di moto.
 
@@ -351,3 +412,11 @@ obiettivo: Leggere un testo sulla vita che scorre, pieno di verbi di moto.
 ? Dove vive ora la figlia? {a San Pietroburgo | a Mosca | in Italia}
 ? Che cosa rimpiange il narratore? {niente | la scuola | la sua città}
 ? Che cosa conta di più, secondo lui? {andare avanti | ricordare il passato | guidare bene}
+
+### Traduci
+Как прошла́ командиро́вка? = Com'è andata la trasferta?
+У меня́ есть мысль: дава́й пое́дем на мо́ре! = Ho un'idea: andiamo al mare!
+Мы до́лго броди́ли по ста́рому го́роду. = Abbiamo girovagato a lungo per la città vecchia.
+Тебе́ идёт э́та ку́ртка! = Questa giacca ti sta bene!
+Мы подняли́сь на го́ру. = Siamo saliti sulla montagna.
+Я зае́ду к тебе́ по́сле рабо́ты. = Passo da te dopo il lavoro.
