@@ -50,6 +50,16 @@ breve: **Расскажу́ немно́го о себе́.** — Vi racconto qu
 > Scrivi «punto di forza» → си́льная сторона́
 ~ Расскажу́ немно́го о себе́. = Vi racconto un po' di me.
 
+### Traduci
+Разреши́те предста́виться: я ваш но́вый учи́тель. = Permettete che mi presenti: sono il vostro nuovo insegnante.
+Я хочу́ немно́го рассказа́ть о себе́. = Voglio raccontare un po' di me.
+Кто вы по профе́ссии? = Che lavoro fa?
+Моя́ ма́ма по профе́ссии учи́тельница. = Mia mamma di professione è insegnante.
+Како́е у тебя́ увлече́ние? = Qual è la tua passione?
+Моё гла́вное увлече́ние — му́зыка. = La mia passione principale è la musica.
+Каки́е у тебя́ си́льные сто́роны? = Quali sono i tuoi punti di forza?
+Он не лю́бит говори́ть о себе́. = Non gli piace parlare di sé.
+
 ## Giorno 345 | Raccontare un'esperienza
 obiettivo: Raccontare a voce un'esperienza che ti ha colpito.
 breve: **Хочу́ рассказа́ть об одно́м слу́чае.** — Voglio raccontare un episodio. **Я никогда́ не забу́ду…** — Non dimenticherò mai…
@@ -105,6 +115,15 @@ breve: Le emozioni: **Я был в восто́рге!** (Ero entusiasta!) **М�
 > Scrivi «essere entusiasta» → быть в восто́рге
 ~ Я никогда́ не забу́ду свою́ пе́рвую пое́здку в Москву́. = Non dimenticherò mai il mio primo viaggio a Mosca.
 
+### Traduci
+Я никогда́ не забу́ду э́тот день. = Non dimenticherò mai questo giorno.
+Како́е впечатле́ние на тебя́ произвёл Петербу́рг? = Che impressione ti ha fatto San Pietroburgo?
+Я в восто́рге от э́того го́рода! = Sono entusiasta di questa città!
+Тебе́ не сты́дно? = Non ti vergogni?
+Э́то бы́ло о́чень смешно́! = È stato molto divertente!
+Что тебе́ бо́льше всего́ запо́мнилось? = Cosa ti è rimasto più impresso?
+Мне сты́дно, что я забы́л твой день рожде́ния. | Мне сты́дно, что я забы́ла твой день рожде́ния. = Mi vergogno di aver dimenticato il tuo compleanno.
+
 ## Giorno 346 | Descrivere un'immagine
 obiettivo: Descrivere una foto o un quadro, come all'esame orale.
 breve: **На фотогра́фии я ви́жу…** — Nella foto vedo… **на пере́днем пла́не** (in primo piano), **на за́днем пла́не** (sullo sfondo).
@@ -154,6 +173,16 @@ breve: Fare ipotesi: **Похо́же, что…** (Sembra che…). **Они́ �
 ? «сле́ва» vuol dire… {a sinistra | a destra | sopra}
 > Scrivi «sullo sfondo» → на за́днем пла́не
 ~ На пере́днем пла́не сидя́т де́ти. = In primo piano sono seduti i bambini.
+
+### Traduci
+На фо́то — мой де́душка. = Nella foto c'è mio nonno.
+На пере́днем пла́не сто́ит маши́на. = In primo piano c'è una macchina.
+На за́днем пла́не — го́ры. = Sullo sfondo ci sono le montagne.
+Спра́ва от меня́ сиди́т мой брат. = Alla mia destra è seduto mio fratello.
+Посереди́не сто́ит стол. = Al centro c'è un tavolo.
+Ты отли́чно вы́глядишь! = Hai un aspetto magnifico!
+Похо́же, бу́дет дождь. = Sembra che pioverà.
+Она́ оде́та в кра́сное пла́тье. = Indossa un vestito rosso.
 
 ## Giorno 347 | Discutere un problema
 obiettivo: Partecipare a una discussione: proporre, obiettare, chiarire.
@@ -207,6 +236,16 @@ breve: Chiarire: **то есть** (cioè), **ины́ми слова́ми** (i
 ? «то есть» vuol dire… {cioè | per esempio | quindi}
 > Scrivi «in altre parole» → ины́ми слова́ми
 ~ Есть ра́зные то́чки зре́ния. = Ci sono diversi punti di vista.
+
+### Traduci
+Кака́я у тебя́ то́чка зре́ния? = Qual è il tuo punto di vista?
+Э́то о́чень спо́рная иде́я. = È un'idea molto discutibile.
+Я с тобо́й не согла́сен. | Я с тобо́й не согла́сна. = Non sono d'accordo con te.
+Дава́й рассмо́трим э́тот вопро́с. = Esaminiamo questa questione.
+Что ты име́ешь в виду́? = Cosa intendi?
+Мы встре́тимся в суббо́ту, то есть послеза́втра. = Ci vediamo sabato, cioè dopodomani.
+Ины́ми слова́ми, ты не придёшь? = In altre parole, non verrai?
+Я понима́ю ва́шу то́чку зре́ния, но позво́льте не согласи́ться. = Capisco il suo punto di vista, ma mi permetta di non essere d'accordo.
 
 ## Giorno 348 | Chiedere e dare informazioni
 obiettivo: Chiedere informazioni precise e verificare di aver capito.
@@ -264,6 +303,16 @@ breve: Verificare: **Повтори́те, пожа́луйста.** **Мо́ж�
 > Scrivi «precisare» → уточни́ть
 ~ Ско́лько вре́мени э́то займёт? = Quanto tempo ci vorrà?
 
+### Traduci
+Повтори́, пожа́луйста, после́днее сло́во. = Ripeti l'ultima parola, per favore.
+Мо́жно уточни́ть вре́мя? = Posso verificare l'orario?
+Я пра́вильно по́нял, что встре́ча за́втра? | Я пра́вильно поняла́, что встре́ча за́втра? = Ho capito bene che l'incontro è domani?
+Доро́га займёт два часа́. = Il viaggio richiederà due ore.
+Где спра́вочная? = Dov'è l'ufficio informazioni?
+Мне нужна́ информа́ция о поезда́х. = Mi servono informazioni sui treni.
+Вы не зна́ете, где здесь апте́ка? = Sa per caso dove c'è una farmacia qui?
+Повтори́те, пожа́луйста, но́мер телефо́на. = Ripeta il numero di telefono, per favore.
+
 ## Giorno 349 | Risolvere problemi pratici
 obiettivo: Cavartela quando qualcosa va storto in viaggio.
 breve: **У меня́ потеря́ли бага́ж.** — Mi hanno perso il bagaglio. **У меня́ в но́мере не рабо́тает кондиционе́р.** — In camera non funziona l'aria condizionata.
@@ -315,6 +364,16 @@ Prima la cortesia (**Извини́те…**, **Не могли́ бы вы…?*
 > Scrivi «garanzia» → гара́нтия
 ~ Извини́те, я э́то не зака́зывал. = Scusi, questo non l'ho ordinato.
 
+### Traduci
+Я хочу́ верну́ть э́тот това́р. = Voglio restituire questo prodotto.
+Мо́жно поменя́ть э́ту руба́шку? = Si può cambiare questa camicia?
+Включи́те, пожа́луйста, кондиционе́р. = Accenda l'aria condizionata, per favore.
+Позвони́те в банк и заблоки́руйте ка́рту. = Chiami la banca e blocchi la carta.
+На телефо́н есть гара́нтия? = C'è la garanzia sul telefono?
+Мне ну́жно поговори́ть с администра́тором. = Devo parlare con il responsabile.
+Верни́ мне кни́гу! = Restituiscimi il libro!
+Я заказа́л ры́бу, а не мя́со. | Я заказа́ла ры́бу, а не мя́со. = Ho ordinato il pesce, non la carne.
+
 ## Giorno 350 | Ripasso della settimana
 obiettivo: Leggere una giornata di lavoro di un'interprete.
 
@@ -335,3 +394,11 @@ obiettivo: Leggere una giornata di lavoro di un'interprete.
 ? Che problema c'è stato all'aeroporto? {hanno perso il bagaglio di un ospite | il volo era in ritardo | un ospite non aveva il visto}
 ? Che cosa è più difficile da tradurre per Anna? {battute e proverbi | i numeri | i nomi delle città}
 ? Dove ha portato gli ospiti la sera? {al Bolšoj | al ristorante | al Cremlino}
+
+### Traduci
+Повтори́те, пожа́луйста, ваш а́дрес. = Ripeta il suo indirizzo, per favore.
+Разреши́те предста́виться: я но́вый администра́тор. = Permettete che mi presenti: sono il nuovo responsabile.
+Похо́же, кондиционе́р не рабо́тает. = Sembra che l'aria condizionata non funzioni.
+Я в восто́рге от э́той пое́здки! = Sono entusiasta di questo viaggio!
+Ско́лько вре́мени займёт ремо́нт? = Quanto tempo ci vorrà per i lavori?
+Мо́жно верну́ть де́ньги? = Si possono riavere i soldi?

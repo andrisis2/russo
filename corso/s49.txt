@@ -52,6 +52,16 @@ Sulla **конве́рт** (busta) l'indirizzo in Russia si scrive «al contrari
 > Scrivi «Un abbraccio!» → Обнима́ю!
 ~ Я о́чень соску́чился по тебе́! = Mi sei mancata tantissimo!
 
+### Traduci
+Дорого́й Оле́г! Как у тебя́ дела́? = Caro Oleg! Come vanno le cose?
+Мы все по тебе́ соску́чились! = Ci manchi a tutti!
+Извини́, что до́лго не отвеча́л: я был в командиро́вке. | Извини́, что до́лго не отвеча́ла: я была́ в командиро́вке. = Scusa se non ti ho risposto per tanto tempo: ero in trasferta.
+Пиши́ мне ча́ще, я жду! = Scrivimi più spesso, aspetto!
+Я положи́л письмо́ в конве́рт. | Я положи́ла письмо́ в конве́рт. = Ho messo la lettera nella busta.
+Обнима́ю и целу́ю, твоя́ Ма́ша. = Un abbraccio e un bacio, tua Maša.
+Как прошло́ твоё ле́то? = Com'è andata la tua estate?
+Когда́ ты прие́дешь в го́сти? = Quando vieni a trovarci?
+
 ## Giorno 338 | L'email formale (2)
 obiettivo: Scrivere un'email di lavoro ben costruita.
 breve: Apertura: **Уважа́емый Ива́н Петро́вич!** Poi il motivo: **Обраща́юсь к Вам с про́сьбой…** / **В отве́т на Ва́ше письмо́ от 5 ма́я…**
@@ -106,6 +116,16 @@ breve: Chiusura: **Бу́ду призна́телен за отве́т.** **С
 > Scrivi «allegato» → вложе́ние
 ~ Пишу́ Вам по по́воду на́шей встре́чи. = Le scrivo riguardo al nostro incontro.
 
+### Traduci
+Я звоню́ по по́воду кварти́ры. = Chiamo riguardo all'appartamento.
+В отве́т на Ваш вопро́с: встре́ча бу́дет в пя́тницу. = In risposta alla Sua domanda: l'incontro sarà venerdì.
+Докуме́нты во вложе́нии. = I documenti sono in allegato.
+Подтверди́те, пожа́луйста, вре́мя встре́чи. = Confermi, per favore, l'orario dell'incontro.
+Мы бу́дем Вам о́чень призна́тельны. = Le saremo molto grati.
+Спаси́бо за сотру́дничество! = Grazie per la collaborazione!
+С наилу́чшими пожела́ниями, Ма́рко. = Cordiali saluti, Marco.
+Я уже́ подтверди́л встре́чу. | Я уже́ подтверди́ла встре́чу. = Ho già confermato l'incontro.
+
 ## Giorno 339 | Raccontare per iscritto
 obiettivo: Scrivere un racconto ordinato e vivace.
 breve: Per cominciare: **Как-то раз…** (Una volta…), **Э́то случи́лось про́шлым ле́том.** (È successo l'estate scorsa)
@@ -159,6 +179,16 @@ breve: L'aspetto racconta: l'imperfettivo dipinge lo sfondo (**Шёл дождь
 > Scrivi «inaspettatamente» → неожи́данно
 ~ На сле́дующий день мы пое́хали в го́род. = Il giorno dopo siamo andati in città.
 
+### Traduci
+Ка́к-то раз мы пое́хали на Байка́л. = Una volta siamo andati sul Bajkal.
+В тот моме́нт я всё по́нял. | В тот моме́нт я всё поняла́. = In quel momento ho capito tutto.
+Неожи́данно пошёл снег. = Inaspettatamente ha cominciato a nevicare.
+Тем вре́менем де́ти игра́ли в саду́. = Nel frattempo i bambini giocavano in giardino.
+На сле́дующий день он позвони́л мне. = Il giorno dopo mi ha chiamato.
+В результа́те мы никуда́ не пое́хали. = Alla fine non siamo andati da nessuna parte.
+Бы́ло уже́ по́здно, и все спа́ли. = Era già tardi e dormivano tutti.
+Вдруг пришла́ ма́ма. = All'improvviso è arrivata la mamma.
+
 ## Giorno 340 | Il testo d'opinione
 obiettivo: Scrivere un breve testo argomentativo.
 breve: Introduzione: **В после́днее вре́мя мно́го говоря́т о…** (Ultimamente si parla molto di…)
@@ -209,6 +239,16 @@ breve: Conclusione: **Таки́м о́бразом, …** (Quindi…) / **В з
 ? «безусло́вно» vuol dire… {senza dubbio | senza condizioni | forse}
 > Scrivi «secondo me» (formale) → по моему́ мне́нию
 ~ По моему́ мне́нию, ка́ждый до́лжен знать иностра́нный язы́к. = Secondo me ognuno dovrebbe conoscere una lingua straniera.
+
+### Traduci
+В после́днее вре́мя я ма́ло сплю. = Ultimamente dormo poco.
+По моему́ мне́нию, э́то хоро́шая иде́я. = Secondo me è una buona idea.
+Безусло́вно, ты прав. | Безусло́вно, ты права́. = Senza dubbio hai ragione.
+Э́то хоро́ший аргуме́нт. = È un buon argomento.
+Како́й вы́вод мо́жно сде́лать? = Che conclusione si può trarre?
+Во-пе́рвых, у меня́ нет де́нег, во-вторы́х, нет вре́мени. = Primo, non ho soldi; secondo, non ho tempo.
+Кро́ме того́, э́то о́чень далеко́. = Inoltre è molto lontano.
+В заключе́ние скажу́, что мне всё понра́вилось. = Per concludere, dirò che mi è piaciuto tutto.
 
 ## Giorno 341 | Riassumere
 obiettivo: Riassumere un testo letto o ascoltato.
@@ -264,6 +304,16 @@ breve: I verbi del riassunto: **подчёркивать** (sottolineare), **с�
 > Scrivi «autore» → а́втор
 ~ В те́ксте говори́тся о жи́зни в Сиби́ри. = Il testo parla della vita in Siberia.
 
+### Traduci
+О чём говори́тся в э́той статье́? = Di cosa parla questo articolo?
+Кто а́втор э́той кни́ги? = Chi è l'autore di questo libro?
+Кака́я гла́вная мысль те́кста? = Qual è l'idea principale del testo?
+А́втор подчёркивает, что здоро́вье важне́е всего́. = L'autore sottolinea che la salute è la cosa più importante.
+Не сра́внивай меня́ с бра́том! = Non paragonarmi a mio fratello!
+А́втор упомина́ет Пу́шкина. = L'autore cita Puškin.
+Приведи́ приме́р! = Fai un esempio!
+Ко́ротко говоря́, мне понра́вилось. = In breve, mi è piaciuto.
+
 ## Giorno 342 | Correggersi da soli
 obiettivo: Rileggere e correggere un testo con una lista di controllo.
 breve: Rileggi controllando: generi e desinenze, casi dopo le preposizioni, aspetto, numeri con i nomi, virgole prima di **что** e **кото́рый**.
@@ -318,6 +368,16 @@ breve: Minuscole in russo: giorni, mesi e nazionalità: **в понеде́ль�
 > Scrivi «brutta copia» → чернови́к
 ~ Прове́рь, пожа́луйста, мой текст. = Controlla il mio testo, per favore.
 
+### Traduci
+Учи́тель прове́рил на́ши тетра́ди. = L'insegnante ha corretto i nostri quaderni.
+Испра́вь оши́бку! = Correggi l'errore!
+Э́то то́лько чернови́к. = È solo una brutta copia.
+В твоём письме́ две опеча́тки. = Nella tua lettera ci sono due errori di battitura.
+И́мя всегда́ пиши́ с большо́й бу́квы. = Scrivi sempre il nome con la lettera maiuscola.
+Ско́лько букв в э́том сло́ве? = Quante lettere ci sono in questa parola?
+Напиши́ пять глаго́лов. = Scrivi cinque verbi.
+Я прове́рил текст два ра́за. | Я прове́рила текст два ра́за. = Ho controllato il testo due volte.
+
 ## Giorno 343 | Ripasso della settimana
 obiettivo: Leggere un tema scritto da uno studente di russo.
 
@@ -338,3 +398,11 @@ obiettivo: Leggere un tema scritto da uno studente di russo.
 ? Quante persone parlano russo secondo il testo? {più di 250 milioni | 100 milioni | un miliardo}
 ? Che cosa gli sembrava impossibile? {memorizzare tutte le desinenze | scrivere in corsivo | ascoltare la radio}
 ? Che cosa serve, secondo lui, per imparare il russo? {voglia e pazienza | molti soldi | vivere in Russia}
+
+### Traduci
+Извини́, что так до́лго не звони́л! | Извини́, что так до́лго не звони́ла! = Scusa se non ti ho chiamato per così tanto tempo!
+По моему́ мне́нию, а́втор прав. = Secondo me l'autore ha ragione.
+На сле́дующий день я испра́вил все оши́бки. | На сле́дующий день я испра́вила все оши́бки. = Il giorno dopo ho corretto tutti gli errori.
+Я о́чень соску́чился по ма́ме. | Я о́чень соску́чилась по ма́ме. = Mi manca molto la mamma.
+Ка́к-то раз я опозда́л на рабо́ту. | Ка́к-то раз я опозда́ла на рабо́ту. = Una volta sono arrivato in ritardo al lavoro.
+Безусло́вно, э́то ва́жный вопро́с. = Senza dubbio è una questione importante.

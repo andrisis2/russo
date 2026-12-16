@@ -72,6 +72,18 @@ breve: Dieci nomi fondamentali: **же́нщина, мужчи́на, вещь, 
 > же́нщина (dativo plurale) → же́нщинам
 ~ Пове́сь карти́ну на сте́ну. = Appendi il quadro alla parete.
 
+### Traduci
+Кто э́та же́нщина? = Chi è quella donna?
+Э́тот мужчи́на — мой сосе́д. = Quell'uomo è il mio vicino.
+Где мои́ ве́щи? = Dove sono le mie cose?
+Э́то то́лько часть пробле́мы. = È solo una parte del problema.
+Мне нра́вится твой го́лос. = Mi piace la tua voce.
+У меня́ нет сил. = Non ho forze.
+У нас был интере́сный разгово́р. = Abbiamo avuto una conversazione interessante.
+Мы купи́ли карти́ну для э́той стены́. = Abbiamo comprato un quadro per questa parete.
+Стари́к сиде́л в па́рке и чита́л газе́ту. = Il vecchio sedeva nel parco e leggeva il giornale.
+Боли́т всё те́ло. = Mi fa male tutto il corpo.
+
 ## Giorno 359 | Ripasso: i verbi
 obiettivo: Ripassare coniugazioni, tempi e aspetto, con dodici verbi frequentissimi.
 breve: Due coniugazioni: **-ешь** (**чита́ть: чита́ю, чита́ешь**) e **-ишь** (**говори́ть: говорю́, говори́шь**).
@@ -149,6 +161,19 @@ breve: Dodici verbi da non dimenticare: **уви́деть, услы́шать, 
 > помо́чь (passato, она́) → помогла́
 ~ Я пыта́юсь вспо́мнить его́ и́мя. = Cerco di ricordare il suo nome.
 
+### Traduci
+Я хочу́ уви́деть Байка́л. = Voglio vedere il Bajkal.
+Я услы́шал шум. | Я услы́шала шум. = Ho sentito un rumore.
+Я узна́л об э́том вчера́. | Я узна́ла об э́том вчера́. = L'ho saputo ieri.
+Мо́жно вам помо́чь? = Posso aiutarla?
+Я оста́нусь до́ма. = Resterò a casa.
+Зада́ние ка́жется тру́дным. = Il compito sembra difficile.
+Вдруг появи́лась соба́ка. = All'improvviso è comparso un cane.
+Я не могу́ вспо́мнить, где ключи́. = Non riesco a ricordare dove sono le chiavi.
+Переста́нь крича́ть! = Smettila di urlare!
+Где ты оста́вил маши́ну? = Dove hai lasciato la macchina?
+Ты заме́тил, что он ушёл? = Hai notato che se n'è andato?
+
 ## Giorno 360 | Le parole che contano
 obiettivo: Fissare gli aggettivi più usati del russo, in coppie di contrari.
 breve: Le coppie: **тёплый / холо́дный**, **дли́нный / коро́ткий**, **тяжёлый / лёгкий**, **си́льный / сла́бый**.
@@ -212,6 +237,17 @@ Togli la desinenza e aggiungi **-о**: **тёплый → тепло́**, **хо
 > бы́стрый (avverbio) → бы́стро
 ~ Э́то не так про́сто, как ка́жется. = Non è così semplice come sembra.
 
+### Traduci
+Мне нужна́ тёплая ку́ртка. = Mi serve una giacca calda.
+Дай мне холо́дной воды́. = Dammi dell'acqua fredda.
+У неё дли́нные во́лосы. = Ha i capelli lunghi.
+Э́то был коро́ткий разгово́р. = È stata una conversazione breve.
+Э́тот чемода́н о́чень тяжёлый. = Questa valigia è molto pesante.
+Э́то лёгкий вопро́с. = È una domanda facile.
+Он о́чень си́льный челове́к. = È una persona molto forte.
+Э́то просто́е сло́во. = È una parola semplice.
+Како́й ме́дленный по́езд! = Che treno lento!
+
 ## Giorno 361 | Prova di lettura
 obiettivo: Leggere un testo nuovo e rispondere alle domande, come in un esame.
 breve: Strategia: leggi prima le domande, poi il testo; cerca le parole chiave; non serve capire ogni parola.
@@ -261,6 +297,16 @@ breve: Parole del testo: **причи́на** (motivo), **возмо́жност
 ? В чём ___ жи́зни? = Qual è il senso della vita? {смысл | мысль | сло́во}
 > Scrivi «speranza» → наде́жда
 ~ У ка́ждого своя́ причи́на. = Ognuno ha il suo motivo.
+
+### Traduci
+Кака́я причи́на твоего́ реше́ния? = Qual è il motivo della tua decisione?
+Э́то хоро́шая возмо́жность. = È una buona occasione.
+Э́то тру́дное реше́ние. = È una decisione difficile.
+Результа́т меня́ удиви́л. = Il risultato mi ha sorpreso.
+У меня́ хоро́шее чу́вство. = Ho una bella sensazione.
+Есть ещё наде́жда. = C'è ancora speranza.
+В э́том нет смы́сла. = Non ha senso.
+Како́й смысл э́того сло́ва? = Qual è il significato di questa parola?
 
 ## Giorno 362 | Prova di grammatica
 obiettivo: Mettere alla prova la grammatica di tutto l'anno.
@@ -316,6 +362,16 @@ breve: Sette verbi per finire in bellezza: **приня́ть, назва́ть,
 ? Мы ___ ва́жное реше́ние. = Abbiamo preso una decisione importante. {при́няли | при́мем | принима́ть}
 > назва́ть (passato, они́) → назва́ли
 ~ Я не ожида́л тебя́ здесь уви́деть! = Non mi aspettavo di vederti qui!
+
+### Traduci
+Он при́нял пода́рок. = Ha accettato il regalo.
+Как вы назва́ли соба́ку? = Come avete chiamato il cane?
+Улыбни́сь, всё бу́дет хорошо́! = Sorridi, andrà tutto bene!
+Я почу́вствовал, что что́-то не так. | Я почу́вствовала, что что́-то не так. = Ho sentito che qualcosa non andava.
+Я не ожида́л тако́го результа́та. | Я не ожида́ла тако́го результа́та. = Non mi aspettavo un risultato del genere.
+Мо́жно испо́льзовать слова́рь? = Si può usare il dizionario?
+Э́то сло́во существу́ет? = Questa parola esiste?
+Принима́йте лека́рство три ра́за в день. = Prenda la medicina tre volte al giorno.
 
 ## Giorno 363 | Prova di ascolto
 obiettivo: Capire frasi parlate senza leggerle.
@@ -382,6 +438,18 @@ breve: Dieci aggettivi frequenti: **гла́вный, обы́чный, стра
 > Scrivi «strano» → стра́нный
 ~ Всё возмо́жно! = Tutto è possibile!
 
+### Traduci
+Где гла́вный вход? = Dov'è l'ingresso principale?
+Э́то обы́чная исто́рия. = È una storia normale.
+Како́й стра́нный челове́к! = Che persona strana!
+Э́то был стра́шный фильм. = Era un film spaventoso.
+Э́тот го́род похо́ж на Рим. = Questa città assomiglia a Roma.
+У них огро́мная кварти́ра. = Hanno un appartamento enorme.
+Рим — мой родно́й го́род. = Roma è la mia città natale.
+Я люблю́ совреме́нную му́зыку. = Amo la musica moderna.
+Э́то ну́жная вещь. = È una cosa utile.
+Э́то возмо́жно? = È possibile?
+
 ## Giorno 364 | Ripasso finale
 obiettivo: Guardare indietro a tutto l'anno con un ultimo testo, e fare il test del modulo 13.
 
@@ -402,6 +470,15 @@ obiettivo: Guardare indietro a tutto l'anno con un ultimo testo, e fare il test 
 ? Che cosa è stata «una vera prova»? {i verbi di moto | l'alfabeto | i numeri}
 ? Che cosa faceva ogni giorno? {studiava un po' e ripassava | studiava otto ore | guardava solo film}
 ? Che cosa è diventato il russo per lui? {una finestra su un mondo nuovo | solo una materia | un lavoro}
+
+### Traduci
+Це́лый год я учи́л ру́сский ка́ждый день. | Це́лый год я учи́ла ру́сский ка́ждый день. = Per un anno intero ho studiato russo ogni giorno.
+Мне ка́жется, я уже́ понима́ю по-ру́сски. = Mi sembra di capire già il russo.
+Я никогда́ не забу́ду э́тот курс. = Non dimenticherò mai questo corso.
+Спаси́бо всем за по́мощь! = Grazie a tutti per l'aiuto!
+Ле́том я хочу́ пое́хать в Росси́ю. = D'estate voglio andare in Russia.
+Ру́сский язы́к тру́дный, но краси́вый. = Il russo è difficile ma bello.
+Я бу́ду продолжа́ть учи́ть ру́сский. = Continuerò a studiare russo.
 
 ## Giorno 365 | Esame finale e diploma
 obiettivo: Fare l'esame finale su tutto il corso e ottenere il diploma.
@@ -442,3 +519,12 @@ Un anno fa non sapevi leggere **А, Б, В**. Oggi leggi Čechov, scrivi lettere
 ? Che cosa è lo studio di una lingua, secondo il testo? {un inizio, non una fine | una fine | un esame}
 ? Che cosa consiglia il testo? {leggere, guardare film, parlare | smettere di studiare | studiare solo la grammatica}
 ? Che cosa vuol dire «Уда́чи!»? {Buona fortuna! | Arrivederci! | Complimenti!}
+
+### Traduci
+Поздравля́ю! Ты сдал экза́мен! | Поздравля́ю! Ты сдала́ экза́мен! = Congratulazioni! Hai superato l'esame!
+Э́то мой дипло́м. = Questo è il mio diploma.
+Я горжу́сь собо́й. = Sono fiero di me.
+Я сде́лал э́то! | Я сде́лала э́то! = Ce l'ho fatta!
+Тепе́рь я говорю́ по-ру́сски. = Ora parlo russo.
+Учи́ться никогда́ не по́здно! = Non è mai troppo tardi per imparare!
+До встре́чи в Москве́! = Ci vediamo a Mosca!
