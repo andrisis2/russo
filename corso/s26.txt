@@ -57,6 +57,16 @@ breve: **Где вы рабо́таете? — В ба́нке, в отде́л�
 > Scrivi «progetto» in russo → прое́кт
 ~ У меня́ совеща́ние в де́вять утра́. = Ho una riunione alle nove di mattina.
 
+### Traduci
+Мой брат рабо́тает в ма́ленькой фи́рме. = Mio fratello lavora in una piccola ditta.
+В како́м отде́ле вы рабо́таете? = In che reparto lavorate?
+Мой нача́льник сейча́с на совеща́нии. = Il mio capo ora è in riunione.
+У нас но́вый прое́кт. = Abbiamo un nuovo progetto.
+Зарпла́та у меня́ ма́ленькая. = Il mio stipendio è basso.
+Ско́лько сотру́дников в ва́шей компа́нии? = Quanti dipendenti ci sono nella vostra azienda?
+Совеща́ние бу́дет в де́сять часо́в. = La riunione sarà alle dieci.
+Нача́льник хо́чет, что́бы мы зако́нчили прое́кт в ма́е. = Il capo vuole che finiamo il progetto a maggio.
+
 ## Giorno 177 | Cercare lavoro
 obiettivo: Il lessico della ricerca di lavoro.
 breve: вака́нсия (posto vacante, offerta di lavoro), резюме́ (curriculum), собесе́дование (colloquio).
@@ -110,6 +120,16 @@ breve: **Я ищу́ рабо́ту.** — Cerco lavoro. **Я хочу́ отп�
 > Scrivi «esperienza» in russo → о́пыт
 ~ Меня́ пригласи́ли на собесе́дование! = Mi hanno invitato a un colloquio!
 
+### Traduci
+Он и́щет но́вую рабо́ту. = Sta cercando un nuovo lavoro.
+За́втра у меня́ собесе́дование. = Domani ho un colloquio di lavoro.
+У вас есть о́пыт рабо́ты? = Ha esperienza di lavoro?
+Я написа́л резюме́. | Я написа́ла резюме́. = Ho scritto il curriculum.
+В э́той компа́нии есть вака́нсия. = In questa azienda c'è un posto libero.
+Како́е у вас образова́ние? = Che formazione ha?
+Для э́той рабо́ты ну́жен о́пыт. = Per questo lavoro serve esperienza.
+У меня́ нет о́пыта, но я бы́стро учу́сь. = Non ho esperienza, ma imparo in fretta.
+
 ## Giorno 178 | Il colloquio
 obiettivo: Rispondere alle domande di un colloquio di lavoro.
 breve: **Расскажи́те о себе́.** — Mi parli di sé.
@@ -159,6 +179,16 @@ breve: **Почему́ вы хоти́те рабо́тать у нас?** — 
 ? «отве́тственный» vuol dire… {responsabile | rispondente | risposto}
 ~ Я отве́тственный и уме́ю рабо́тать в кома́нде. = Sono responsabile e so lavorare in squadra.
 
+### Traduci
+Кака́я у вас до́лжность? = Che ruolo ha?
+Како́й у тебя́ гра́фик? = Che orario di lavoro hai?
+Он о́чень отве́тственный челове́к. = È una persona molto responsabile.
+У нас хоро́шая кома́нда. = Abbiamo una buona squadra.
+У меня́ мно́го обя́занностей. = Ho molte mansioni.
+Почему́ вы хоти́те рабо́тать в на́шей компа́нии? = Perché vuole lavorare nella nostra azienda?
+Я рабо́таю в кома́нде из пяти́ челове́к. = Lavoro in una squadra di cinque persone.
+Каки́е у меня́ бу́дут обя́занности? = Quali saranno le mie mansioni?
+
 ## Giorno 179 | L'email formale
 obiettivo: Scrivere un'email di lavoro corretta.
 breve: Apertura: **Уважа́емый Ива́н Петро́вич!** / **Уважа́емая А́нна Серге́евна!** (nome + patronimico).
@@ -205,6 +235,16 @@ Nei contesti formali i russi si chiamano con **nome + patronimico** (il nome del
 ? Il patronimico di una donna con il padre Сергей è… {Серге́евна | Серге́евич | Серге́ева}
 ~ Зара́нее спаси́бо за отве́т. = Grazie in anticipo per la risposta.
 
+### Traduci
+Я отпра́вил вам докуме́нт. | Я отпра́вила вам докуме́нт. = Le ho inviato il documento.
+Вы получи́ли моё письмо́? = Ha ricevuto la mia lettera?
+Зара́нее спаси́бо! = Grazie in anticipo!
+Отпра́вьте, пожа́луйста, докуме́нты до пя́тницы. = Invii i documenti entro venerdì, per favore.
+Я получи́л пода́рок от ба́бушки. | Я получи́ла пода́рок от ба́бушки. = Ho ricevuto un regalo dalla nonna.
+Где мо́жно получи́ть докуме́нты? = Dove si possono ritirare i documenti?
+Я отпра́влю тебе́ письмо́ за́втра. = Ti mando la lettera domani.
+Спаси́бо, я получи́л ваш отве́т. | Спаси́бо, я получи́ла ваш отве́т. = Grazie, ho ricevuto la sua risposta.
+
 ## Giorno 180 | Riunioni e scadenze
 obiettivo: Parlare di compiti, scadenze e decisioni al lavoro.
 breve: обсужда́ть (discutere), предлага́ть (proporre), зада́ча (compito, obiettivo), срок (scadenza).
@@ -249,6 +289,16 @@ breve: отчёт = rapporto, relazione: **сдать отчёт** (consegnare i
 ? «зада́ча» vuol dire… {compito, obiettivo | domanda | dazio}
 ? «срок» vuol dire… {scadenza, termine | strada | fretta}
 ~ Отчёт ну́жно сдать к пя́тнице. = Il rapporto va consegnato entro venerdì.
+
+### Traduci
+Что вы предлага́ете? = Cosa propone?
+Мы обсужда́ем но́вый прое́кт. = Stiamo discutendo il nuovo progetto.
+Я не успе́ю зако́нчить отчёт. = Non farò in tempo a finire il rapporto.
+Како́й срок? — Пя́тница. = Qual è la scadenza? — Venerdì.
+Э́то тру́дная зада́ча. = È un compito difficile.
+Ты успе́л на по́езд? = Hai fatto in tempo a prendere il treno?
+Я предлага́ю пойти́ в рестора́н. = Propongo di andare al ristorante.
+Нача́льник хо́чет получи́ть отчёт за́втра. = Il capo vuole ricevere il rapporto domani.
 
 ## Giorno 181 | L'aspetto all'infinito
 obiettivo: Scegliere l'aspetto dopo verbi come «cominciare», «bisogna», «non si deve».
@@ -300,6 +350,16 @@ Dopo i verbi di inizio, fine, continuazione e abitudine l'infinito è **imperfet
 ? Я уста́л ___ . = Mi sono stancato di aspettare. {ждать | подожда́ть | ждал}
 ~ Уже́ по́здно, мне пора́. = È già tardi, devo andare.
 
+### Traduci
+Не на́до покупа́ть хлеб, у нас есть. = Non serve comprare il pane, ce l'abbiamo.
+Пора́ идти́ домо́й. = È ora di andare a casa.
+Не сто́ит е́хать туда́ на маши́не. = Non vale la pena andarci in macchina.
+Бесполе́зно звони́ть, он не отвеча́ет. = È inutile chiamare, non risponde.
+Я уста́л ждать. | Я уста́ла ждать. = Sono stanco di aspettare.
+В библиоте́ке нельзя́ говори́ть по телефо́ну. = In biblioteca non si può parlare al telefono.
+Продолжа́йте чита́ть, пожа́луйста. = Continuate a leggere, per favore.
+Пора́ встава́ть! = È ora di alzarsi!
+
 ## Giorno 182 | Ripasso della settimana
 obiettivo: Leggere il racconto del primo giorno in un nuovo lavoro.
 
@@ -320,3 +380,11 @@ obiettivo: Leggere il racconto del primo giorno in un nuovo lavoro.
 ? Che cosa è successo alla riunione? {hanno discusso un nuovo progetto | hanno festeggiato Ol'ga | hanno licenziato qualcuno}
 ? Entro quando deve scrivere il rapporto? {entro venerdì | entro lunedì | entro fine mese}
 ? Com'è stata la prima giornata per Ol'ga? {è molto contenta | è delusa | è stanchissima}
+
+### Traduci
+Нача́льник сказа́л, что совеща́ние бу́дет за́втра. = Il capo ha detto che la riunione sarà domani.
+Я не успе́л сде́лать зада́ние, потому́ что был на собесе́довании. | Я не успе́ла сде́лать зада́ние, потому́ что была́ на собесе́довании. = Non ho fatto in tempo a fare il compito perché ero a un colloquio.
+Компа́ния, в кото́рой я рабо́таю, о́чень больша́я. = L'azienda in cui lavoro è molto grande.
+Пора́ начина́ть совеща́ние. = È ora di cominciare la riunione.
+Мы обсужда́ли прое́кт два часа́. = Abbiamo discusso il progetto per due ore.
+Хотя́ у него́ нет о́пыта, его́ взя́ли на рабо́ту. = Anche se non ha esperienza, l'hanno assunto.

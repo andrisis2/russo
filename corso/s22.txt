@@ -232,7 +232,7 @@ breve: **Рейс заде́рживается.** — Il volo è in ritardo.
 ? Где ___ на рейс в Рим? = Dov'è il check-in per il volo per Roma? {регистра́ция | поса́дка | вы́лет}
 ? ___ начина́ется в де́сять. = L'imbarco inizia alle dieci. {Поса́дка | Посади́ть | Сади́тесь}
 ? Наш ___ заде́рживается. = Il nostro volo è in ritardo. {рейс | ре́йса | ваго́н}
-? Где мо́жно получи́ть ___ ? = Dove si ritira il bagaglio? {бага́ж | бага́жа | бага́же}
+? Где мо́жно получи́ть ___ ? = Dove si ritira il bagaglio? {бага́ж | багажа́ | багаже́}
 ? У меня́ пя́тый ___ . = Ho la carrozza cinque. {ваго́н | ме́сто | путь}
 ? «прилёт» vuol dire… {arrivo (aereo) | partenza (aereo) | volo}
 > Scrivi «orario» (dei treni) in russo → расписа́ние

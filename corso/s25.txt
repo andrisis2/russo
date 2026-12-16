@@ -52,6 +52,16 @@ In Russia si va da 2 a 5: **пятёрка** (5, ottimo), **четвёрка** (
 > Scrivi «esame» in russo → экза́мен
 ~ Ура́! Я сдал экза́мен! = Evviva! Ho passato l'esame!
 
+### Traduci
+Мой брат у́чится на второ́м ку́рсе. = Mio fratello è al secondo anno.
+За́втра у нас семина́р по исто́рии. = Domani abbiamo un seminario di storia.
+Вы сда́ли экза́мен? — Да, сда́ли! = Avete superato l'esame? — Sì!
+Кака́я у тебя́ оце́нка? = Che voto hai preso?
+Наш преподава́тель из Москвы́. = Il nostro docente è di Mosca.
+Моя́ сестра́ поступи́ла в университе́т. = Mia sorella si è iscritta all'università.
+Ско́лько экза́менов у тебя́ ле́том? = Quanti esami hai d'estate?
+На како́м факульте́те ты у́чишься? = In che facoltà studi?
+
 ## Giorno 170 | Imparare una lingua
 obiettivo: Parlare di come impari il russo.
 breve: повторя́ть (ripassare, ripetere), запомина́ть (memorizzare), переводи́ть (tradurre).
@@ -110,6 +120,16 @@ breve: **Как э́то перево́дится?** — Come si traduce?
 > я (переводи́ть) → перевожу́
 ~ Как э́то перево́дится на италья́нский? = Come si traduce in italiano?
 
+### Traduci
+Повтори́те э́то сло́во, пожа́луйста. = Ripeta questa parola, per favore.
+В твоём письме́ нет оши́бок. = Nella tua lettera non ci sono errori.
+Ру́сская грамма́тика о́чень тру́дная. = La grammatica russa è molto difficile.
+Я перевожу́ письмо́ для дру́га. = Traduco una lettera per un amico.
+Мне тру́дно запомина́ть но́вые слова́. = Per me è difficile memorizzare le parole nuove.
+Э́то хоро́ший перево́д. = È una buona traduzione.
+Я зна́ю его́ но́мер наизу́сть. = So il suo numero a memoria.
+Мне ну́жно рабо́тать над произноше́нием. = Devo lavorare sulla pronuncia.
+
 ## Giorno 171 | Il ragazzo che…: который
 obiettivo: Unire due frasi con «che» (кото́рый).
 breve: **кото́рый** = che, il quale: si accorda **in genere e numero** con la parola a cui si riferisce.
@@ -159,6 +179,16 @@ In russo prima di **кото́рый** la virgola è **obbligatoria**, e la fras
 ? Фильм, ___ мы смотре́ли, был интере́сный. {кото́рый | кото́рого | кото́рое}
 ? Э́то окно́, ___ выхо́дит в сад. = È la finestra che dà sul giardino. {кото́рое | кото́рый | кото́рая}
 ~ Э́то кни́га, кото́рую я чита́ю сейча́с. = È il libro che sto leggendo adesso.
+
+### Traduci
+Э́то мой друг, кото́рый живёт в Ри́ме. = Questo è il mio amico che abita a Roma.
+Где кни́га, кото́рую я купи́л? | Где кни́га, кото́рую я купи́ла? = Dov'è il libro che ho comprato?
+Э́то текст, кото́рый ну́жно вы́учить наизу́сть. = Questo è il testo da imparare a memoria.
+Де́вушка, кото́рая сиди́т у окна́, — моя́ сестра́. = La ragazza seduta vicino alla finestra è mia sorella.
+Я чита́ю кни́гу, кото́рую мне дала́ ма́ма. = Leggo il libro che mi ha dato la mamma.
+Мы смотре́ли фильм, кото́рый ты лю́бишь. = Abbiamo visto il film che ti piace.
+Ско́лько страни́ц в э́той кни́ге? = Quante pagine ci sono in questo libro?
+Лю́ди, кото́рые живу́т здесь, о́чень до́брые. = Le persone che abitano qui sono molto gentili.
 
 ## Giorno 172 | Который in tutti i casi
 obiettivo: Usare кото́рый con preposizioni e casi diversi.
@@ -210,6 +240,16 @@ In italiano «con cui», «di cui»: in russo la preposizione si mette **prima**
 ? писа́тель, кни́ги ___ я люблю́ = lo scrittore i cui libri amo {кото́рого | кото́рый | кото́рому}
 ~ Э́то друг, о кото́ром я тебе́ говори́л. = È l'amico di cui ti ho parlato.
 
+### Traduci
+Э́то де́вушка, с кото́рой я учу́сь. = Questa è la ragazza con cui studio.
+Дом, в кото́ром я живу́, о́чень ста́рый. = La casa in cui abito è molto vecchia.
+Э́то челове́к, кото́рому я звони́л. | Э́то челове́к, кото́рому я звони́ла. = Questa è la persona a cui ho telefonato.
+Э́то тру́дное упражне́ние. = È un esercizio difficile.
+Да́йте мне, пожа́луйста, ещё оди́н приме́р. = Mi dia ancora un esempio, per favore.
+Друг, у кото́рого я жил в Москве́, прие́дет к нам. | Друг, у кото́рого я жила́ в Москве́, прие́дет к нам. = L'amico da cui stavo a Mosca verrà da noi.
+Где зада́ние, о кото́ром ты говори́л? = Dov'è il compito di cui parlavi?
+Э́то упражне́ние, кото́рое я не понима́ю. = Questo è l'esercizio che non capisco.
+
 ## Giorno 173 | Ha detto che…: il discorso indiretto
 obiettivo: Riferire quello che gli altri dicono e chiedono.
 breve: Affermazioni: **что** — **Он сказа́л, что придёт.** (il tempo resta quello della frase originale!)
@@ -260,6 +300,16 @@ Con le parole interrogative si ripetono così come sono:
 ? Он ___ , что помо́жет. = Ha promesso che avrebbe aiutato. {обеща́л | обеща́ние | обеща́ть}
 ~ Он сказа́л, что придёт в семь. = Ha detto che sarebbe venuto alle sette.
 
+### Traduci
+Он сказа́л, что уста́л. = Ha detto che era stanco.
+Она́ спроси́ла, ско́лько сто́ит биле́т. = Ha chiesto quanto costa il biglietto.
+Я не зна́ю, есть ли у него́ маши́на. = Non so se ha la macchina.
+Врач сказа́л, что́бы я мно́го гуля́л. | Врач сказа́л, что́бы я мно́го гуля́ла. = Il medico mi ha detto di camminare molto.
+Он обеща́л, что позвони́т. = Ha promesso che avrebbe chiamato.
+Нам сообщи́ли, что по́езд опа́здывает. = Ci hanno comunicato che il treno è in ritardo.
+Спроси́ его́, придёт ли он за́втра. = Chiedigli se verrà domani.
+Я спроси́л, как пройти́ к вокза́лу. | Я спроси́ла, как пройти́ к вокза́лу. = Ho chiesto come si arriva alla stazione.
+
 ## Giorno 174 | Perché e quindi
 obiettivo: Dare spiegazioni e trarre conseguenze.
 breve: **почему́?** (perché?) → **потому́ что** (perché, causa) · **поэ́тому** (perciò, quindi).
@@ -308,6 +358,16 @@ breve: **несмотря́ на** + accusativo = nonostante: несмотря́
 ? ___ шёл дождь, мы оста́лись до́ма. = Siccome pioveva, siamo rimasti a casa. {Так как | Поэ́тому | Хотя́}
 ~ Я был бо́лен, поэ́тому не пришёл. = Ero malato, quindi non sono venuto.
 
+### Traduci
+Почему́ ты у́чишь ру́сский? = Perché studi il russo?
+Я опозда́л, потому́ что не́ было авто́буса. | Я опозда́ла, потому́ что не́ было авто́буса. = Sono arrivato in ritardo perché non c'era l'autobus.
+Шёл дождь, поэ́тому мы не пошли́ гуля́ть. = Pioveva, quindi non siamo andati a fare una passeggiata.
+Хотя́ я уста́л, я пошёл на рабо́ту. | Хотя́ я уста́ла, я пошла́ на рабо́ту. = Anche se ero stanco, sono andato al lavoro.
+Так как у меня́ нет маши́ны, я е́зжу на метро́. = Siccome non ho la macchina, vado in metro.
+Несмотря́ на пого́ду, мы пое́хали на мо́ре. = Nonostante il tempo, siamo andati al mare.
+Почему́ ты не звони́л? — У меня́ не́ было вре́мени. = Perché non hai chiamato? — Non avevo tempo.
+Я люблю́ зи́му, потому́ что люблю́ снег. = Amo l'inverno perché amo la neve.
+
 ## Giorno 175 | Ripasso della settimana
 obiettivo: Leggere la vita di uno studente universitario.
 
@@ -328,3 +388,11 @@ obiettivo: Leggere la vita di uno studente universitario.
 ? Com'è il professore di economia? {molto severo | molto simpatico | sempre in ritardo}
 ? Perché Dima studia l'italiano? {vuole lavorare in Italia | ha una ragazza italiana | è obbligatorio}
 ? Quale esame ha passato la settimana scorsa? {matematica | economia | italiano}
+
+### Traduci
+Преподава́тель сказа́л, что экза́мен бу́дет в пя́тницу. = Il docente ha detto che l'esame sarà venerdì.
+Я не зна́ю, сдал ли он экза́мен. = Non so se ha superato l'esame.
+Я повторя́ю грамма́тику, потому́ что за́втра экза́мен. = Ripasso la grammatica perché domani c'è l'esame.
+Студе́нт, кото́рый сиди́т ря́дом со мной, из Ита́лии. = Lo studente seduto accanto a me viene dall'Italia.
+Хотя́ упражне́ние тру́дное, я его́ сде́лал. | Хотя́ упражне́ние тру́дное, я его́ сде́лала. = Anche se l'esercizio è difficile, l'ho fatto.
+Почему́ ты не пришёл на семина́р? = Perché non sei venuto al seminario?
