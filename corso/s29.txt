@@ -54,6 +54,16 @@ breve: **А как ты ду́маешь?** / **А како́е у вас мне
 ? Како́е у вас ___ ? = Qual è la sua opinione? {мне́ние | ду́мать | мне́нию}
 ~ По-мо́ему, э́то хоро́шая иде́я. = Secondo me è una buona idea.
 
+### Traduci
+По-мо́ему, э́то о́чень интере́сная кни́га. = Secondo me è un libro molto interessante.
+Мне ка́жется, что за́втра бу́дет дождь. = Mi sembra che domani pioverà.
+Я счита́ю, что он хоро́ший челове́к. = Ritengo che sia una brava persona.
+Я уве́рен, что ты сдашь экза́мен. | Я уве́рена, что ты сдашь экза́мен. = Sono sicuro che supererai l'esame.
+Како́е твоё мне́ние? = Qual è la tua opinione?
+На мой взгляд, ру́сский язы́к о́чень краси́вый. = Dal mio punto di vista, la lingua russa è molto bella.
+Что ты ду́маешь об э́том? = Cosa ne pensi?
+Мне ка́жется, ты уста́л. | Мне ка́жется, ты уста́ла. = Mi sembri stanco.
+
 ## Giorno 198 | D'accordo o no?
 obiettivo: Dire se sei d'accordo, in parte o per niente.
 breve: **Я согла́сен / согла́сна (с тобо́й).** — Sono d'accordo (con te). **Ты прав / права́.** — Hai ragione.
@@ -104,6 +114,16 @@ breve: **Я не согла́сен.** — Non sono d'accordo.
 ? Вы ___ . = Ha ragione (Lei). {пра́вы | прав | права́}
 ~ Я с тобо́й согла́сен. = Sono d'accordo con te.
 
+### Traduci
+Мы согла́сны с ва́ми. = Siamo d'accordo con voi.
+Вы пра́вы, э́то до́рого. = Ha ragione, è caro.
+Наоборо́т, мне о́чень нра́вится! = Al contrario, mi piace moltissimo!
+Вряд ли мы успе́ем. = Difficilmente faremo in tempo.
+Э́то не совсе́м так. = Non è proprio così.
+Я не согла́сен с нача́льником. | Я не согла́сна с нача́льником. = Non sono d'accordo con il capo.
+Ты согла́сен? — Коне́чно! = Sei d'accordo? — Certo!
+Вряд ли он зна́ет отве́т. = Difficilmente sa la risposta.
+
 ## Giorno 199 | Argomentare
 obiettivo: Costruire un ragionamento ordinato.
 breve: Ordine: **во-пе́рвых, во-вторы́х, в-тре́тьих** (in primo, secondo, terzo luogo).
@@ -153,6 +173,16 @@ breve: Valutare: **с одно́й стороны́… с друго́й сто�
 ? ___ мы реши́ли оста́ться. = Alla fine abbiamo deciso di restare. {В ито́ге | В нача́ле | Во-пе́рвых}
 ? «наприме́р» vuol dire… {per esempio | per primo | per niente}
 ~ С одно́й стороны́, го́род удо́бный, с друго́й стороны́, он шу́мный. = Da una parte la città è comoda, dall'altra è rumorosa.
+
+### Traduci
+Во-пе́рвых, у меня́ нет вре́мени, во-вторы́х, нет де́нег. = In primo luogo non ho tempo, in secondo luogo non ho soldi.
+Кро́ме того́, я пло́хо зна́ю доро́гу. = Inoltre conosco male la strada.
+Он уста́л, одна́ко продолжа́л рабо́тать. = Era stanco, tuttavia continuava a lavorare.
+Бы́ло хо́лодно. Тем не ме́нее мы пошли́ гуля́ть. = Faceva freddo. Ciononostante siamo andati a fare una passeggiata.
+В ито́ге мы пое́хали на по́езде. = Alla fine siamo andati in treno.
+Я люблю́ ру́сскую ку́хню, наприме́р, борщ. = Mi piace la cucina russa, per esempio il boršč.
+С одно́й стороны́, рабо́та интере́сная, с друго́й стороны́, зарпла́та ма́ленькая. = Da una parte il lavoro è interessante, dall'altra lo stipendio è basso.
+Наприме́р, я ка́ждый день чита́ю по-ру́сски. = Per esempio, ogni giorno leggo in russo.
 
 ## Giorno 200 | Le notizie
 obiettivo: Il lessico dei giornali e dei telegiornali.
@@ -208,6 +238,16 @@ breve: СМИ = mass media (сре́дства ма́ссовой информа
 ? Э́то бы́ло гла́вное ___ го́да. = È stato l'evento dell'anno. {собы́тие | со́бытия | собы́ть}
 ? «СМИ» vuol dire… {mass media | servizi segreti | ministero}
 ~ Ка́ждое у́тро я чита́ю но́вости в интерне́те. = Ogni mattina leggo le notizie online.
+
+### Traduci
+Ты чита́л но́вости сего́дня? = Hai letto le notizie oggi?
+Я написа́л статью́ о Москве́. | Я написа́ла статью́ о Москве́. = Ho scritto un articolo su Mosca.
+Э́то бы́ло ва́жное собы́тие. = È stato un avvenimento importante.
+Я чита́л интере́сное интервью́. | Я чита́ла интере́сное интервью́. = Ho letto un'intervista interessante.
+Ве́чером мы смо́трим но́вости по телеви́зору. = La sera guardiamo il telegiornale in TV.
+Газе́ты сообща́ют, что це́ны расту́т. = I giornali riferiscono che i prezzi aumentano.
+По да́нным ба́нка, инфля́ция па́дает. = Secondo i dati della banca, l'inflazione scende.
+В э́той статье́ мно́го оши́бок. = In questo articolo ci sono molti errori.
 
 ## Giorno 201 | Stato e società
 obiettivo: Il lessico di base della politica e della società.
@@ -267,6 +307,16 @@ breve: **Вы́боры прохо́дят ка́ждые пять лет.** —
 ? В стране́ не́сколько ___ . = Nel paese ci sono diversi partiti. {па́ртий | па́ртии | па́ртиев}
 ~ Прави́тельство при́няло но́вый зако́н. = Il governo ha approvato una nuova legge.
 
+### Traduci
+Когда́ бу́дут вы́боры? = Quando ci saranno le elezioni?
+Кто президе́нт Ита́лии? = Chi è il presidente dell'Italia?
+Э́то но́вый зако́н. = È una nuova legge.
+В на́шей стране́ мно́го па́ртий. = Nel nostro paese ci sono molti partiti.
+Он граждани́н Росси́и. = È cittadino russo.
+Прави́тельство обсужда́ет но́вый бюдже́т. = Il governo discute il nuovo bilancio.
+В э́той стране́ вся власть у президе́нта. = In questo paese tutto il potere è nelle mani del presidente.
+Зако́н есть зако́н. = La legge è la legge.
+
 ## Giorno 202 | Leggere una notizia
 obiettivo: Capire la struttura e i verbi tipici di una notizia.
 breve: произойти́ (accadere): **Что произошло́?** — Che cosa è successo?
@@ -316,6 +366,16 @@ Una notizia risponde a: **что? где? когда́? кто? почему́?*
 ? «состоя́ться» vuol dire… {avere luogo | stare in piedi | consistere}
 ~ Что произошло́? = Che cosa è successo?
 
+### Traduci
+Что с тобо́й произошло́? = Cosa ti è successo?
+Конце́рт состои́тся в суббо́ту. = Il concerto si terrà sabato.
+Президе́нт заяви́л, что вы́боры бу́дут в ма́е. = Il presidente ha dichiarato che le elezioni saranno a maggio.
+По слова́м врача́, всё хорошо́. = Secondo il medico va tutto bene.
+Жи́тели го́рода лю́бят свой парк. = Gli abitanti della città amano il loro parco.
+Встре́ча не состоя́лась. = L'incontro non ha avuto luogo.
+Э́то произошло́ два го́да наза́д. = È successo due anni fa.
+По слова́м жи́телей, здесь о́чень ти́хо. = Secondo gli abitanti qui è molto tranquillo.
+
 ## Giorno 203 | Ripasso della settimana
 obiettivo: Leggere un breve dibattito.
 
@@ -334,3 +394,11 @@ obiettivo: Leggere un breve dibattito.
 ? Perché Sergej non è d'accordo? {fa il tassista | abita in centro | ama guidare}
 ? Che cosa pensa Mark? {che i negozi perderanno clienti | che è un'ottima idea | che l'aria sarà più pulita}
 ? Quanti abitanti sono a favore? {il 60% | il 40% | la metà}
+
+### Traduci
+По-мо́ему, э́то была́ хоро́шая статья́. = Secondo me era un buon articolo.
+Я не уве́рен, что вы́боры состоя́тся. | Я не уве́рена, что вы́боры состоя́тся. = Non sono sicuro che le elezioni avranno luogo.
+Жи́тели не согла́сны с но́вым зако́ном. = Gli abitanti non sono d'accordo con la nuova legge.
+Мне ка́жется, но́вости сего́дня плохи́е. = Mi sembra che oggi le notizie siano brutte.
+Вряд ли что́-то произошло́. = Difficilmente è successo qualcosa.
+Он заяви́л, что не согла́сен. = Ha dichiarato di non essere d'accordo.

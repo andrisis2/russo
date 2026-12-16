@@ -70,7 +70,7 @@ _PRIMA = re.compile(r"([А-Яа-яЁё́]+) $")
 def dopo_proclitico(testo, start):
     """Vero se la parola che comincia in «start» segue un monosillabo accentato
     (не́ был, за́ городом, на́ дом): in quel caso è atona e non va accentata."""
-    m = _PRIMA.search(testo[max(0, start - 8):start])
+    m = _PRIMA.search(testo[max(0, start - 40):start])
     return bool(m) and ACC in m.group(1) and n_vocali(m.group(1)) == 1
 
 def hash36(s):
@@ -667,13 +667,16 @@ def controlla_testo(idx, morph, testo, f, n, dove, mancanti):
 # ---------------------------------------------------------------------------
 # Frasi da tradurre (### Traduci): solo parole già introdotte
 # ---------------------------------------------------------------------------
-# Nomi di persona e di città italiane: si usano liberamente nelle frasi (non
-# sono vocaboli da imparare). I nomi russi si declinano: conta il lemma.
+# Nomi di persona (anche di russi famosi), di città italiane e di luoghi russi:
+# si usano liberamente nelle frasi (non sono vocaboli da imparare). I nomi russi
+# si declinano: conta il lemma.
 NOMI_OK = set('''
 марко анна иван маша мария ольга олег лена елена саша наташа андрей дима дмитрий катя таня петя пётр миша
 нина вера борис сергей антон джулия лаура паоло джузеппе лука франческа джованни алессандро кьяра
 никита игорь павел николай коля ирина света светлана юля юлия максим алексей алёша аня оля вика
 виктор татьяна людмила галина зоя соня полина даша дарья маргарита рита костя константин вадим
+пушкин толстой чехов достоевский булгаков ахматова гоголь тургенев чайковский гагарин
+петербург новосибирск владивосток казань сочи байкал нева волга урал
 милан венеция флоренция неаполь турин болонья генуя сицилия
 '''.replace('ё', 'е').split())
 RE_TOK = re.compile(r'[а-яё]+(?:-[а-яё]+)*')

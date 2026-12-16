@@ -60,6 +60,16 @@ Richiama qualcosa che l'altro sa già: «ma, dopotutto, del resto».
 > Scrivi «E allora?» → Ну и что?
 ~ Я же тебе́ говори́л! = Te l'avevo detto!
 
+### Traduci
+Ты же зна́ешь, что я не люблю́ ко́фе! = Lo sai che non mi piace il caffè!
+Ведь сего́дня суббо́та! = Ma oggi è sabato!
+Ну, как дела́? = Allora, come va?
+Э́то и́менно то, что я хоте́л. | Э́то и́менно то, что я хоте́ла. = È proprio quello che volevo.
+— Э́то до́рого. — Вот и́менно! = — È caro. — Appunto!
+Вот э́то да! Како́й большо́й арбу́з! = Ma dai! Che anguria enorme!
+Мы живём в том же до́ме. = Abitiamo nella stessa casa.
+— Я не сдал экза́мен. — Ну и что? = — Non ho superato l'esame. — E allora?
+
 ## Giorno 282 | Разве, неужели, -то, уж
 obiettivo: Esprimere dubbio, sorpresa e contrasto.
 breve: **Неуже́ли?** = Davvero?! (sorpresa): **Неуже́ли ты всё сде́лал?** — Davvero hai fatto tutto?
@@ -112,6 +122,16 @@ Attaccata a un pronome o a un nome, mette in contrasto: **Я-то зна́ю, а
 ? «Ра́зве э́то пра́вда?» vuol dire… {Ma è vero? (non ci credo) | È vero, lo so | Dimmi la verità}
 > Scrivi «Non può essere!» → Не мо́жет быть!
 ~ Ра́зве э́то пра́вда? = Ma è vero?
+
+### Traduci
+Неуже́ли ты уже́ верну́лся? = Davvero sei già tornato?
+Ра́зве ты не знал? = Possibile che non lo sapessi?
+Э́то пра́вда? = È vero?
+— Я вы́играл! — Не мо́жет быть! = — Ho vinto! — Non può essere!
+Уж ты-то до́лжен э́то знать! = Proprio tu dovresti saperlo!
+Пра́вда? Я не знал. | Пра́вда? Я не зна́ла. = Davvero? Non lo sapevo.
+Неуже́ли э́то так тру́дно? = Davvero è così difficile?
+Скажи́ пра́вду! = Di' la verità!
 
 ## Giorno 283 | Reazioni e intercalari
 obiettivo: Reagire in modo naturale in una conversazione.
@@ -171,6 +191,16 @@ breve: Intercalari: **коро́че** (insomma), **кста́ти** (a proposit
 ? «У́жас!» vuol dire… {Che orrore! | Che fame! | Che bello!}
 > Scrivi «a proposito» → кста́ти
 ~ Как здо́рово, что ты пришёл! = Che bello che sei venuto!
+
+### Traduci
+Ничего́ себе́! Кака́я больша́я кварти́ра! = Però! Che appartamento grande!
+Ла́дно, я согла́сен. | Ла́дно, я согла́сна. = Va bene, sono d'accordo.
+— Я купи́л маши́ну. — Да ла́дно! Кру́то! = — Ho comprato una macchina. — Ma dai! Forte!
+Како́й у́жас! = Che orrore!
+Кста́ти, где ты живёшь? = A proposito, dove abiti?
+Че́стно говоря́, мне не понра́вился фильм. = A dire il vero, il film non mi è piaciuto.
+В о́бщем, всё бы́ло хорошо́. = Insomma, è andato tutto bene.
+Здо́рово! Мы е́дем на мо́ре! = Fantastico! Andiamo al mare!
 
 ## Giorno 284 | Saluti informali
 obiettivo: Salutare come i russi tra amici.
@@ -235,6 +265,16 @@ Le risposte: **Норма́льно.** **Ничего́.** (abbastanza bene) **�
 > Scrivi «Alla prossima!» → До встре́чи!
 ~ Ну всё, мне пора́. До ско́рого! = Bene, devo andare. A presto!
 
+### Traduci
+Что у тебя́ но́вого? = Che c'è di nuovo da te?
+До встре́чи в понеде́льник! = Ci vediamo lunedì!
+Всего́ хоро́шего! = Tante belle cose!
+Счастли́во! Пиши́! = Stammi bene! Scrivi!
+Здоро́во, Ива́н! Как жизнь? = Ciao, Ivan! Come va la vita?
+Мы так давно́ не ви́делись! = È da tanto che non ci vediamo!
+Переда́й приве́т бра́ту! = Saluta tuo fratello!
+Ну, до ско́рого! = Allora, a presto!
+
 ## Giorno 285 | I diminutivi
 obiettivo: Riconoscere e usare i diminutivi affettuosi.
 breve: Suffissi: **-ик** (дом → до́мик), **-ок** (друг → дружо́к), **-очка/-ечка** (ма́ма → ма́мочка), **-енька** (дочь → до́ченька).
@@ -293,6 +333,16 @@ I russi usano i diminutivi di continuo, soprattutto parlando di cibo e di tempo:
 ? Alla persona amata si può dire… {со́лнышко | соло́нка | солда́т}
 > ма́ма (diminutivo con -очка) → ма́мочка
 ~ Хо́чешь ча́шечку ко́фе? = Vuoi una tazzina di caffè?
+
+### Traduci
+Подожди́те мину́точку! = Aspetti un attimino!
+Мо́жно ча́шечку ча́я? = Posso avere una tazzina di tè?
+Како́й ми́лый до́мик! = Che casetta carina!
+За́йчик, иди́ сюда́! = Tesoro, vieni qui!
+Приве́т, дружо́к! = Ciao, amichetto!
+Ма́мочка, где ты? = Mammina, dove sei?
+Ты моё со́лнышко! = Sei il mio sole!
+Она́ о́чень ми́лая де́вушка. = È una ragazza molto carina.
 
 ## Giorno 286 | Nomi, patronimici, soprannomi
 obiettivo: Capire come funzionano i nomi russi.
@@ -354,6 +404,15 @@ Il cognome si accorda al genere: **Че́хов / Че́хова**, **Толст
 > Scrivi «cognome» → фами́лия
 ~ Как ва́ше и́мя и о́тчество? = Come si chiama (nome e patronimico)?
 
+### Traduci
+Как ва́ше о́тчество? = Qual è il suo patronimico?
+Кака́я у тебя́ фами́лия? = Qual è il tuo cognome?
+Моё по́лное и́мя — Мари́я. = Il mio nome completo è Maria.
+Како́е у тебя́ бы́ло про́звище в шко́ле? = Che soprannome avevi a scuola?
+Друзья́ называ́ют меня́ Са́шей. = Gli amici mi chiamano Saša.
+Напиши́те и́мя и фами́лию. = Scriva nome e cognome.
+Как вы называ́ете э́то по-ру́сски? = Come lo chiamate in russo?
+
 ## Giorno 287 | Ripasso della settimana
 obiettivo: Leggere una chiacchierata tra amiche piena di particelle.
 
@@ -375,3 +434,11 @@ obiettivo: Leggere una chiacchierata tra amiche piena di particelle.
 ? Perché Lena ha cambiato lavoro? {le offrivano il doppio | il capo era antipatico | voleva trasferirsi}
 ? Qual è la novità di Nataša? {suo figlio è andato a scuola | si è sposata | ha comprato casa}
 ? Che cosa succede al tè di Lena? {si sta raffreddando | è troppo dolce | è finito}
+
+### Traduci
+Ну что, давно́ не ви́делись! = Allora, da quanto tempo!
+Кста́ти, как твоя́ фами́лия? = A proposito, qual è il tuo cognome?
+Неуже́ли ты не по́мнишь моё и́мя? = Davvero non ricordi il mio nome?
+Че́стно говоря́, я не зна́ю. = A dire il vero, non lo so.
+Вот э́то да! Како́й краси́вый до́мик! = Accidenti! Che bella casetta!
+Ла́дно, до встре́чи! = Va bene, alla prossima!

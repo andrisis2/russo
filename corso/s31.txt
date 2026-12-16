@@ -53,6 +53,16 @@ Alcuni verbi in **-ти** fanno **-я**: **прийти́ → придя́**, **
 > сде́лать → gerundio → сде́лав
 ~ Что случи́лось? = Che cosa è successo?
 
+### Traduci
+Прочита́в кни́гу, я дал её бра́ту. | Прочита́в кни́гу, я дала́ её бра́ту. = Dopo aver letto il libro, l'ho dato a mio fratello.
+Ничего́ не случи́лось. = Non è successo niente.
+Сде́лав зада́ние, он пошёл гуля́ть. = Dopo aver fatto il compito, è andato a fare una passeggiata.
+Фильм оказа́лся интере́сным. = Il film si è rivelato interessante.
+Верну́вшись из Москвы́, она́ начала́ учи́ть ру́сский. = Tornata da Mosca, ha cominciato a studiare il russo.
+Купи́в биле́ты, мы пошли́ в кино́. = Dopo aver comprato i biglietti, siamo andati al cinema.
+Получи́в письмо́, я сра́зу отве́тил. | Получи́в письмо́, я сра́зу отве́тила. = Ricevuta la lettera, ho risposto subito.
+Э́то случи́лось ле́том. = È successo d'estate.
+
 ## Giorno 212 | Prima, poi, alla fine
 obiettivo: Collegare gli eventi di un racconto.
 breve: снача́ла → пото́м / зате́м → наконе́ц / в конце́ концо́в (prima → poi → infine).
@@ -100,6 +110,16 @@ breve: к сча́стью (per fortuna) · к сожале́нию (purtroppo).
 ? ___ пришла́ весна́! = Finalmente è arrivata la primavera! {Наконе́ц | Снача́ла | Вдруг}
 ~ К сча́стью, у меня́ был фона́рик. = Per fortuna avevo una torcia.
 
+### Traduci
+Одна́жды мы пое́хали на мо́ре. = Una volta siamo andati al mare.
+Снача́ла мы пошли́ в музе́й, зате́м в рестора́н. = Prima siamo andati al museo, poi al ristorante.
+К сча́стью, по́езд не опозда́л. = Per fortuna il treno non è arrivato in ritardo.
+Внеза́пно пошёл снег. = All'improvviso ha cominciato a nevicare.
+В конце́ концо́в всё бы́ло хорошо́. = Alla fine è andato tutto bene.
+К сожале́нию, я не могу́ прийти́. = Purtroppo non posso venire.
+Он прочита́л письмо́, зате́м позвони́л мне. = Ha letto la lettera, poi mi ha chiamato.
+Внеза́пно в ко́мнату вошла́ ко́шка. = All'improvviso nella stanza è entrato un gatto.
+
 ## Giorno 213 | L'aspetto nel racconto
 obiettivo: Usare bene i due aspetti in un racconto lungo.
 breve: Imperfettivo = descrizione, sfondo, abitudini, azioni in corso: **Шёл снег. Лю́ди спеши́ли домо́й.**
@@ -143,6 +163,16 @@ Pensa a un film:
 ? Мы до́лго ___ . = Abbiamo parlato a lungo. {разгова́ривали | поговори́ли | разговори́лись}
 ? Что здесь ___ ? = Che cosa succede qui? {происхо́дит | произошло́ | произойдёт}
 ~ Что здесь происхо́дит? = Che cosa succede qui?
+
+### Traduci
+Что у вас происхо́дит? = Cosa succede da voi?
+Вчера́ я ра́но засну́л. | Вчера́ я ра́но засну́ла. = Ieri mi sono addormentato presto.
+Был ве́чер, де́ти спа́ли. = Era sera, i bambini dormivano.
+Я чита́л кни́гу и засну́л. | Я чита́ла кни́гу и засну́ла. = Leggevo un libro e mi sono addormentato.
+Мы у́жинали, когда́ пришли́ го́сти. = Stavamo cenando quando sono arrivati gli ospiti.
+Я так уста́л, что сра́зу засну́л. | Я так уста́ла, что сра́зу засну́ла. = Ero così stanco che mi sono addormentato subito.
+Э́то происхо́дит ка́ждый год. = Succede ogni anno.
+Когда́ я пришёл, все сиде́ли за столо́м. | Когда́ я пришла́, все сиде́ли за столо́м. = Quando sono arrivato, erano tutti seduti a tavola.
 
 ## Giorno 214 | Biografie
 obiettivo: Raccontare la vita di una persona.
@@ -198,6 +228,16 @@ breve: жизнь (vita), судьба́ (destino), смерть (morte).
 ? «судьба́» vuol dire… {destino | sabato | giudice}
 ~ Он вы́рос в большо́й семье́. = Crebbe in una famiglia numerosa.
 
+### Traduci
+Моя́ ба́бушка родила́сь в дере́вне. = Mia nonna è nata in campagna.
+Он око́нчил университе́т два го́да наза́д. = Si è laureato due anni fa.
+Мы перее́хали в но́вую кварти́ру. = Ci siamo trasferiti in un nuovo appartamento.
+Его́ де́душка у́мер в про́шлом году́. = Suo nonno è morto l'anno scorso.
+Э́то судьба́! = È il destino!
+Он вы́рос в дере́вне, а пото́м перее́хал в го́род. = È cresciuto in campagna e poi si è trasferito in città.
+По́сле сме́рти му́жа она́ перее́хала к до́чери. = Dopo la morte del marito si è trasferita dalla figlia.
+Когда́ ты око́нчил шко́лу? = Quando hai finito la scuola?
+
 ## Giorno 215 | Un po' di storia
 obiettivo: Il lessico essenziale per parlare della storia russa.
 breve: царь (zar), импе́рия, револю́ция (1917), война́ (guerra), побе́да (vittoria).
@@ -248,6 +288,16 @@ breve: **Пётр Пе́рвый основа́л Петербу́рг в 1703 �
 ? «побе́да» vuol dire… {vittoria | pranzo | sconfitta}
 ? Pietro I si dice… {Пётр Пе́рвый | Пётр Оди́н | Пе́рвый Пётр}
 ~ Война́ зако́нчилась в 1945 году́. = La guerra finì nel 1945.
+
+### Traduci
+Э́то бы́ло вре́мя царе́й. = Era l'epoca degli zar.
+Мой де́душка был на войне́. = Mio nonno è stato in guerra.
+Э́то была́ больша́я побе́да! = È stata una grande vittoria!
+Война́ — э́то всегда́ пло́хо. = La guerra è sempre una brutta cosa.
+Мы чита́ли кни́гу о револю́ции. = Abbiamo letto un libro sulla rivoluzione.
+Э́то был сою́з двух стран. = Era un'alleanza fra due paesi.
+Импе́рия была́ о́чень большо́й. = L'impero era molto grande.
+После́дний царь Росси́и — Никола́й Второ́й. = L'ultimo zar della Russia è Nicola II.
 
 ## Giorno 216 | Grandi scrittori
 obiettivo: Parlare di libri e scrittori russi.
@@ -308,6 +358,16 @@ breve: **«Война́ и мир» — рома́н Толсто́го.** (di T
 ? «стихи́» vuol dire… {poesie, versi | stili | storie}
 ~ Я люблю́ расска́зы Че́хова. = Amo i racconti di Čechov.
 
+### Traduci
+Кто твой люби́мый писа́тель? = Chi è il tuo scrittore preferito?
+Я чита́ю интере́сный рома́н. = Sto leggendo un romanzo interessante.
+Мой брат пи́шет стихи́. = Mio fratello scrive poesie.
+Мне нра́вится э́тот расска́з. = Mi piace questo racconto.
+Геро́й рома́на — молодо́й врач. = Il protagonista del romanzo è un giovane medico.
+Ты чита́л Че́хова? = Hai letto Čechov?
+Э́то изве́стное произведе́ние. = È un'opera famosa.
+Я чита́ю Толсто́го по-ру́сски. = Leggo Tolstoj in russo.
+
 ## Giorno 217 | Ripasso della settimana
 obiettivo: Leggere la biografia di Puškin.
 
@@ -328,3 +388,11 @@ obiettivo: Leggere la biografia di Puškin.
 ? Perché fu mandato in esilio? {le sue poesie non piacevano allo zar | aveva combattuto un duello | aveva debiti}
 ? Chi era Natal'ja Gončarova? {sua moglie | sua sorella | la sua balia}
 ? Come morì Puškin? {ferito in un duello | di malattia | in guerra}
+
+### Traduci
+Прочита́в рома́н, я до́лго ду́мал о его́ геро́ях. | Прочита́в рома́н, я до́лго ду́мала о его́ геро́ях. = Dopo aver letto il romanzo, ho pensato a lungo ai suoi personaggi.
+Писа́тель роди́лся в ма́леньком го́роде. = Lo scrittore è nato in una piccola città.
+Че́рез год он перее́хал за грани́цу. = Un anno dopo si è trasferito all'estero.
+К сча́стью, никто́ не у́мер. = Per fortuna non è morto nessuno.
+Что случи́лось по́сле револю́ции? = Cos'è successo dopo la rivoluzione?
+Его́ стихи́ зна́ют все. = Le sue poesie le conoscono tutti.

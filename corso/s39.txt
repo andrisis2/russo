@@ -56,6 +56,16 @@ I russi lo chiamano **ЗОЖ** (**здоро́вый о́браз жи́зни**
 > кури́ть (я) → курю́
 ~ Кури́ть — о́чень вре́дная привы́чка. = Fumare è un'abitudine molto dannosa.
 
+### Traduci
+Я стара́юсь не есть сла́дкое. = Cerco di non mangiare dolci.
+Ты ку́ришь? — Нет, бро́сил. | Ты ку́ришь? — Нет, бро́сила. = Fumi? — No, ho smesso.
+Мы пло́хо высыпа́емся. = Dormiamo poco.
+У меня́ плоха́я привы́чка: я ем но́чью. = Ho una cattiva abitudine: mangio di notte.
+Я не пью алкого́ль. = Non bevo alcolici.
+Сон о́чень ва́жен. = Il sonno è molto importante.
+Как ты пита́ешься? = Come ti alimenti?
+Како́й у тебя́ о́браз жи́зни? = Che stile di vita fai?
+
 ## Giorno 268 | In palestra
 obiettivo: Parlare dell'allenamento.
 breve: **трениро́вка** = allenamento; **тренирова́ться** = allenarsi; **тре́нер** = allenatore.
@@ -113,6 +123,16 @@ breve: **Три подхо́да по де́сять раз.** — Tre serie da 
 ? «тре́нер» è… {l'allenatore | il treno | l'atleta}
 > Scrivi «nuoto» → пла́вание
 ~ По́сле трениро́вки у меня́ боля́т мы́шцы. = Dopo l'allenamento mi fanno male i muscoli.
+
+### Traduci
+У меня́ трениро́вка в семь. = Ho allenamento alle sette.
+Мой тре́нер — бы́вший чемпио́н. = Il mio allenatore è un ex campione.
+Я трениру́юсь ка́ждый день. = Mi alleno ogni giorno.
+Бег — мой люби́мый спорт. = La corsa è il mio sport preferito.
+Пла́вание о́чень поле́зно. = Il nuoto fa molto bene.
+Сде́лай ещё оди́н подхо́д. = Fai ancora una serie.
+У меня́ боля́т все мы́шцы. = Mi fanno male tutti i muscoli.
+Брат кача́ется в спортза́ле три ра́за в неде́лю. = Mio fratello fa pesi in palestra tre volte a settimana.
 
 ## Giorno 269 | Dal medico (2)
 obiettivo: Descrivere una malattia e capire le indicazioni del medico.
@@ -173,6 +193,16 @@ In Russia il medico di base si trova nella **поликли́ника** (poliamb
 > Scrivi «malattia» → боле́знь
 ~ Выздора́вливай скоре́е! = Guarisci presto!
 
+### Traduci
+Ты заболе́л? — Да, у меня́ грипп. = Ti sei ammalato? — Sì, ho l'influenza.
+Врач ле́чит больны́х. = Il medico cura i malati.
+Когда́ ты вы́здоровеешь, мы пойдём в кино́. = Quando guarirai andremo al cinema.
+Где поликли́ника? = Dov'è il poliambulatorio?
+У меня́ ни́зкое давле́ние. = Ho la pressione bassa.
+За́втра я сдаю́ ана́лизы. = Domani faccio le analisi.
+Э́то опа́сная боле́знь? = È una malattia pericolosa?
+Больно́й спит. = Il paziente dorme.
+
 ## Giorno 270 | Emergenze
 obiettivo: Chiedere aiuto in un'emergenza.
 breve: Numero unico: **112**. **Вы́зовите ско́рую!** — Chiamate un'ambulanza! (**ско́рая по́мощь**)
@@ -230,6 +260,16 @@ Ti chiederanno **Что случи́лось?** (Che cos'è successo?) e **Гд�
 > Scrivi «polizia» → поли́ция
 ~ Вы́зовите ско́рую, пожа́луйста! = Chiamate un'ambulanza, per favore!
 
+### Traduci
+Вы́зовите поли́цию! = Chiamate la polizia!
+Мне нужна́ по́мощь. = Ho bisogno di aiuto.
+Я потеря́л ключи́. | Я потеря́ла ключи́. = Ho perso le chiavi.
+Он слома́л ру́ку. = Si è rotto il braccio.
+У него́ укра́ли маши́ну. = Gli hanno rubato la macchina.
+Ско́рая по́мощь прие́хала бы́стро. = L'ambulanza è arrivata in fretta.
+На доро́ге была́ ава́рия. = Sulla strada c'è stato un incidente.
+Спаси́бо за по́мощь! = Grazie dell'aiuto!
+
 ## Giorno 271 | Il corpo (2)
 obiettivo: Nominare altre parti del corpo e descrivere un dolore.
 breve: **па́лец** (dito), **коле́но** (ginocchio), **плечо́** (spalla), **ше́я** (collo), **грудь** (petto), **ко́жа** (pelle).
@@ -286,6 +326,16 @@ Gli organi: **се́рдце** (cuore), **лёгкие** (polmoni), **желу́
 ? «большо́й па́лец» è… {il pollice | il mignolo | il dito medio}
 > коле́но (plurale) → коле́ни
 ~ У меня́ боли́т коле́но. = Mi fa male il ginocchio.
+
+### Traduci
+У меня́ боли́т ше́я. = Mi fa male il collo.
+У меня́ боли́т па́лец. = Mi fa male il dito.
+У меня́ боля́т коле́ни. = Mi fanno male le ginocchia.
+У меня́ боли́т грудь. = Mi fa male il petto.
+Мне не бо́льно. = Non mi fa male.
+У тебя́ о́чень краси́вая ко́жа. = Hai una pelle molto bella.
+Соба́ка ест кость. = Il cane mangia un osso.
+Боль прошла́. = Il dolore è passato.
 
 ## Giorno 272 | Consigli di salute
 obiettivo: Dare consigli: «ti conviene», «è meglio», «al tuo posto…».
@@ -346,6 +396,16 @@ breve: Per sconsigliare: **Не сто́ит** + imperfettivo: **Не сто́и
 > Scrivi «altrimenti» → ина́че
 ~ Тебе́ сто́ит бо́льше спать. = Ti conviene dormire di più.
 
+### Traduci
+Тебе́ сто́ит отдохну́ть. = Dovresti riposarti.
+На твоём ме́сте я бы не кури́л. = Al tuo posto non fumerei.
+Почему́ бы не пойти́ в кино́? = Perché non andiamo al cinema?
+Ну́жно бо́льше дви́гаться. = Bisogna muoversi di più.
+Иди́ спать, ина́че за́втра не вста́нешь. = Vai a dormire, altrimenti domani non ti alzi.
+Пита́ние о́чень ва́жно для здоро́вья. = L'alimentazione è molto importante per la salute.
+Ты пьёшь витами́ны? = Prendi le vitamine?
+Тебе́ не сто́ит есть на ночь. = Non dovresti mangiare la sera tardi.
+
 ## Giorno 273 | Ripasso della settimana
 obiettivo: Leggere la storia di un uomo che ha cambiato vita.
 
@@ -366,3 +426,11 @@ obiettivo: Leggere la storia di un uomo che ha cambiato vita.
 ? Perché ha dovuto chiamare il medico? {per un forte mal di schiena | per la febbre | per una gamba rotta}
 ? Che cosa gli ha consigliato il medico? {smettere di fumare e muoversi di più | mangiare più pelmeni | dormire di meno}
 ? Che cosa fa ora al mattino? {corre nel parco | lavora al computer | fuma una sigaretta}
+
+### Traduci
+Брат слома́л но́гу, и мы вы́звали ско́рую. = Mio fratello si è rotto la gamba e abbiamo chiamato l'ambulanza.
+Тебе́ сто́ит бро́сить кури́ть. = Dovresti smettere di fumare.
+По́сле трениро́вки у меня́ всё боли́т. = Dopo l'allenamento mi fa male tutto.
+Почему́ бы не занима́ться пла́ванием? = Perché non fai nuoto?
+Я заболе́л, потому́ что ма́ло спал. | Я заболе́ла, потому́ что ма́ло спала́. = Mi sono ammalato perché dormivo poco.
+Я потеря́л телефо́н в поликли́нике. | Я потеря́ла телефо́н в поликли́нике. = Ho perso il telefono al poliambulatorio.

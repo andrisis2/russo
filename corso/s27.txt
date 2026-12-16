@@ -52,6 +52,16 @@ breve: **Како́й сего́дня курс до́ллара?** — Qual è 
 ? «банкома́т» vuol dire… {bancomat | impiegato di banca | banconota}
 ~ Я хочу́ обменя́ть е́вро на рубли́. = Voglio cambiare euro in rubli.
 
+### Traduci
+Где мо́жно обменя́ть де́ньги? = Dove si possono cambiare i soldi?
+Банкома́т не рабо́тает. = Il bancomat non funziona.
+Я снял де́ньги в банкома́те. | Я сняла́ де́ньги в банкома́те. = Ho prelevato al bancomat.
+Курс валю́т ка́ждый день друго́й. = Il tasso di cambio è diverso ogni giorno.
+Банк не дал нам креди́т. = La banca non ci ha concesso il prestito.
+Здесь мо́жно плати́ть ка́ртой? = Qui si può pagare con la carta?
+Я хочу́ обменя́ть рубли́. = Voglio cambiare dei rubli.
+Банкома́т взял мою́ ка́рту! = Il bancomat si è tenuto la mia carta!
+
 ## Giorno 184 | L'economia
 obiettivo: Il lessico dell'economia per capire le notizie.
 breve: эконо́мика, инфля́ция, рост (crescita), кри́зис, бюдже́т, нало́г (tassa), при́быль (profitto).
@@ -106,6 +116,16 @@ breve: ры́нок = mercato (anche in senso economico): **ры́нок тру�
 ? В э́том году́ инфля́ция ___ . = Quest'anno l'inflazione è alta. {высо́кая | высоко́ | высо́кий}
 > Scrivi «crisi» in russo → кри́зис
 ~ Це́ны расту́т ка́ждый ме́сяц. = I prezzi aumentano ogni mese.
+
+### Traduci
+Эконо́мика в кри́зисе. = L'economia è in crisi.
+Инфля́ция в э́том году́ ни́зкая. = Quest'anno l'inflazione è bassa.
+У нас ма́ленький бюдже́т. = Abbiamo un budget piccolo.
+Нало́ги о́чень высо́кие. = Le tasse sono molto alte.
+У компа́нии больша́я при́быль. = L'azienda ha grandi profitti.
+Э́то был тру́дный год для эконо́мики. = È stato un anno difficile per l'economia.
+Ско́лько нало́гов вы пла́тите? = Quante tasse pagate?
+Како́й бюдже́т у прое́кта? = Qual è il budget del progetto?
 
 ## Giorno 185 | Numeri grandi e percentuali
 obiettivo: Leggere numeri grandi e percentuali.
@@ -162,6 +182,16 @@ Anche questi seguono la regola dei numeri (1 / 2-4 / 5+):
 ? Це́ны вы́росли ___ де́сять проце́нтов. = Sono aumentati del dieci per cento. {на | в | за}
 ~ Це́ны вы́росли на пять проце́нтов. = I prezzi sono aumentati del cinque per cento.
 
+### Traduci
+В на́шем го́роде живёт миллио́н челове́к. = Nella nostra città vivono un milione di persone.
+Полови́на мои́х друзе́й живёт в Москве́. = Metà dei miei amici vive a Mosca.
+Че́тверть студе́нтов из Ита́лии. = Un quarto degli studenti viene dall'Italia.
+Э́то сто́ит миллио́н рубле́й. = Costa un milione di rubli.
+Банк даёт три проце́нта. = La banca dà il tre percento.
+Я прочита́л полови́ну кни́ги. | Я прочита́ла полови́ну кни́ги. = Ho letto metà del libro.
+Миллиа́рд — э́то ты́сяча миллио́нов. = Un miliardo sono mille milioni.
+Сто проце́нтов! = Al cento per cento!
+
 ## Giorno 186 | Salire e scendere
 obiettivo: Descrivere aumenti e diminuzioni.
 breve: расти́ / вы́расти (crescere), па́дать / упа́сть (cadere, scendere).
@@ -217,6 +247,16 @@ I verbi in **-ся** si usano quando la cosa cambia da sola: **Це́ны пов
 ? Il contrario di «расти́» è… {па́дать | увели́чиваться | повыша́ться}
 ~ Це́ны вы́росли на де́сять проце́нтов. = I prezzi sono aumentati del dieci per cento.
 
+### Traduci
+Ребёнок бы́стро растёт. = Il bambino cresce in fretta.
+Не упади́! = Non cadere!
+Це́ны на кварти́ры па́дают. = I prezzi degli appartamenti scendono.
+Зарпла́та повыша́ется ка́ждый год. = Lo stipendio aumenta ogni anno.
+Число́ студе́нтов уменьша́ется. = Il numero degli studenti diminuisce.
+Я вы́рос в ма́леньком го́роде. | Я вы́росла в ма́леньком го́роде. = Sono cresciuto in una piccola città.
+Температу́ра снижа́ется. = La temperatura scende.
+Кни́га упа́ла со стола́. = Il libro è caduto dal tavolo.
+
 ## Giorno 187 | I numeri nei casi
 obiettivo: Riconoscere i numeri declinati più comuni.
 breve: I numeri si declinano: от двух до пяти́, с тремя́ друзья́ми, о́коло ста челове́к.
@@ -271,6 +311,16 @@ I numeri da 5 a 30 si declinano come **ночь**: **пяти́, пятью́**.
 ? бо́лее ___ челове́к = più di un milione di persone {миллио́на | миллио́н | миллио́нов}
 ? «приме́рно» vuol dire… {circa | per esempio | esattamente}
 ~ О́коло ста челове́к пришли́ на конце́рт. = Circa cento persone sono venute al concerto.
+
+### Traduci
+Мы е́хали приме́рно три часа́. = Abbiamo viaggiato circa tre ore.
+На конце́рте бы́ло бо́лее ты́сячи челове́к. = Al concerto c'erano più di mille persone.
+Я говори́л с двумя́ преподава́телями. | Я говори́ла с двумя́ преподава́телями. = Ho parlato con due docenti.
+Э́то сто́ит ме́нее ста рубле́й. = Costa meno di cento rubli.
+Я живу́ с двумя́ друзья́ми. = Abito con due amici.
+Нас бы́ло приме́рно два́дцать челове́к. = Eravamo circa venti persone.
+Мы жда́ли авто́бус со́рок мину́т. = Abbiamo aspettato l'autobus quaranta minuti.
+У меня́ нет пяти́ ты́сяч рубле́й. = Non ho cinquemila rubli.
 
 ## Giorno 188 | Online
 obiettivo: Il lessico di internet: siti, app, password.
@@ -328,6 +378,16 @@ breve: электро́нная по́чта = email: **Како́й у вас �
 ? «приложе́ние» vuol dire… {app; allegato | applauso | prolungamento}
 ~ Я забы́л паро́ль! = Ho dimenticato la password!
 
+### Traduci
+У э́того магази́на есть сайт? = Questo negozio ha un sito?
+Я скача́л но́вое приложе́ние. | Я скача́ла но́вое приложе́ние. = Ho scaricato una nuova app.
+Напиши́ мне на электро́нную по́чту. = Scrivimi per email.
+Я не по́мню паро́ль. = Non ricordo la password.
+Ссы́лка не рабо́тает. = Il link non funziona.
+Я зарегистри́ровался в приложе́нии. | Я зарегистри́ровалась в приложе́нии. = Mi sono registrato nell'app.
+Мо́жно скача́ть фильм с э́того са́йта? = Si può scaricare il film da questo sito?
+У меня́ два а́дреса электро́нной по́чты. = Ho due indirizzi email.
+
 ## Giorno 189 | Ripasso della settimana
 obiettivo: Leggere una breve notizia economica.
 
@@ -347,3 +407,11 @@ obiettivo: Leggere una breve notizia economica.
 ? Che cosa è successo all'inflazione? {è scesa | è salita | non è cambiata}
 ? Che cosa è aumentato soprattutto? {verdura e frutta | gli affitti | la benzina}
 ? Che cosa promette il governo? {di non aumentare le tasse | di abbassare i prezzi | di aumentare gli stipendi}
+
+### Traduci
+Я отпра́вил тебе́ ссы́лку на электро́нную по́чту. | Я отпра́вила тебе́ ссы́лку на электро́нную по́чту. = Ti ho mandato il link per email.
+Приме́рно полови́на сотру́дников рабо́тает из до́ма. = Circa la metà dei dipendenti lavora da casa.
+Инфля́ция упа́ла до двух проце́нтов. = L'inflazione è scesa al due percento.
+Я снял в банкома́те две ты́сячи рубле́й. | Я сняла́ в банкома́те две ты́сячи рубле́й. = Ho prelevato al bancomat duemila rubli.
+В на́шей фи́рме бо́лее ста сотру́дников. = Nella nostra ditta ci sono più di cento dipendenti.
+Я скача́л приложе́ние ба́нка. | Я скача́ла приложе́ние ба́нка. = Ho scaricato l'app della banca.

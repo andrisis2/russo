@@ -53,6 +53,16 @@ breve: **установи́ть приложе́ние** (installare un'app), **
 > нажа́ть (imperativo, ты) → нажми́
 ~ У меня́ сел телефо́н. = Mi si è scaricato il telefono.
 
+### Traduci
+У тебя́ но́вый смартфо́н? = Hai uno smartphone nuovo?
+Где моя́ заря́дка? = Dov'è il mio caricabatterie?
+Каку́ю кно́пку нажа́ть? = Quale tasto devo premere?
+Мне ну́жно заряди́ть телефо́н. = Devo ricaricare il telefono.
+У э́того телефо́на большо́й экра́н. = Questo telefono ha uno schermo grande.
+Я установи́л но́вое приложе́ние. | Я установи́ла но́вое приложе́ние. = Ho installato una nuova app.
+Ка́ждое у́тро я де́лаю заря́дку. = Ogni mattina faccio ginnastica.
+Экра́н не рабо́тает. = Lo schermo non funziona.
+
 ## Giorno 254 | Internet e social
 obiettivo: Parlare dei social network e di cosa ci fai.
 breve: **соцсе́ть** (social network, da **социа́льная сеть**), **подпи́счик** (follower), **лайк**, **коммента́рий**.
@@ -109,6 +119,16 @@ Attenzione: **пост** è anche il digiuno (giorno 233). Il contesto aiuta!
 ? «поста́вить лайк» vuol dire… {mettere un «mi piace» | scrivere un commento | cancellare un post}
 > Scrivi «commento» → коммента́рий
 ~ Мы перепи́сываемся ка́ждый день. = Ci scriviamo ogni giorno.
+
+### Traduci
+Ты есть в соцсетя́х? = Sei sui social?
+Я вы́ложил фо́то с мо́ря. | Я вы́ложила фо́то с мо́ря. = Ho pubblicato una foto dal mare.
+Ско́лько у тебя́ подпи́счиков? = Quanti follower hai?
+Поста́вь лайк! = Metti un like!
+Я подписа́лся на него́. | Я подписа́лась на него́. = Ho cominciato a seguirlo.
+Мы перепи́сываемся по-ру́сски. = Ci scriviamo in russo.
+Мне нра́вятся твои́ коммента́рии. = Mi piacciono i tuoi commenti.
+Она́ сейча́с не в сети́. = Ora non è online.
 
 ## Giorno 255 | Il computer
 obiettivo: Usare il computer e lavorare con i file.
@@ -171,6 +191,16 @@ breve: **Не забу́дь сохрани́ть!** — Non dimenticare di salv
 > откры́ть (imperativo, ты) → откро́й
 ~ Не забу́дь сохрани́ть файл! = Non dimenticare di salvare il file!
 
+### Traduci
+Откро́й окно́, пожа́луйста. = Apri la finestra, per favore.
+Закро́й дверь! = Chiudi la porta!
+Где файл? — В па́пке «Рабо́та». = Dov'è il file? — Nella cartella «Lavoro».
+Я удали́л все фо́то. | Я удали́ла все фо́то. = Ho cancellato tutte le foto.
+Сохрани́ докуме́нт. = Salva il documento.
+У меня́ но́вый ноутбу́к. = Ho un portatile nuovo.
+Клавиату́ра не рабо́тает. = La tastiera non funziona.
+В до́ме живёт мышь! = In casa c'è un topo!
+
 ## Giorno 256 | Problemi tecnici
 obiettivo: Spiegare che qualcosa non funziona e chiedere aiuto.
 breve: **Не рабо́тает!** — Non funziona! **Компью́тер зави́с.** — Il computer si è bloccato.
@@ -232,6 +262,16 @@ Valgono per tutto: **Включи́ свет!** (Accendi la luce!), **Вы́кл
 > слома́ться (passato, телефо́н) → слома́лся
 ~ Попро́буй вы́ключить и сно́ва включи́ть. = Prova a spegnere e riaccendere.
 
+### Traduci
+Включи́ свет, пожа́луйста. = Accendi la luce, per favore.
+Не забу́дь вы́ключить компью́тер. = Non dimenticare di spegnere il computer.
+Мой ноутбу́к зави́с. = Il mio portatile si è bloccato.
+Перезагрузи́ телефо́н. = Riavvia il telefono.
+Плоха́я связь, я тебя́ не слы́шу. = La linea è disturbata, non ti sento.
+Маши́на слома́лась. = La macchina si è guastata.
+Ну́жно установи́ть обновле́ние. = Bisogna installare l'aggiornamento.
+Спаси́бо за подде́ржку! = Grazie per il sostegno!
+
 ## Giorno 257 | L'intelligenza artificiale
 obiettivo: Parlare di intelligenza artificiale e di futuro.
 breve: **иску́сственный интелле́кт** (**ИИ**) = intelligenza artificiale; in Russia si dice spesso **нейросе́ть**.
@@ -286,6 +326,16 @@ breve: **Ро́боты заме́нят люде́й?** — I robot sostituiran
 > Scrivi «robot» → ро́бот
 ~ Техноло́гии меня́ются о́чень бы́стро. = Le tecnologie cambiano molto in fretta.
 
+### Traduci
+Что бу́дет в бу́дущем? = Cosa succederà in futuro?
+Ро́бот мо́жет замени́ть челове́ка? = Un robot può sostituire una persona?
+Э́та програ́мма о́чень удо́бная. = Questo programma è molto comodo.
+Мир бы́стро меня́ется. = Il mondo cambia in fretta.
+Я спроси́л нейросе́ть. | Я спроси́ла нейросе́ть. = Ho chiesto all'IA.
+Иску́сственный интелле́кт пи́шет те́ксты. = L'intelligenza artificiale scrive testi.
+Но́вые техноло́гии — э́то интере́сно. = Le nuove tecnologie sono interessanti.
+Мо́жно замени́ть молоко́ водо́й? = Si può sostituire il latte con l'acqua?
+
 ## Giorno 258 | Pro e contro
 obiettivo: Argomentare vantaggi e svantaggi.
 breve: **плюс / ми́нус**; **преиму́щество** (vantaggio), **недоста́ток** (svantaggio, difetto).
@@ -338,6 +388,16 @@ breve: **поле́зный** (utile) ↔ **вре́дный** (dannoso); **за
 > Scrivi «pericoloso» → опа́сный
 ~ У смартфо́нов есть плю́сы и ми́нусы. = Gli smartphone hanno pro e contro.
 
+### Traduci
+Каки́е плю́сы у э́той рабо́ты? = Quali sono i vantaggi di questo lavoro?
+Большо́й ми́нус — зарпла́та. = Il grande svantaggio è lo stipendio.
+Кварти́ра ма́ленькая, зато́ в це́нтре. = L'appartamento è piccolo, ma in compenso è in centro.
+Са́хар вре́ден для здоро́вья. = Lo zucchero fa male alla salute.
+Э́то о́чень опа́сно! = È molto pericoloso!
+Спорт о́чень поле́зен. = Lo sport fa molto bene.
+У ка́ждого челове́ка есть недоста́тки. = Ogni persona ha dei difetti.
+Како́е преиму́щество у метро́? = Che vantaggio ha la metro?
+
 ## Giorno 259 | Ripasso della settimana
 obiettivo: Leggere la storia di una settimana senza telefono.
 
@@ -358,3 +418,11 @@ obiettivo: Leggere la storia di una settimana senza telefono.
 ? Che cosa ha notato il terzo giorno? {di avere molto tempo libero | di essere stanca | di aver perso gli amici}
 ? Che problema ha avuto in centro? {si è persa | ha perso il portafoglio | ha perso l'autobus}
 ? Che cosa fa ora ogni sera? {spegne il telefono alle nove | legge tutti i messaggi | chiama la nonna}
+
+### Traduci
+Вы́ключи компью́тер и иди́ спать. = Spegni il computer e vai a dormire.
+У меня́ зави́симость от телефо́на. = Ho una dipendenza dal telefono.
+Я сохрани́л все фо́то на ноутбу́ке. | Я сохрани́ла все фо́то на ноутбу́ке. = Ho salvato tutte le foto sul portatile.
+Ноутбу́к ста́рый, зато́ рабо́тает. = Il portatile è vecchio, ma in compenso funziona.
+Плюс ноутбу́ка — его́ мо́жно взять с собо́й. = Il vantaggio del portatile è che si può portare con sé.
+Включи́ телефо́н, я тебе́ напишу́. = Accendi il telefono, ti scrivo.

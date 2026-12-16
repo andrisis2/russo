@@ -51,6 +51,16 @@ Si usa sempre **на**: **Москва́ нахо́дится на за́пад�
 ? Il contrario di «восто́к» è… {за́пад | юг | се́вер}
 ~ Росси́я — са́мая больша́я страна́ в ми́ре. = La Russia è il paese più grande del mondo.
 
+### Traduci
+Мы живём на ю́ге Ита́лии. = Viviamo nel sud dell'Italia.
+На за́паде страны́ мно́го гор. = Nell'ovest del paese ci sono molte montagne.
+Со́лнце встаёт на восто́ке. = Il sole sorge a est.
+Населе́ние на́шего го́рода — миллио́н челове́к. = La popolazione della nostra città è di un milione di persone.
+Террито́рия Росси́и о́чень больша́я. = Il territorio della Russia è molto grande.
+Мы лете́ли над океа́ном. = Abbiamo sorvolato l'oceano.
+Мы е́дем на се́вер, в Петербу́рг. = Andiamo a nord, a San Pietroburgo.
+Мой друг живёт на восто́ке страны́. = Il mio amico vive nell'est del paese.
+
 ## Giorno 226 | Mosca e San Pietroburgo
 obiettivo: Parlare delle due capitali russe.
 breve: столи́ца (capitale), Кремль, Кра́сная пло́щадь, на́бережная (lungofiume), дворе́ц (palazzo), собо́р (cattedrale).
@@ -94,6 +104,16 @@ breve: бе́лые но́чи = le notti bianche (giugno), quando non fa mai bu
 ? «бе́лые но́чи» sono… {notti d'estate senza buio | notti di neve | notti di festa}
 ? Un abitante di Mosca è un… {москви́ч | москва́ч | моско́вец}
 ~ В ию́не в Петербу́рге бе́лые но́чи. = A giugno a San Pietroburgo ci sono le notti bianche.
+
+### Traduci
+Рим — столи́ца Ита́лии. = Roma è la capitale dell'Italia.
+Мы бы́ли в Кремле́. = Siamo stati al Cremlino.
+На на́бережной мно́го кафе́. = Sul lungofiume ci sono molti caffè.
+Э́то о́чень краси́вый дворе́ц. = È un palazzo molto bello.
+В це́нтре го́рода большо́й собо́р. = In centro città c'è una grande cattedrale.
+Ты ви́дел бе́лые но́чи? = Hai visto le notti bianche?
+Петербу́рг — о́чень краси́вый го́род. = San Pietroburgo è una città molto bella.
+В Кремле́ мно́го собо́ров. = Al Cremlino ci sono molte cattedrali.
 
 ## Giorno 227 | La Siberia e il Bajkal
 obiettivo: Descrivere la natura della Siberia.
@@ -143,6 +163,16 @@ breve: приро́да (natura), ме́стный (locale): **ме́стные 
 ? ___ жи́тели о́чень гостеприи́мные. = Gli abitanti del posto… {Ме́стные | Ме́сто | Места́}
 ? «тайга́» è… {una foresta del nord | un deserto | un fiume}
 ~ Байка́л — са́мое глубо́кое о́зеро в ми́ре. = Il Bajkal è il lago più profondo del mondo.
+
+### Traduci
+Зимо́й в Сиби́ри о́чень хо́лодно. = D'inverno in Siberia fa molto freddo.
+Э́то о́зеро о́чень глубо́кое. = Questo lago è molto profondo.
+У нас в кварти́ре всегда́ чи́сто. = Nel nostro appartamento è sempre pulito.
+Я люблю́ приро́ду. = Amo la natura.
+Спроси́ у ме́стных жи́телей. = Chiedi agli abitanti del posto.
+Тайга́ — э́то большо́й лес. = La taiga è una grande foresta.
+Ле́том мы бы́ли на Байка́ле. = D'estate siamo stati sul Bajkal.
+Мы пи́ли ме́стное вино́. = Abbiamo bevuto vino locale.
 
 ## Giorno 228 | Natura e clima
 obiettivo: Parlare di clima e paesaggi.
@@ -194,6 +224,16 @@ breve: **Како́й там кли́мат? — Континента́льны�
 ? La «ту́ндра» è… {una zona senza alberi del nord | una foresta | una montagna}
 ~ Сего́дня си́льный моро́з. = Oggi fa un gelo terribile.
 
+### Traduci
+Мне нра́вится кли́мат в Ри́ме. = Mi piace il clima di Roma.
+Сего́дня де́сять гра́дусов моро́за. = Oggi ci sono dieci gradi sotto zero.
+На у́лице моро́з! = Fuori si gela!
+Ско́лько сего́дня гра́дусов? = Quanti gradi ci sono oggi?
+Мы е́хали по сте́пи весь день. = Abbiamo attraversato la steppa per tutto il giorno.
+В ту́ндре нет ле́са. = Nella tundra non c'è bosco.
+Я не люблю́ моро́з. = Non mi piace il gelo.
+Ле́том здесь три́дцать пять гра́дусов. = D'estate qui ci sono trentacinque gradi.
+
 ## Giorno 229 | Viaggiare in Russia
 obiettivo: Prepararsi a un viaggio in Russia: visto, dogana, treni.
 breve: ви́за (visto), тамо́жня (dogana), грани́ца (confine).
@@ -240,6 +280,16 @@ In Russia il treno è un'esperienza: sui viaggi lunghi si dorme a bordo.
 ? «плацка́рт» è… {un vagone con cuccette aperte | un biglietto aereo | un posto a sedere in prima}
 ? У меня́ ___ по́лка. = Ho la cuccetta inferiore. {ни́жняя | ни́зкая | ни́же}
 ~ Проводни́ца принесла́ нам чай. = L'addetta alla carrozza ci ha portato il tè.
+
+### Traduci
+Тебе́ нужна́ ви́за? = Ti serve il visto?
+Мы до́лго стоя́ли на тамо́жне. = Siamo rimasti a lungo alla dogana.
+Я е́ду в купе́. = Viaggio in scompartimento.
+В плацка́рте мно́го люде́й. = Nel vagone aperto c'è tanta gente.
+Где наш проводни́к? = Dov'è il nostro capotreno?
+Ско́лько сто́ит ви́за? = Quanto costa il visto?
+Мы получи́ли ви́зу за неде́лю. = Abbiamo ottenuto il visto in una settimana.
+Купе́ — э́то до́рого? = Lo scompartimento è caro?
 
 ## Giorno 230 | Paesi e lingue del mondo
 obiettivo: Nominare paesi, abitanti e lingue.
@@ -294,6 +344,16 @@ breve: Abitanti: францу́з / францу́женка, не́мец / н�
 ? Una donna tedesca è una… {не́мка | не́мец | неме́цкая}
 ~ Росси́я нахо́дится и в Евро́пе, и в А́зии. = La Russia si trova sia in Europa che in Asia.
 
+### Traduci
+Я зна́ю англи́йский и немно́го неме́цкий. = So l'inglese e un po' di tedesco.
+Фра́нция — краси́вая страна́. = La Francia è un bel paese.
+Кита́йский язы́к о́чень тру́дный. = Il cinese è molto difficile.
+Мы е́здили в Герма́нию. = Siamo andati in Germania.
+Ита́лия нахо́дится в Евро́пе. = L'Italia si trova in Europa.
+Кита́й — больша́я страна́ в А́зии. = La Cina è un grande paese dell'Asia.
+Ты зна́ешь францу́зский? = Sai il francese?
+Мой друг из Герма́нии. = Il mio amico viene dalla Germania.
+
 ## Giorno 231 | Ripasso della settimana
 obiettivo: Leggere un testo sulla Transiberiana.
 
@@ -313,3 +373,11 @@ obiettivo: Leggere un testo sulla Transiberiana.
 ? Quanti giorni dura il viaggio? {sette | tre | quattordici}
 ? Qual è il posto più bello? {la riva del Bajkal | la steppa | gli Urali}
 ? Che cosa vendono gli abitanti nelle stazioni? {pirožki e pesce | souvenir | biglietti}
+
+### Traduci
+Ле́том мы бы́ли в Сиби́ри на Байка́ле. = D'estate siamo stati in Siberia, sul Bajkal.
+Для пое́здки во Фра́нцию ви́за не нужна́. = Per andare in Francia il visto non serve.
+На се́вере Росси́и зимо́й со́рок гра́дусов моро́за. = Nel nord della Russia d'inverno ci sono quaranta gradi sotto zero.
+Мы е́хали на по́езде че́рез всю Росси́ю. = Abbiamo attraversato in treno tutta la Russia.
+Ме́стные жи́тели говоря́т то́лько по-ру́сски. = Gli abitanti del posto parlano solo russo.
+Мы до́лго гуля́ли по Кремлю́. = Abbiamo passeggiato a lungo per il Cremlino.

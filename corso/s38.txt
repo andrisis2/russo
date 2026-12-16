@@ -53,6 +53,16 @@ breve: **гря́зный** (sporco) ↔ **чи́стый** (pulito): **В го�
 > Scrivi «aria» → во́здух
 ~ Мы должны́ ду́мать об окружа́ющей среде́. = Dobbiamo pensare all'ambiente.
 
+### Traduci
+В на́шем го́роде хоро́шая эколо́гия. = Nella nostra città l'ambiente è sano.
+Мы должны́ ду́мать об эколо́гии. = Dobbiamo pensare all'ambiente.
+Здесь о́чень мно́го му́сора. = Qui c'è moltissima spazzatura.
+Пла́стик — больша́я пробле́ма. = La plastica è un grande problema.
+Во́здух здесь о́чень чи́стый. = L'aria qui è molto pulita.
+У тебя́ гря́зные ру́ки! = Hai le mani sporche!
+В лесу́ был пожа́р. = Nel bosco c'è stato un incendio.
+Загрязне́ние во́здуха опа́сно для здоро́вья. = L'inquinamento dell'aria è pericoloso per la salute.
+
 ## Giorno 261 | Gli animali
 obiettivo: Nominare gli animali del bosco e della campagna.
 breve: **живо́тное** (animale; si declina come un aggettivo), **пти́ца** (uccello).
@@ -111,6 +121,16 @@ breve: In campagna: **коро́ва** (mucca), **ло́шадь** (cavallo). Ne
 ? «за́яц» è… {la lepre | il lupo | lo scoiattolo}
 > Scrivi «lupo» → волк
 ~ В лесу́ живу́т медве́ди и во́лки. = Nel bosco vivono orsi e lupi.
+
+### Traduci
+Како́е твоё люби́мое живо́тное? = Qual è il tuo animale preferito?
+Ты ви́дел медве́дя? = Hai visto l'orso?
+Он хи́трый, как лиса́. = È furbo come una volpe.
+Я бою́сь волко́в. = Ho paura dei lupi.
+Де́ти лю́бят ска́зки. = Ai bambini piacciono le fiabe.
+Коро́ва даёт молоко́. = La mucca dà il latte.
+За́яц бежи́т в лес. = La lepre corre nel bosco.
+Пти́цы пою́т у́тром. = Gli uccelli cantano al mattino.
 
 ## Giorno 262 | Il clima che cambia
 obiettivo: Parlare del cambiamento climatico.
@@ -175,6 +195,16 @@ breve: **станови́ться** + comparativo: **Зи́мы стано́вя
 > станови́ться (они́) → стано́вятся
 ~ Зи́мы стано́вятся тепле́е. = Gli inverni diventano più caldi.
 
+### Traduci
+Кака́я жара́! = Che caldo!
+Снег та́ет. = La neve si scioglie.
+Стано́вится хо́лодно. = Comincia a fare freddo.
+Учёные говоря́т о потепле́нии. = Gli scienziati parlano del riscaldamento globale.
+Ле́том была́ за́суха. = D'estate c'è stata la siccità.
+Наводне́ние — э́то о́чень опа́сно. = Le alluvioni sono molto pericolose.
+Ледники́ исчеза́ют. = I ghiacciai stanno scomparendo.
+Кли́мат меня́ется. = Il clima cambia.
+
 ## Giorno 263 | Cosa possiamo fare
 obiettivo: Dire che cosa fai per l'ambiente.
 breve: **бере́чь** = custodire, proteggere, risparmiare: **Береги́те приро́ду!** **Береги́ себя́!** (Abbi cura di te!)
@@ -231,6 +261,16 @@ breve: **вме́сто** + genitivo = invece di: **вме́сто маши́н�
 ? «перерабо́тка» vuol dire… {riciclo | lavoro straordinario | riposo}
 > бере́чь (imperativo, вы) → береги́те
 ~ На́до эконо́мить во́ду. = Bisogna risparmiare l'acqua.
+
+### Traduci
+Береги́ здоро́вье! = Abbi cura della tua salute!
+Мы эконо́мим во́ду и электри́чество. = Risparmiamo acqua ed elettricità.
+Вы сортиру́ете му́сор? = Fate la raccolta differenziata?
+Да́йте, пожа́луйста, паке́т. = Mi dia un sacchetto, per favore.
+Вме́сто ко́фе я пью чай. = Al posto del caffè bevo tè.
+Э́то стекло́ и́ли пла́стик? = È vetro o plastica?
+Ну́жно эконо́мить де́ньги. = Bisogna risparmiare soldi.
+Перерабо́тка му́сора о́чень важна́. = Il riciclo dei rifiuti è molto importante.
 
 ## Giorno 264 | La città verde
 obiettivo: Descrivere una città vivibile.
@@ -292,6 +332,16 @@ breve: Gli alberi: **берёза** (betulla, simbolo della Russia), **сосн�
 > Scrivi «betulla» → берёза
 ~ Берёза — си́мвол Росси́и. = La betulla è il simbolo della Russia.
 
+### Traduci
+Я стою́ в про́бке. = Sono imbottigliato nel traffico.
+Кака́я тишина́! = Che silenzio!
+Говори́те ти́хо, пожа́луйста. = Parlate piano, per favore.
+В це́нтре мно́го пешехо́дных у́лиц. = In centro ci sono molte vie pedonali.
+Обще́ственный тра́нспорт здесь о́чень удо́бный. = I mezzi pubblici qui sono molto comodi.
+Здесь нет велодоро́жки. = Qui non c'è la pista ciclabile.
+Я не люблю́ шум. = Non sopporto il rumore.
+Ря́дом с да́чей расту́т берёзы и со́сны. = Vicino alla dacia crescono betulle e pini.
+
 ## Giorno 265 | Il passivo
 obiettivo: Usare le tre forme del passivo russo.
 breve: 1) imperfettivo + **-ся**: **Здесь стро́ится шко́ла.** — Qui si sta costruendo una scuola.
@@ -349,6 +399,15 @@ Solo con l'imperfettivo, per processi e cose che accadono di solito:
 > постро́ить (participio breve, дом) → постро́ен
 ~ Где продаю́тся биле́ты? = Dove si vendono i biglietti?
 
+### Traduci
+Здесь стро́ят но́вый дом. = Qui stanno costruendo una nuova casa.
+Э́та кварти́ра продаётся? = Questo appartamento è in vendita?
+Метро́ стро́ится уже́ пять лет. = La metro è in costruzione già da cinque anni.
+Э́тот дом постро́ил мой де́душка. = Questa casa l'ha costruita mio nonno.
+Рабо́чие стро́ят мост. = Gli operai costruiscono il ponte.
+Це́рковь была́ постро́ена давно́. = La chiesa è stata costruita tanto tempo fa.
+Мы стро́им да́чу. = Stiamo costruendo una dacia.
+
 ## Giorno 266 | Ripasso della settimana
 obiettivo: Leggere il racconto di una giornata di pulizia nel bosco.
 
@@ -369,3 +428,11 @@ obiettivo: Leggere il racconto di una giornata di pulizia nel bosco.
 ? Quante persone sono venute? {cento | venti | duecento}
 ? Che cosa c'era più di tutto? {la plastica | il vetro | la carta}
 ? Che cosa hanno piantato i bambini? {venti betulle | cento pini | dei fiori}
+
+### Traduci
+В э́том магази́не продаю́тся велосипе́ды. = In questo negozio si vendono biciclette.
+Ле́том я хожу́ на рабо́ту пешко́м вме́сто метро́. = D'estate vado al lavoro a piedi invece di prendere la metro.
+Мы должны́ бере́чь во́ду. = Dobbiamo risparmiare l'acqua.
+О́коло на́шего до́ма стро́ится шко́ла. = Vicino a casa nostra stanno costruendo una scuola.
+Стано́вится жа́рко. = Comincia a fare caldo.
+Учёные говоря́т, что ледники́ та́ют. = Gli scienziati dicono che i ghiacciai si sciolgono.

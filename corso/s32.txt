@@ -56,6 +56,16 @@ breve: Quasi tutti i verbi delle emozioni sono in **-ся**.
 > я (боя́ться) → бою́сь
 ~ Не серди́сь на меня́! = Non arrabbiarti con me!
 
+### Traduci
+Не бо́йся! = Non aver paura!
+Почему́ ты се́рдишься? = Perché sei arrabbiato?
+Пе́ред экза́меном я всегда́ не́рвничаю. = Prima di un esame sono sempre nervoso.
+Де́ти скуча́ют до́ма. = I bambini si annoiano a casa.
+Мы удивля́емся, как хорошо́ он говори́т по-ру́сски. = Ci stupiamo di quanto bene parli russo.
+Э́то о́чень гру́стный фильм. = È un film molto triste.
+Ма́ма ра́дуется, когда́ мы прихо́дим. = La mamma è contenta quando veniamo.
+Она́ бои́тся лета́ть. = Ha paura di volare.
+
 ## Giorno 219 | Verbi ed emozioni: i casi giusti
 obiettivo: Usare il caso giusto dopo i verbi delle emozioni.
 breve: боя́ться + **genitivo** (бою́сь соба́к) · ра́доваться + **dativo** (ра́дуюсь весне́).
@@ -103,6 +113,16 @@ breve: забо́титься о + prep. · серди́ться на + acc. · 
 ? Мы ра́дуемся ___ . = Siamo felici della primavera. {весне́ | весну́ | весны́}
 ? Я тебе́ ___ ! = Ti invidio! {зави́дую | зави́ду | зави́довать}
 ~ Я о́чень скуча́ю по тебе́. = Mi manchi tanto.
+
+### Traduci
+Я горжу́сь тобо́й! = Sono fiero di te!
+Он забо́тится о де́тях. = Si prende cura dei bambini.
+Ты на меня́ обижа́ешься? = Ce l'hai con me?
+Я скуча́ю по ма́ме. = Mi manca la mamma.
+Все зави́дуют ему́. = Tutti lo invidiano.
+Де́ти ра́дуются пода́ркам. = I bambini sono contenti dei regali.
+Чего́ ты бои́шься? = Di cosa hai paura?
+Ма́ма се́рдится на меня́. = La mamma è arrabbiata con me.
 
 ## Giorno 220 | Gli aggettivi brevi
 obiettivo: Usare le forme brevi degli aggettivi più comuni.
@@ -160,6 +180,16 @@ Alcuni aggettivi hanno una **forma breve** che si usa solo come predicato («è�
 ? Il fratello è malato (adesso): {Брат бо́лен. | Брат больно́й челове́к. | Брат боли́т.}
 ~ Рад тебя́ ви́деть! = Felice di vederti!
 
+### Traduci
+Мы ра́ды вас ви́деть! = Siamo contenti di vedervi!
+У́жин гото́в! = La cena è pronta!
+Вы свобо́дны за́втра? = È libero domani?
+Я бо́лен, я не пойду́ на рабо́ту. | Я больна́, я не пойду́ на рабо́ту. = Sono malato, non andrò al lavoro.
+Ты гото́в? — Да, гото́в! | Ты гото́ва? — Да, гото́ва! = Sei pronto? — Sì!
+Э́то ме́сто свобо́дно? = Questo posto è libero?
+Брат бо́лен уже́ неде́лю. = Il fratello è malato già da una settimana.
+Я рад, что ты здесь. | Я ра́да, что ты здесь. = Sono contento che tu sia qui.
+
 ## Giorno 221 | Devo: должен, надо, приходится
 obiettivo: Esprimere obbligo e necessità con le sfumature giuste.
 breve: **до́лжен / должна́ / должны́** + infinito = devo (obbligo, dovere): **Я до́лжен рабо́тать.**
@@ -210,6 +240,16 @@ breve: **(мне) прихо́дится / пришло́сь** = mi tocca / mi 
 ? По́езд ___ прие́хать в шесть. = Il treno dovrebbe arrivare alle sei. {до́лжен | на́до | ну́жен}
 ~ Мне пришло́сь рабо́тать в суббо́ту. = Mi è toccato lavorare sabato.
 
+### Traduci
+Я до́лжен идти́. | Я должна́ идти́. = Devo andare.
+Вы должны́ прийти́ в де́вять. = Deve venire alle nove.
+Мне прихо́дится встава́ть в шесть. = Mi tocca alzarmi alle sei.
+Нам пришло́сь е́хать на такси́. = Ci è toccato prendere il taxi.
+Тебе́ придётся учи́ть грамма́тику. = Dovrai studiare la grammatica.
+Он обя́зан плати́ть нало́ги. = È obbligato a pagare le tasse.
+Мы должны́ помога́ть друг дру́гу. = Dobbiamo aiutarci a vicenda.
+Вчера́ я до́лжен был рабо́тать. | Вчера́ я должна́ была́ рабо́тать. = Ieri dovevo lavorare.
+
 ## Giorno 222 | Consigli e desideri
 obiettivo: Dare consigli ed esprimere desideri.
 breve: **сове́товать** (кому́?) + infinito: **Я сове́тую тебе́ отдохну́ть.** · **сове́т** = consiglio.
@@ -259,6 +299,16 @@ breve: Desideri: **Хоте́лось бы…** (mi piacerebbe), **Жела́ю 
 ? Жела́ю ___ ! = In bocca al lupo! (successi) {успе́хов | успе́х | успе́ху}
 ~ Жела́ю тебе́ сча́стья и здоро́вья! = Ti auguro felicità e salute!
 
+### Traduci
+Что вы сове́туете? = Cosa consiglia?
+Спаси́бо за сове́т! = Grazie del consiglio!
+Я сове́тую тебе́ прочита́ть э́ту кни́гу. = Ti consiglio di leggere questo libro.
+Лу́чше позвони́ть за́втра. = È meglio chiamare domani.
+Хоте́лось бы отдохну́ть. = Mi piacerebbe riposarmi.
+Жела́ю вам хоро́шего дня! = Vi auguro una buona giornata!
+Врач сове́тует бо́льше гуля́ть. = Il medico consiglia di camminare di più.
+Не сто́ит туда́ е́хать зимо́й. = Non vale la pena andarci d'inverno.
+
 ## Giorno 223 | La lettera a un amico
 obiettivo: Scrivere una lettera o un messaggio lungo a un amico.
 breve: Apertura: **Приве́т, Ди́ма!** / **Дорого́й Ди́ма!** / **Дорога́я Ма́ша!**
@@ -300,6 +350,16 @@ breve: наде́яться (sperare): **Наде́юсь, у тебя́ всё 
 > я (наде́яться) → наде́юсь
 ~ Передава́й приве́т роди́телям! = Salutami i genitori!
 
+### Traduci
+Наде́юсь, ты ско́ро прие́дешь. = Spero che arriverai presto.
+Переда́й приве́т ма́ме! = Salutami la mamma!
+Мы наде́емся, что всё бу́дет хорошо́. = Speriamo che vada tutto bene.
+Дорога́я ба́бушка! = Cara nonna!
+Брат передаёт тебе́ приве́т. = Mio fratello ti saluta.
+Наде́юсь, ты не обижа́ешься. = Spero che tu non te la sia presa.
+Как у тебя́ дела́? Как семья́? = Come va? Come sta la famiglia?
+Жду твоего́ письма́! = Aspetto la tua lettera!
+
 ## Giorno 224 | Ripasso e test del modulo 8
 obiettivo: Leggere una lettera piena di emozioni e fare il test del modulo.
 
@@ -321,3 +381,11 @@ obiettivo: Leggere una lettera piena di emozioni e fare il test del modulo.
 ? Come si sentiva all'inizio a Roma? {molto nervoso | felice | annoiato}
 ? Che cosa consiglia a Dima? {di venirlo a trovare | di trasferirsi a Roma | di studiare l'italiano}
 ? Quando sarà libero Mark? {a luglio | a giugno | a dicembre}
+
+### Traduci
+По-мо́ему, э́тот зако́н не ну́жен. = Secondo me questa legge non serve.
+Верну́вшись домо́й, я сра́зу позвони́л ма́ме. | Верну́вшись домо́й, я сра́зу позвони́ла ма́ме. = Tornato a casa, ho chiamato subito la mamma.
+Я рад, что ты со мной согла́сен. | Я ра́да, что ты со мной согла́сен. = Sono contento che tu sia d'accordo con me.
+К сожале́нию, мне придётся уе́хать. = Purtroppo dovrò partire.
+Писа́тель, написа́вший э́тот рома́н, живёт в Ри́ме. = Lo scrittore che ha scritto questo romanzo vive a Roma.
+Я о́чень скуча́ю по роди́телям. = Mi mancano molto i genitori.
