@@ -60,6 +60,16 @@ Si mette **dopo** la parola principale, senza preposizione.
 > музе́й → назва́ние … → музе́я
 ~ Мы живём в це́нтре го́рода. = Abitiamo in centro città.
 
+### Traduci
+Э́то телефо́н сестры́, а э́то кни́га бра́та. = Questo è il telefono della sorella e questo il libro del fratello.
+Я не по́мню назва́ние фи́льма. = Non ricordo il titolo del film.
+Како́й а́дрес библиоте́ки? = Qual è l'indirizzo della biblioteca?
+Нача́ло конце́рта в во́семь часо́в. = Il concerto comincia alle otto. // Alla lettera: «l'inizio del concerto è alle otto».
+Коне́ц фи́льма о́чень интере́сный. = La fine del film è molto interessante.
+Дом ба́бушки в дере́вне. = La casa della nonna è in campagna.
+Ты зна́ешь а́дрес университе́та? = Sai l'indirizzo dell'università?
+Э́то центр го́рода. = Questo è il centro della città.
+
 ## Giorno 65 | Non c'è: нет + genitivo
 obiettivo: Dire che qualcosa non c'è o che non ce l'hai.
 breve: **нет** + genitivo = non c'è, non ci sono: **Здесь нет метро́. В го́роде нет теа́тра.**
@@ -113,6 +123,16 @@ Anche le persone: **Ма́мы нет до́ма.** — La mamma non è a casa. 
 > о́чередь → нет … → о́череди
 ~ У меня́ нет вре́мени. = Non ho tempo.
 
+### Traduci
+В дере́вне нет интерне́та. = In campagna non c'è internet.
+У меня́ нет зонта́, а идёт дождь! = Non ho l'ombrello, e piove!
+Вчера́ ве́чером не́ было све́та. = Ieri sera non c'era la luce.
+В апте́ке нет о́череди. = In farmacia non c'è la fila.
+У нас нет маши́ны. = Non abbiamo la macchina.
+Па́пы нет до́ма. = Il papà non è a casa.
+В гости́нице не́ было интерне́та. = In albergo non c'era internet.
+У тебя́ нет ру́чки? = Non hai una penna?
+
 ## Giorno 66 | Avere: у + genitivo
 obiettivo: Dire che cosa hanno le altre persone.
 breve: «Il fratello ha…»: **у бра́та есть…** (у + genitivo della persona).
@@ -160,6 +180,16 @@ Conosci già **у меня́ есть** (io ho). Con i nomi funziona allo stesso
 ? Сего́дня у нас ___ . = Oggi abbiamo ospiti. {го́сти | гость | госте́й}
 > колле́га → у … есть → колле́ги
 ~ Вчера́ я был у дру́га. = Ieri sono stato dal mio amico.
+
+### Traduci
+У бра́та есть соба́ка. = Il fratello ha un cane.
+У сосе́да но́вая маши́на. = Il vicino ha una macchina nuova.
+Вчера́ мы бы́ли у ба́бушки. = Ieri siamo stati dalla nonna.
+У сестры́ нет вре́мени. = La sorella non ha tempo.
+Моя́ колле́га живёт в це́нтре. = La mia collega abita in centro.
+В суббо́ту у нас бу́дут го́сти. = Sabato avremo ospiti.
+У сосе́дки больша́я соба́ка. = La vicina ha un cane grande.
+Я был у дру́га. | Я была́ у дру́га. = Sono stato da un amico.
 
 ## Giorno 67 | Da, fino a, senza: preposizioni col genitivo
 obiettivo: Usare le preposizioni che vogliono il genitivo.
@@ -219,6 +249,16 @@ Molte preposizioni vogliono il **genitivo**. Ecco le più comuni:
 > Scrivi «senza» in russo → без
 ~ Я пью ко́фе без молока́. = Bevo il caffè senza latte.
 
+### Traduci
+У меня́ письмо́ от дру́га. = Ho una lettera da un amico.
+Я пью чай без молока́. = Bevo il tè senza latte.
+Магази́н рабо́тает до ве́чера. = Il negozio è aperto fino a sera.
+По́сле уро́ка мы идём домо́й. = Dopo la lezione andiamo a casa.
+Гости́ница о́коло вокза́ла. = L'albergo è vicino alla stazione.
+Э́то кни́га для сестры́. = Questo libro è per la sorella.
+Мы из Ита́лии, из Ри́ма. = Siamo italiani, di Roma. // Alla lettera: «siamo dall'Italia, da Roma».
+По́сле рабо́ты я иду́ в спортза́л. = Dopo il lavoro vado in palestra.
+
 ## Giorno 68 | Due fratelli, cinque libri
 obiettivo: Usare i numeri con i nomi.
 breve: 1 → nominativo: оди́н брат, одна́ сестра́, одно́ окно́.
@@ -272,6 +312,16 @@ Hai già visto la regola con le ore (**час, часа́, часо́в**). Vale
 > 2 + стол → два … → стола́
 ~ У меня́ два бра́та и одна́ сестра́. = Ho due fratelli e una sorella.
 
+### Traduci
+У неё два бра́та и три сестры́. = Lei ha due fratelli e tre sorelle.
+У нас три соба́ки. = Abbiamo tre cani.
+Я был в Москве́ два ра́за. | Я была́ в Москве́ два ра́за. = Sono stato a Mosca due volte.
+Э́то два биле́та. = Sono due biglietti.
+Я хожу́ в бассе́йн три ра́за в неде́лю. = Vado in piscina tre volte alla settimana.
+Я смотре́л фильм пять раз. | Я смотре́ла фильм пять раз. = Ho visto il film cinque volte.
+В ко́мнате два окна́. = Nella stanza ci sono due finestre.
+У меня́ есть па́ра мину́т. = Ho un paio di minuti.
+
 ## Giorno 69 | Quanti anni hai?
 obiettivo: Chiedere e dire l'età.
 breve: **Ско́лько тебе́ лет? — Мне два́дцать пять лет.** (alla lettera «a me venticinque anni»).
@@ -324,6 +374,16 @@ Con un nome, anche lui al dativo: **Бра́ту де́сять лет.** — Il
 > Scrivi «età» in russo → во́зраст
 ~ Ско́лько тебе́ лет? = Quanti anni hai?
 
+### Traduci
+Ско́лько тебе́ лет? — Мне три́дцать два го́да. = Quanti anni hai? — Ne ho trentadue.
+Бра́ту пять лет, а сестре́ три го́да. = Il fratello ha cinque anni e la sorella tre.
+Ско́лько лет ба́бушке? — Девяно́сто оди́н год. = Quanti anni ha la nonna? — Novantuno.
+У тебя́ сего́дня день рожде́ния? = Oggi è il tuo compleanno?
+Мой сын уже́ взро́слый. = Mio figlio ormai è adulto.
+Мне два́дцать оди́н год. = Ho ventun anni.
+Во́зраст — не пробле́ма! = L'età non è un problema!
+За́втра день рожде́ния ма́мы. = Domani è il compleanno della mamma.
+
 ## Giorno 70 | Ripasso della settimana
 obiettivo: Leggere la descrizione di un amico.
 
@@ -345,3 +405,11 @@ obiettivo: Leggere la descrizione di un amico.
 ? Da chi vive Ivan? {da suo fratello | dai genitori | da solo}
 ? Come va al lavoro? {in metro | in macchina | a piedi}
 ? Quante volte a settimana va in palestra? {tre | due | cinque}
+
+### Traduci
+У сосе́да нет маши́ны, он хо́дит пешко́м. = Il vicino non ha la macchina, va a piedi.
+По́сле уро́ка мы бы́ли у ба́бушки. = Dopo la lezione siamo stati dalla nonna.
+Ско́лько лет бра́ту? — Два́дцать четы́ре го́да. = Quanti anni ha il fratello? — Ventiquattro.
+Э́то ключ от кварти́ры? = È la chiave dell'appartamento?
+Без интерне́та я не могу́ рабо́тать. = Senza internet non posso lavorare.
+Сего́дня у нас го́сти: два колле́ги и сосе́дка. = Oggi abbiamo ospiti: due colleghi e la vicina.

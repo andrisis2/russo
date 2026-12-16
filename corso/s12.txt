@@ -67,6 +67,15 @@ In russo **рука́** è tutto il braccio con la mano, **нога́** tutta la
 > Scrivi «dente» in russo → зуб
 ~ У неё краси́вые глаза́. = Ha degli occhi bellissimi.
 
+### Traduci
+У ко́шки зелёные глаза́. = La gatta ha gli occhi verdi.
+У па́пы чёрные во́лосы. = Il papà ha i capelli neri.
+Каки́е у тебя́ глаза́? — Голубы́е. = Di che colore hai gli occhi? — Azzurri.
+У соба́ки больши́е у́ши. = Il cane ha le orecchie grandi.
+У де́вочки краси́вое лицо́. = La bambina ha un bel viso.
+У де́душки се́рые во́лосы. = Il nonno ha i capelli grigi.
+У меня́ две руки́ и две ноги́. = Ho due mani e due piedi.
+
 ## Giorno 79 | Come ti senti?
 obiettivo: Dire come stai e dove ti fa male.
 breve: **У меня́ боли́т голова́.** — Ho mal di testa. **У меня́ боля́т зу́бы.** — Mi fanno male i denti.
@@ -116,6 +125,16 @@ Per dire che qualcosa fa male: **у меня́ боли́т** + la parte del cor
 ? «здоро́вый» vuol dire… {sano | grande | forte}
 > Come si dice «mi sento bene»? → я хорошо́ себя́ чу́вствую
 ~ У меня́ боли́т голова́. = Ho mal di testa.
+
+### Traduci
+У меня́ боли́т спина́. = Mi fa male la schiena.
+У тебя́ боля́т зу́бы? = Ti fanno male i denti?
+Как ты себя́ чу́вствуешь? — Хорошо́, спаси́бо. = Come ti senti? — Bene, grazie.
+Ба́бушка сего́дня пло́хо себя́ чу́вствует. = Oggi la nonna si sente male.
+Я уста́л, я хочу́ спать. | Я уста́ла, я хочу́ спать. = Sono stanco, ho sonno.
+У бра́та боли́т нога́. = Al fratello fa male la gamba.
+Ты здоро́в? — Да, всё хорошо́. = Stai bene? — Sì, tutto bene.
+Де́ти уста́ли. = I bambini sono stanchi.
 
 ## Giorno 80 | Dal medico
 obiettivo: Spiegare al medico che cosa hai e capire le sue istruzioni.
@@ -172,6 +191,16 @@ breve: **Принима́йте э́то лека́рство три ра́за 
 ? Il medico dice «Принима́йте…»: vuol dire… {Prenda… | Riceva gli ospiti… | Si riposi…}
 > Scrivi «ricetta» (del medico) in russo → реце́пт
 ~ У меня́ температу́ра и ка́шель. = Ho la febbre e la tosse.
+
+### Traduci
+У меня́ на́сморк и боли́т голова́. = Ho il naso che cola e mal di testa.
+У ребёнка температу́ра. = Il bambino ha la febbre.
+У тебя́ просту́да? — Да, и ка́шель. = Hai il raffreddore? — Sì, e la tosse.
+Я принима́ю табле́тки два ра́за в день. = Prendo le pastiglie due volte al giorno.
+Где реце́пт? — Вот он. = Dov'è la ricetta? — Eccola.
+Мне ну́жно лека́рство от ка́шля. = Mi serve una medicina per la tosse.
+В апте́ке нет лека́рства. = In farmacia non c'è la medicina.
+Врач говори́т, что э́то просту́да. = Il medico dice che è un raffreddore.
 
 ## Giorno 81 | A me, a te: il dativo dei pronomi
 obiettivo: Usare i pronomi al dativo nelle frasi più comuni.
@@ -233,6 +262,15 @@ Al passato si aggiunge **бы́ло**: **Нам бы́ло ве́село.** —
 > они́ → dativo → им
 ~ Нам бы́ло о́чень ве́село. = Ci siamo divertiti molto.
 
+### Traduci
+Ему́ ску́чно на уро́ке. = Si annoia a lezione.
+Мне тру́дно понима́ть по-ру́сски. = Per me è difficile capire il russo.
+На вечери́нке бы́ло ве́село. = Alla festa ci siamo divertiti.
+Э́то не тру́дно, э́то легко́! = Non è difficile, è facile!
+Тебе́ бы́ло интере́сно в музе́е? = Ti è piaciuto il museo? // Alla lettera: «ti è stato interessante al museo?».
+Ей тру́дно встава́ть ра́но. = Per lei è difficile alzarsi presto.
+Нам легко́ говори́ть по-италья́нски. = Per noi è facile parlare italiano.
+
 ## Giorno 82 | Il dativo dei nomi
 obiettivo: Dire a chi dai, telefoni, scrivi.
 breve: Maschile e neutro: **-у/-ю** (брат → бра́ту). Femminile: **-е** (ма́ма → ма́ме); -ия, -ь → **-и** (Мари́и, до́чери).
@@ -291,6 +329,16 @@ Come **встава́ть**, perde **-ва-** al presente: **даю́, даёш�
 > они́ (дава́ть) → даю́т
 ~ Я звоню́ ма́ме ка́ждый день. = Telefono alla mamma ogni giorno.
 
+### Traduci
+Я ча́сто звоню́ ба́бушке. = Telefono spesso alla nonna.
+Ма́ма помога́ет сы́ну. = La mamma aiuta il figlio.
+Учи́тель отвеча́ет студе́нтке. = L'insegnante risponde alla studentessa.
+Что ты даёшь соба́ке? — Мя́со. = Che cosa dai al cane? — Carne.
+Я пишу́ письмо́ дру́гу. = Scrivo una lettera a un amico.
+Ты звони́шь ма́ме? — Да, ка́ждый ве́чер. = Telefoni alla mamma? — Sì, ogni sera.
+Па́па помога́ет сосе́ду. = Il papà aiuta il vicino.
+Я отвеча́ю учи́тельнице. = Rispondo alla maestra.
+
 ## Giorno 83 | Regalare e telefonare
 obiettivo: Fare un regalo, mandare un messaggio, telefonare.
 breve: дари́ть (regalare): дарю́, да́ришь… **Что ты да́ришь ма́ме?**
@@ -345,6 +393,16 @@ breve: сообще́ние = messaggio: **Напиши́ мне сообще́�
 > Scrivi «regalo» in russo → пода́рок
 ~ Спаси́бо за пода́рок! = Grazie del regalo!
 
+### Traduci
+Что ты да́ришь па́пе? — Кни́гу. = Che cosa regali al papà? — Un libro.
+Сын да́рит ма́ме цветы́. = Il figlio regala dei fiori alla mamma.
+Э́то пода́рок от дру́га. = È un regalo da parte di un amico.
+Я пишу́ сообще́ние сестре́. = Scrivo un messaggio alla sorella.
+Како́й краси́вый пода́рок! Спаси́бо! = Che bel regalo! Grazie!
+На день рожде́ния мы да́рим дру́гу откры́тку. = Per il compleanno regaliamo all'amico un biglietto d'auguri.
+Ты звони́шь и́ли пи́шешь сообще́ние? = Telefoni o scrivi un messaggio?
+Цветы́ для ма́мы. = I fiori sono per la mamma.
+
 ## Giorno 84 | Ripasso e test del modulo 3
 obiettivo: Leggere una visita dal medico e fare il test del modulo.
 
@@ -367,3 +425,11 @@ obiettivo: Leggere una visita dal medico e fare il test del modulo.
 ? Che cosa ha secondo il medico? {un raffreddore | un'influenza grave | niente}
 ? Quante volte al giorno deve prendere le pastiglie? {tre | due | una}
 ? Che cosa porta Anna? {delle arance | dei fiori | una torta}
+
+### Traduci
+У меня́ боли́т голова́: мне ну́жно лека́рство. = Ho mal di testa: mi serve una medicina.
+Ско́лько сто́ит килогра́мм сы́ра? = Quanto costa un chilo di formaggio?
+Я звоню́ бра́ту, но он не отвеча́ет. = Telefono a mio fratello, ma non risponde.
+Мне нужна́ ку́ртка: зимо́й хо́лодно. = Mi serve una giacca: d'inverno fa freddo.
+Без па́спорта нельзя́ е́хать в Росси́ю. = Senza passaporto non si può andare in Russia.
+Ма́ме со́рок пять лет, а па́пе пятьдеся́т. = La mamma ha quarantacinque anni e il papà cinquanta.

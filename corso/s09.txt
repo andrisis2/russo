@@ -59,6 +59,16 @@ Domani vedremo che dopo **куда́** il nome va all'**accusativo**.
 > мы (е́хать) → е́дем
 ~ Куда́ ты идёшь? = Dove vai?
 
+### Traduci
+Куда́ ты е́дешь? — В Рим. = Dove vai? — A Roma.
+Я иду́ в теа́тр, а ты? = Io vado a teatro, e tu?
+Мы е́дем в Ита́лию, на мо́ре. = Andiamo in Italia, al mare.
+Куда́ иду́т де́ти? — В шко́лу. = Dove vanno i bambini? — A scuola.
+Он е́дет в университе́т. = Lui va all'università. // Е́дет: con un mezzo.
+Вы идёте в музе́й? — Нет, в библиоте́ку. = Andate al museo? — No, in biblioteca.
+Сейча́с я иду́ на по́чту. | Я сейча́с иду́ на по́чту. = Adesso vado alla posta.
+Ма́ма е́дет на ры́нок, а па́па идёт в банк. = La mamma va al mercato (con un mezzo) e il papà va in banca (a piedi).
+
 ## Giorno 58 | Dove vai? куда + accusativo
 obiettivo: Distinguere «dove sei» e «dove vai».
 breve: **Где?** в/на + **prepositivo**: в па́рке, на рабо́те. **Куда́?** в/на + **accusativo**: в парк, на рабо́ту.
@@ -116,6 +126,16 @@ Alcune parole hanno due forme, una per lo stato e una per il moto:
 ? Они́ е́дут в ___ . = Vanno a Mosca. {Москву́ | Москве́ | Москва́}
 > бассе́йн → иду́ в … → бассе́йн
 ~ Уже́ по́здно, я иду́ домо́й. = È già tardi, vado a casa.
+
+### Traduci
+Ты идёшь домо́й? — Нет, в спортза́л. = Vai a casa? — No, in palestra.
+Мы идём туда́, а они́ иду́т сюда́. = Noi andiamo là e loro vengono qui.
+В суббо́ту я иду́ в бассе́йн. = Sabato vado in piscina.
+Я в спортза́ле, а ма́ма в бассе́йне. = Io sono in palestra e la mamma è in piscina. // Где? в спортза́ле. Куда́? в спортза́л.
+Ты е́дешь туда́ в пя́тницу? = Ci vai venerdì?
+Мы идём в парк, а пото́м домо́й. = Andiamo al parco e poi a casa.
+Ве́чером она́ идёт на конце́рт. = Stasera lei va a un concerto.
+Па́па на рабо́те, а ма́ма е́дет на рабо́ту. = Il papà è al lavoro e la mamma sta andando al lavoro.
 
 ## Giorno 59 | I mezzi di trasporto
 obiettivo: Dire con che mezzo ti sposti.
@@ -177,6 +197,16 @@ In città i russi usano tantissimo **метро́**, **авто́бус** e **т
 > Scrivi «tram» in russo → трамва́й
 ~ Я е́ду на рабо́ту на метро́. = Vado al lavoro in metro.
 
+### Traduci
+Я е́ду в университе́т на трамва́е. = Vado all'università in tram.
+Мы е́дем в аэропо́рт на такси́. = Andiamo all'aeroporto in taxi.
+Ты идёшь домо́й пешко́м? = Torni a casa a piedi?
+Па́па е́дет на рабо́ту на маши́не. = Il papà va al lavoro in macchina.
+Они́ е́дут в дере́вню на по́езде. = Vanno in campagna in treno.
+Мой брат е́дет в парк на велосипе́де. = Mio fratello va al parco in bicicletta.
+Здесь есть авто́бус в центр? = C'è un autobus per il centro qui?
+Самолёт в Рим в семь часо́в. = L'aereo per Roma è alle sette.
+
 ## Giorno 60 | Ci vado spesso: ходить e ездить
 obiettivo: Parlare di spostamenti abituali e di andata e ritorno.
 breve: идти́/е́хать = un viaggio in corso, in una direzione. ходи́ть/е́здить = andare **abitualmente** o **andata e ritorno**.
@@ -237,6 +267,16 @@ Al passato **ходи́ть/е́здить** indicano un viaggio **andata e rito
 > я (е́здить) → е́зжу
 ~ Ле́том мы е́здим на да́чу. = D'estate andiamo in dacia.
 
+### Traduci
+Я хожу́ на ле́кции в понеде́льник и в сре́ду. = Vado a lezione il lunedì e il mercoledì.
+В суббо́ту мы обы́чно е́здим на да́чу. = Il sabato di solito andiamo in dacia.
+Ты ча́сто хо́дишь в теа́тр? = Vai spesso a teatro?
+Вчера́ мы ходи́ли в бассе́йн. = Ieri siamo andati in piscina.
+Ра́ньше я е́здил на рабо́ту на авто́бусе, а тепе́рь хожу́ пешко́м. | Ра́ньше я е́здила на рабо́ту на авто́бусе, а тепе́рь хожу́ пешко́м. = Prima andavo al lavoro in autobus, adesso ci vado a piedi.
+Сейча́с я иду́ на ры́нок: я хожу́ туда́ ка́ждый день. = Adesso vado al mercato: ci vado ogni giorno.
+Ле́том мы е́здили в Росси́ю. = D'estate siamo andati in Russia. // Е́здили: andata e ritorno.
+Куда́ ты ходи́л вчера́? — В кино́. | Куда́ ты ходи́ла вчера́? — В кино́. = Dove sei andato ieri? — Al cinema.
+
 ## Giorno 61 | Come si arriva a…?
 obiettivo: Chiedere e capire indicazioni stradali.
 breve: **Как пройти́ к…?** — Come si arriva a… (a piedi)?
@@ -292,6 +332,16 @@ breve: далеко́ (lontano), бли́зко (vicino), ря́дом (accanto)
 > Scrivi «a destra» in russo → напра́во
 ~ Иди́те пря́мо, пото́м напра́во. = Vada dritto, poi a destra.
 
+### Traduci
+Скажи́те, пожа́луйста, как пройти́ в центр? = Scusi, come si arriva in centro?
+Музе́й пря́мо, а пото́м нале́во. = Il museo è dritto e poi a sinistra.
+Апте́ка далеко́? — Нет, бли́зко, ря́дом. = La farmacia è lontana? — No, è vicina, qui accanto.
+Банк напра́во, а по́чта нале́во. = La banca è a destra e la posta a sinistra.
+На́ш дом напро́тив. = La nostra casa è qui di fronte.
+Вокза́л далеко́: мы е́дем на такси́. = La stazione è lontana: andiamo in taxi.
+Э́то бли́зко? Мо́жно идти́ пешко́м? = È vicino? Ci si può andare a piedi?
+Остано́вка ря́дом, на пло́щади. = La fermata è qui vicino, in piazza.
+
 ## Giorno 62 | In viaggio
 obiettivo: Le parole per viaggiare: biglietto, passaporto, valigia.
 breve: биле́т, па́спорт, чемода́н: biglietto, passaporto, valigia.
@@ -346,6 +396,16 @@ I verbi in **-овать/-евать** perdono il suffisso al presente e prendon
 > Scrivi «biglietto» in russo → биле́т
 ~ Мы лю́бим путеше́ствовать. = Ci piace viaggiare.
 
+### Traduci
+Где мой па́спорт? — В чемода́не. = Dov'è il mio passaporto? — Nella valigia.
+У тебя́ есть биле́т на по́езд? = Hai il biglietto del treno?
+Мой брат ча́сто путеше́ствует. = Mio fratello viaggia spesso.
+Я фотографи́рую пло́щадь и це́рковь. = Fotografo la piazza e la chiesa.
+Како́й краси́вый сувени́р! = Che bel souvenir!
+В путеше́ствии мы всё вре́мя фотографи́ровали. = In viaggio abbiamo fatto foto di continuo.
+Ты е́дешь в путеше́ствие? — Да, в Росси́ю! = Parti per un viaggio? — Sì, in Russia!
+Ле́том мы бу́дем путеше́ствовать. = D'estate viaggeremo.
+
 ## Giorno 63 | Ripasso della settimana
 obiettivo: Leggere il racconto di un viaggio.
 
@@ -367,3 +427,11 @@ obiettivo: Leggere il racconto di un viaggio.
 ? Dove alloggiano? {in un albergo in centro | da amici | in dacia}
 ? Dove vanno prima? {all'Ermitage | al ristorante | alla stazione}
 ? Che cosa fotografano? {i ponti | il Cremlino | il mare}
+
+### Traduci
+Куда́ вы е́дете? — В аэропо́рт, на такси́. = Dove andate? — All'aeroporto, in taxi.
+Я хожу́ в бассе́йн, а мой брат хо́дит в спортза́л. = Io vado in piscina e mio fratello in palestra.
+Скажи́те, пожа́луйста, вокза́л далеко́? — Нет, пря́мо и напра́во. = Scusi, la stazione è lontana? — No, dritto e a destra.
+Вчера́ мы ходи́ли в музе́й, а сего́дня е́дем на да́чу. = Ieri siamo andati al museo e oggi andiamo in dacia.
+Где биле́ты? — В чемода́не. = Dove sono i biglietti? — Nella valigia.
+Мы идём домо́й пешко́м: э́то бли́зко. = Torniamo a casa a piedi: è vicino.
