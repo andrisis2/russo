@@ -57,6 +57,16 @@ In russo conta se un nome maschile indica qualcosa di **vivo** (persona, animale
 > друг → я жду … → дру́га
 ~ Я ви́жу бра́та. = Vedo mio fratello.
 
+### Traduci
+Ты зна́ешь Оле́га? — Да, зна́ю. = Conosci Oleg? — Sì.
+Я ви́жу сосе́да. = Vedo il vicino.
+Мы о́чень лю́бим кота́. = Vogliamo molto bene al gatto.
+Я по́мню де́душку. = Mi ricordo del nonno.
+Я давно́ не ви́дел двою́родного бра́та. | Я давно́ не ви́дела двою́родного бра́та. = Non vedo mio cugino da tanto tempo.
+Неве́ста о́чень лю́бит жениха́. = La sposa ama molto lo sposo.
+Я хорошо́ зна́ю племя́нницу. = Conosco bene la nipote.
+Мы слу́шаем учи́теля. = Ascoltiamo l'insegnante.
+
 ## Giorno 93 | Ti amo: i pronomi all'accusativo
 obiettivo: Usare i pronomi complemento (mi, ti, lo, la…).
 breve: меня́, тебя́, его́, её, нас, вас, их = mi, ti, lo, la, ci, vi, li.
@@ -120,6 +130,16 @@ Dopo una preposizione la terza persona prende **н-**: **на него́**, **н
 > я (целова́ть) → целу́ю
 ~ Я тебя́ люблю́. = Ti amo.
 
+### Traduci
+Ма́ма целу́ет дочь. = La mamma bacia la figlia.
+Я тебя́ не понима́ю. = Non ti capisco.
+Мы вас уважа́ем. = La stimiamo. (Lei)
+Он её лю́бит, а она́ его́ нет. = Lui la ama, ma lei non lo ama.
+Я ненави́жу дождь! = Odio la pioggia!
+Обнима́ю и целу́ю! = Un abbraccio e un bacio! // Alla fine di una lettera o di un messaggio.
+Ты меня́ слы́шишь? = Mi senti?
+Где А́нна? Я её не ви́жу. = Dov'è Anna? Non la vedo.
+
 ## Giorno 94 | Verbi con l'accusativo
 obiettivo: Usare i verbi più comuni che reggono l'accusativo.
 breve: ждать (aspettare): жду, ждёшь… · проси́ть (chiedere, pregare): прошу́, про́сишь…
@@ -174,6 +194,16 @@ Senza preposizione, con l'accusativo: **Я жду дру́га.** — Aspetto un
 > я (проси́ть) → прошу́
 ~ Я жду тебя́ в кафе́. = Ti aspetto al bar.
 
+### Traduci
+Я жду авто́бус уже́ два́дцать мину́т. = Aspetto l'autobus già da venti minuti.
+Кого́ ты ждёшь? — Сестру́. = Chi aspetti? — Mia sorella.
+Мы встреча́ем дру́га в аэропорту́. = Andiamo a prendere un amico all'aeroporto.
+Он всегда́ провожа́ет её домо́й. = La accompagna sempre a casa.
+Я приглаша́ю вас на у́жин. = Vi invito a cena.
+Учи́тель спра́шивает, а студе́нты отвеча́ют. = L'insegnante fa domande e gli studenti rispondono.
+Я прошу́ счёт. = Chiedo il conto.
+Мы ждём вас в суббо́ту! = Vi aspettiamo sabato!
+
 ## Giorno 95 | I sei casi al singolare
 obiettivo: Mettere in ordine tutti i casi che hai imparato.
 breve: Nominativo (chi?), genitivo (di chi? senza), dativo (a chi?), accusativo (chi? che cosa? — oggetto), strumentale (con chi?), prepositivo (dove? di che cosa?).
@@ -225,6 +255,13 @@ breve: Non serve imparare le tabelle a memoria: le frasi modello bastano.
 ? Il caso dopo «с» (con) è… {strumentale | genitivo | accusativo}
 ? Il caso per il complemento oggetto è… {accusativo | dativo | nominativo}
 vedi: ref, casi
+
+### Traduci
+Я не по́мню пра́вило. = Non ricordo la regola.
+Како́й э́то паде́ж? = Che caso è?
+Я не понима́ю оконча́ние. = Non capisco la desinenza.
+«В» и «на» — э́то предло́ги. = «В» e «на» sono preposizioni.
+Учи́тель объясня́ет пра́вило. = L'insegnante spiega la regola.
 
 ## Giorno 96 | к e по + dativo
 obiettivo: Usare le preposizioni che vogliono il dativo.
@@ -281,6 +318,15 @@ Confronta i tre «da» con le persone:
 > Scrivi «al telefono» in russo → по телефо́ну
 ~ Я иду́ к врачу́. = Vado dal medico.
 
+### Traduci
+За́втра я иду́ к зубно́му врачу́. = Domani vado dal dentista.
+Мы е́дем к ба́бушке в дере́вню. = Andiamo dalla nonna in campagna.
+Я люблю́ гуля́ть по па́рку. = Mi piace passeggiare per il parco.
+Ма́ма говори́т по телефо́ну с сестро́й. = La mamma parla al telefono con la sorella.
+Ты идёшь к врачу́? = Vai dal medico?
+Мы гуля́ем по це́нтру. = Passeggiamo per il centro.
+Ве́чером я иду́ к дру́гу. = Stasera vado da un amico.
+
 ## Giorno 97 | Mi è piaciuto: нравиться e понравиться
 obiettivo: Dire che cosa ti è piaciuto (un film, una città, una persona).
 breve: **понра́виться** = piacere (una volta, come impressione): **Мне понра́вился фильм.**
@@ -332,6 +378,15 @@ Il verbo si accorda con la **cosa che piace** (il soggetto), non con la persona.
 ? «впечатле́ние» vuol dire… {impressione | stampa | emozione}
 ~ Мне о́чень понра́вился фильм. = Il film mi è piaciuto molto.
 
+### Traduci
+Мне понра́вился спекта́кль. = Mi è piaciuto lo spettacolo.
+Тебе́ понра́вилась вы́ставка? = Ti è piaciuta la mostra?
+Как тебе́ Рим? — О́чень понра́вился! = Che te ne pare di Roma? — Mi è piaciuta moltissimo!
+Им понра́вились пода́рки. = A loro sono piaciuti i regali.
+У меня́ хоро́шее впечатле́ние. = Ho una buona impressione.
+Како́й интере́сный вкус! = Che sapore interessante!
+Нам не понра́вилось вино́. = Il vino non ci è piaciuto.
+
 ## Giorno 98 | Ripasso della settimana
 obiettivo: Leggere un racconto su un nuovo vicino.
 
@@ -352,3 +407,11 @@ obiettivo: Leggere un racconto su un nuovo vicino.
 ? Con chi vive Maksim? {con un cane | con la moglie | con un gatto}
 ? Che cosa gli è piaciuto del quartiere? {il parco vicino a casa | il supermercato | la metro}
 ? Di che cosa hanno parlato? {di libri e di viaggi | di lavoro | di sport}
+
+### Traduci
+Я жду бра́та на вокза́ле. = Aspetto mio fratello alla stazione.
+Мы приглаша́ем вас к нам в суббо́ту. = Vi invitiamo da noi sabato.
+Тебе́ понра́вился мой пода́рок? = Ti è piaciuto il mio regalo?
+Я его́ давно́ не ви́дел. | Я его́ давно́ не ви́дела. = Non lo vedo da tanto tempo.
+Вчера́ ве́чером мы гуля́ли по це́нтру. = Ieri sera abbiamo passeggiato per il centro.
+Ба́бушка обнима́ет вну́ка. = La nonna abbraccia il nipote.
