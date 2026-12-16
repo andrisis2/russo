@@ -60,6 +60,16 @@ Dopo **да́йте** (mi dia) la cosa va all'**accusativo** (буты́лк**у
 > Scrivi «bottiglia» in russo → буты́лка
 ~ Да́йте, пожа́луйста, буты́лку воды́. = Mi dia una bottiglia d'acqua, per favore.
 
+### Traduci
+Да́йте, пожа́луйста, па́чку ча́я и литр молока́. = Mi dia un pacchetto di tè e un litro di latte, per favore.
+Я иду́ в суперма́ркет: у нас нет хле́ба. = Vado al supermercato: non abbiamo pane.
+Мо́жно кусо́к сы́ра? = Posso avere un pezzo di formaggio?
+Проду́кты на столе́, на ку́хне. = La spesa è sul tavolo, in cucina.
+Да́йте, пожа́луйста, буты́лку вина́ и кусо́к сы́ра. = Mi dia una bottiglia di vino e un pezzo di formaggio, per favore.
+У тебя́ есть буты́лка воды́? = Hai una bottiglia d'acqua?
+Килогра́мм мя́са, пожа́луйста. = Un chilo di carne, per favore.
+Здесь есть суперма́ркет? — Да, ря́дом. = C'è un supermercato qui? — Sì, qui vicino.
+
 ## Giorno 72 | Quanto costa?
 obiettivo: Chiedere i prezzi e capire le risposte.
 breve: **Ско́лько сто́ит?** (una cosa) · **Ско́лько сто́ят?** (più cose).
@@ -120,6 +130,15 @@ breve: до́рого (caro) · дёшево (economico) · цена́ (prezzo).
 > Scrivi «mille» in russo → ты́сяча
 vedi: numeri
 ~ Ско́лько сто́ит э́тот сыр? = Quanto costa questo formaggio?
+
+### Traduci
+Ско́лько сто́ит биле́т? — Сто рубле́й. = Quanto costa il biglietto? — Cento rubli.
+Моро́женое сто́ит пятьдеся́т рубле́й. = Il gelato costa cinquanta rubli.
+В Москве́ до́рого? — Да, о́чень. = A Mosca è caro? — Sì, molto.
+Э́то хоро́шая цена́! = È un buon prezzo!
+В магази́не до́рого, а на ры́нке дёшево. = Al negozio è caro, al mercato invece costa poco.
+Ско́лько сто́ят биле́ты? = Quanto costano i biglietti?
+Но́мер в гости́нице сто́ит ты́сячу рубле́й? = Una camera in albergo costa mille rubli?
 
 ## Giorno 73 | I vestiti
 obiettivo: Nominare i vestiti e chiedere la taglia.
@@ -186,6 +205,15 @@ Al contrario, **о́бувь** (calzature) è un singolare collettivo femminile:
 > Scrivi «gonna» in russo → ю́бка
 ~ Мо́жно поме́рить э́то пла́тье? = Posso provare questo vestito?
 
+### Traduci
+Мне нра́вится твоя́ ку́ртка. = Mi piace la tua giacca.
+Мои́ джи́нсы в шкафу́. = I miei jeans sono nell'armadio.
+Пла́тье кра́сное, а ю́бка си́няя. = Il vestito è rosso e la gonna è blu.
+У тебя́ но́вая руба́шка? = Hai una camicia nuova?
+Сего́дня хо́лодно: где моё пальто́? = Oggi fa freddo: dov'è il mio cappotto?
+Кака́я краси́вая о́бувь! = Che belle scarpe!
+Мой разме́р — со́рок два. = La mia taglia è la quarantadue.
+
 ## Giorno 74 | Questo o quello?
 obiettivo: Indicare le cose con «questo» e «quello».
 breve: э́тот (m), э́та (f), э́то (n), э́ти (pl) = questo/a/i/e: э́тот дом, э́та кни́га.
@@ -243,6 +271,16 @@ breve: **Э́то кни́га** (questo è un libro) ≠ **э́та кни́г�
 > э́тот + маши́на → … → э́та маши́на
 ~ Э́ти брю́ки сли́шком больши́е. = Questi pantaloni sono troppo grandi.
 
+### Traduci
+Э́тот фильм о́чень интере́сный. = Questo film è molto interessante.
+Э́та ю́бка сли́шком больша́я. = Questa gonna è troppo grande.
+Мне нра́вится э́тот цвет, а не тот. = Mi piace questo colore, non quello.
+У вас есть друго́й цвет? = Avete un altro colore?
+Э́ти джи́нсы мне не нра́вятся. = Questi jeans non mi piacciono.
+Он тако́й хоро́ший челове́к! = È una persona così buona!
+Э́то не та кни́га, э́то друга́я. = Non è quel libro, è un altro.
+Э́ти лю́ди — мои́ сосе́ди. = Queste persone sono i miei vicini.
+
 ## Giorno 75 | Comprare e pagare
 obiettivo: Comprare, pagare in contanti o con la carta, chiedere lo scontrino.
 breve: покупа́ть (comprare, in generale) · купи́ть (comprare, una volta: «ho comprato», «comprerò»).
@@ -297,6 +335,16 @@ Il presente di **купи́ть** ha valore di futuro: **За́втра я ку�
 > я (плати́ть) → плачу́
 ~ Мо́жно плати́ть ка́ртой? = Si può pagare con la carta?
 
+### Traduci
+Где ка́сса? — Там, напра́во. = Dov'è la cassa? — Là, a destra.
+Я обы́чно покупа́ю проду́кты в суперма́ркете. = Di solito faccio la spesa al supermercato.
+За́втра я куплю́ но́вый телефо́н. = Domani comprerò un telefono nuovo.
+Мо́жно плати́ть нали́чными? = Si può pagare in contanti?
+Извини́те, а где сда́ча? = Mi scusi, e il resto?
+Ты пла́тишь и́ли я? = Paghi tu o pago io?
+Что ты купи́л? — Хлеб и сыр. | Что ты купи́ла? — Хлеб и сыр. = Che cosa hai comprato? — Pane e formaggio.
+Ма́ма всегда́ пла́тит ка́ртой. = La mamma paga sempre con la carta.
+
 ## Giorno 76 | Mi serve: нужен, нужна, нужно
 obiettivo: Dire di che cosa hai bisogno.
 breve: **Мне ну́жен** (m), **нужна́** (f), **ну́жно** (n), **нужны́** (pl) + la cosa: Мне нужна́ ку́ртка.
@@ -350,6 +398,16 @@ Con un **verbo** si usa **на́до** o **ну́жно** (invariabili):
 > Scrivi «bisogna» in russo → на́до
 ~ Мне нужна́ но́вая ку́ртка. = Mi serve una giacca nuova.
 
+### Traduci
+Мне нужна́ но́вая ру́чка. = Mi serve una penna nuova.
+Тебе́ ну́жен биле́т? = Ti serve il biglietto?
+Нам нужны́ де́ньги и биле́ты. = Ci servono i soldi e i biglietti.
+Мне на́до идти́: уже́ по́здно. = Devo andare: è già tardi.
+Бра́ту нужна́ маши́на. = Al fratello serve una macchina.
+Что тебе́ ну́жно? = Che cosa ti serve?
+Вам ну́жен врач? = Le serve un medico? (Lei)
+Мне сро́чно ну́жен интерне́т! = Mi serve internet, è urgente!
+
 ## Giorno 77 | Ripasso della settimana
 obiettivo: Leggere una scena in un negozio di abbigliamento.
 
@@ -371,3 +429,11 @@ obiettivo: Leggere una scena in un negozio di abbigliamento.
 ? Che problema c'è con il primo vestito? {è troppo grande | è troppo piccolo | è rotto}
 ? Quanto costa il vestito? {cinquemila rubli | cinquecento rubli | mille rubli}
 ? Come paga Ol'ga? {con la carta | in contanti | non paga}
+
+### Traduci
+Ско́лько сто́ит э́та ку́ртка? — Три ты́сячи рубле́й. = Quanto costa questa giacca? — Tremila rubli.
+Мне нужны́ но́вые джи́нсы. = Mi servono dei jeans nuovi.
+Здесь всё до́рого, а там дёшево. = Qui è tutto caro, là invece costa poco.
+Ты пла́тишь нали́чными? — Нет, ка́ртой. = Paghi in contanti? — No, con la carta.
+Вчера́ я купи́л руба́шку и брю́ки. | Вчера́ я купи́ла руба́шку и брю́ки. = Ieri ho comprato una camicia e dei pantaloni.
+Мне на́до в суперма́ркет: до́ма нет хле́ба. = Devo andare al supermercato: a casa non c'è pane.

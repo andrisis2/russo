@@ -53,6 +53,16 @@ Prima di scegliere, chiediti: **mi interessa il risultato** (finito, fatto, una 
 ? Il perfettivo esprime… {il risultato, l'azione conclusa | l'abitudine | la durata}
 ~ Я прочита́л кни́гу. = Ho letto il libro.
 
+### Traduci
+Я прочита́л письмо́. | Я прочита́ла письмо́. = Ho letto la lettera.
+Ты посмотре́л фильм? — Да, вчера́. | Ты посмотре́ла фильм? — Да, вчера́. = Hai visto il film? — Sì, ieri.
+Что ты сде́лал сего́дня? | Что ты сде́лала сего́дня? = Che cosa hai fatto oggi?
+Она́ написа́ла сообще́ние ма́ме. = Ha scritto un messaggio alla mamma.
+Я чита́л, а она́ смотре́ла телеви́зор. = Io leggevo e lei guardava la televisione.
+Я уже́ сде́лал дома́шнее зада́ние. | Я уже́ сде́лала дома́шнее зада́ние. = Ho già fatto i compiti.
+Мы посмотре́ли вы́ставку. = Abbiamo visto la mostra.
+Брат прочита́л кни́гу, а я ещё нет. = Mio fratello ha finito il libro, io non ancora.
+
 ## Giorno 107 | Le coppie di verbi
 obiettivo: Imparare le coppie aspettuali più frequenti.
 breve: Coppie con prefisso: писа́ть/написа́ть, звони́ть/позвони́ть.
@@ -119,6 +129,16 @@ breve: Coppie diverse: говори́ть/сказа́ть, брать/взят�
 > я (взять, futuro) → возьму́
 ~ Что он сказа́л? = Che cosa ha detto?
 
+### Traduci
+Что ты сказа́л? Я не по́нял. | Что ты сказа́ла? Я не поняла́. = Che cosa hai detto? Non ho capito.
+Я возьму́ такси́. = Prenderò un taxi.
+Ма́ма дала́ сы́ну я́блоко. = La mamma ha dato una mela al figlio.
+Он не отве́тил на вопро́с. = Non ha risposto alla domanda.
+Я позвоню́ ма́ме ве́чером. = Telefonerò alla mamma stasera.
+Ты по́нял пра́вило? | Ты поняла́ пра́вило? = Hai capito la regola?
+Мы на́чали изуча́ть ру́сский в сентябре́. = Abbiamo cominciato a studiare il russo a settembre.
+Мо́жно взять кни́гу? = Posso prendere il libro?
+
 ## Giorno 108 | L'aspetto al passato
 obiettivo: Scegliere l'aspetto giusto al passato.
 breve: Imperfettivo al passato: azione in corso (mentre…), ripetuta (ogni giorno), o solo «è successo?» (Ты чита́л э́ту кни́гу?).
@@ -170,6 +190,14 @@ Quando un'azione «di sfondo» viene interrotta da un'altra:
 ? Мы ___ пое́хать в Москву́. = Abbiamo deciso di andare a Mosca. {реши́ли | реша́ли | реша́ем}
 ? «Ты чита́л э́ту кни́гу?» chiede… {se l'hai mai letto | se l'hai finito ieri | se lo stai leggendo}
 ~ Я забы́л ключ до́ма! = Ho dimenticato la chiave a casa!
+
+### Traduci
+Я забы́ла па́спорт в гости́нице! | Я забы́л па́спорт в гости́нице! = Ho dimenticato il passaporto in albergo!
+Мы реши́ли купи́ть маши́ну. = Abbiamo deciso di comprare la macchina.
+Ты зако́нчил рабо́ту? | Ты зако́нчила рабо́ту? = Hai finito il lavoro?
+Он всегда́ забыва́ет слова́. = Dimentica sempre le parole.
+Я не могу́ реши́ть, что купи́ть. = Non riesco a decidere che cosa comprare.
+Она́ реши́ла стать врачо́м. = Ha deciso di diventare medico.
 
 ## Giorno 109 | Il futuro perfettivo
 obiettivo: Usare il futuro semplice dei verbi perfettivi.
@@ -225,6 +253,15 @@ Il perfettivo indica un'azione conclusa: non può essere «in corso adesso». Pe
 > я (пригласи́ть, futuro) → приглашу́
 > я (вы́учить, futuro) → вы́учу
 ~ Я позвоню́ тебе́ за́втра. = Ti chiamerò domani.
+
+### Traduci
+Ты вернёшься в суббо́ту? — Да, в суббо́ту ве́чером. = Tornerai sabato? — Sì, sabato sera.
+Брат встре́тит нас в аэропорту́. = Il fratello ci verrà a prendere all'aeroporto.
+Я приглашу́ Оле́га и А́нну на у́жин. = Inviterò Oleg e Anna a cena.
+Я обяза́тельно вы́учу пра́вило. = Imparerò di sicuro la regola.
+За́втра я позвоню́ и всё скажу́. = Domani telefonerò e dirò tutto.
+Мы вернёмся по́здно. = Torneremo tardi.
+Ты пригласи́шь её в теа́тр? = La inviterai a teatro?
 
 ## Giorno 110 | Ogni giorno o una volta sola?
 obiettivo: Riconoscere le parole che chiedono un aspetto o l'altro.
@@ -283,6 +320,16 @@ Alcune parole «chiamano» quasi sempre un aspetto preciso.
 ? «наконе́ц» vuol dire… {finalmente | alla fine del film | a lungo}
 ~ Наконе́ц авто́бус пришёл! = Finalmente è arrivato l'autobus!
 
+### Traduci
+Я до́лго не мог поня́ть пра́вило. | Я до́лго не могла́ поня́ть пра́вило. = Per tanto tempo non riuscivo a capire la regola.
+Вдруг позвони́л брат. = All'improvviso ha telefonato il fratello.
+Она́ сра́зу отве́тила. = Lei ha risposto subito.
+Наконе́ц я по́нял! | Наконе́ц я поняла́! = Finalmente ho capito!
+Це́лый день идёт дождь. = Piove tutto il giorno.
+Он це́лый ве́чер смотре́л телеви́зор. = Ha guardato la televisione tutta la sera.
+Наконе́ц ле́то! = Finalmente l'estate!
+Я сра́зу купи́л биле́т. | Я сра́зу купи́ла биле́т. = Ho comprato subito il biglietto.
+
 ## Giorno 111 | Raccontare il fine settimana
 obiettivo: Raccontare il tuo weekend usando bene i due aspetti.
 breve: **Как ты провёл выходны́е?** — Come hai passato il fine settimana? (провести́ = passare, trascorrere)
@@ -330,6 +377,13 @@ Un buon racconto al passato alterna i due aspetti:
 ? Ве́чером она́ ра́но ___ спать. = La sera è andata a letto presto. {легла́ | лёг | ложи́лась}
 ~ Как ты провёл выходны́е? = Come hai passato il fine settimana?
 
+### Traduci
+Где ты провёл о́тпуск? — В дере́вне. | Где ты провела́ о́тпуск? — В дере́вне. = Dove hai passato le ferie? — In campagna.
+Мы провели́ це́лый день на мо́ре. = Abbiamo passato tutta la giornata al mare.
+По́сле обе́да мы ходи́ли на прогу́лку. = Dopo pranzo siamo andati a fare una passeggiata.
+В воскресе́нье мы до́лго спа́ли, а пото́м гуля́ли по па́рку. = Domenica abbiamo dormito a lungo e poi abbiamo passeggiato nel parco.
+Ве́чером мы посмотре́ли фильм. = La sera abbiamo visto un film.
+
 ## Giorno 112 | Ripasso e test del modulo 4
 obiettivo: Leggere un racconto al passato e fare il test del modulo.
 
@@ -351,3 +405,11 @@ obiettivo: Leggere un racconto al passato e fare il test del modulo.
 ? Che cosa ha fatto sabato mattina? {ha passeggiato nel bosco | ha dormito fino a tardi | è tornato in città}
 ? Che cosa è successo all'improvviso? {ha cominciato a piovere | sono arrivati gli amici | è andata via la luce}
 ? Che cosa hanno fatto la sera? {hanno giocato a carte | hanno guardato un film | sono andati a dormire presto}
+
+### Traduci
+Я верну́сь и сра́зу позвоню́ тебе́. = Tornerò e ti chiamerò subito.
+Мы с бра́том игра́ем в футбо́л. = Io e mio fratello giochiamo a calcio.
+Ты прочита́л кни́гу? — Нет, ещё чита́ю. | Ты прочита́ла кни́гу? — Нет, ещё чита́ю. = Hai finito il libro? — No, lo sto ancora leggendo.
+Ба́бушка ждёт вну́ка в дере́вне. = La nonna aspetta il nipote in campagna.
+Моя́ дочь хо́чет стать актри́сой. = Mia figlia vuole diventare attrice.
+Она́ родила́сь в Москве́, а учи́лась в Ри́ме. = È nata a Mosca, ma ha studiato a Roma.

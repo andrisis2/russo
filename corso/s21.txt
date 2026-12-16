@@ -53,6 +53,16 @@ breve: **ходи́л / е́здил** = è andato e tornato: **Вчера́ я 
 > они́ (идти́, passato) → шли
 ~ Вчера́ мы ходи́ли в теа́тр. = Ieri siamo andati a teatro.
 
+### Traduci
+Вчера́ мы ходи́ли в музе́й. = Ieri siamo andati al museo.
+Я шёл на рабо́ту и слу́шал му́зыку. | Я шла на рабо́ту и слу́шала му́зыку. = Andavo al lavoro e ascoltavo musica.
+Куда́ вы е́здили ле́том? — В Ита́лию. = Dove siete andati quest'estate? — In Italia.
+Она́ шла по у́лице и говори́ла по телефо́ну. = Camminava per strada e parlava al telefono.
+Ты зна́ешь доро́гу? — Да, зна́ю. = Conosci la strada? — Sì, la conosco.
+Ещё шаг, и мы до́ма! = Ancora un passo e siamo a casa!
+Вчера́ я ходи́л к врачу́. | Вчера́ я ходи́ла к врачу́. = Ieri sono andato dal medico.
+Мы бы́ли в пути́ весь день. = Siamo stati in viaggio tutto il giorno.
+
 ## Giorno 142 | Correre, nuotare, volare
 obiettivo: Conoscere le altre coppie di verbi di moto.
 breve: Ogni verbo di moto ha due forme: **una direzione** / **avanti e indietro, in generale**.
@@ -111,6 +121,16 @@ breve: бежа́ть: бегу́, бежи́шь… бегу́т · лете́�
 > они́ (лете́ть) → летя́т
 ~ За́втра я лечу́ в Рим. = Domani volo a Roma.
 
+### Traduci
+Куда́ вы лети́те? — В Москву́. = Dove andate in aereo? — A Mosca.
+Я не люблю́ лета́ть. = Non mi piace volare.
+Де́ти бе́гают в па́рке. = I bambini corrono nel parco.
+Мой брат хорошо́ пла́вает. = Mio fratello nuota bene.
+Не беги́, у нас есть вре́мя! = Non correre, abbiamo tempo!
+В пя́тницу мы лети́м в Мила́н. = Venerdì voliamo a Milano.
+Ле́том я пла́ваю в мо́ре ка́ждый день. = D'estate nuoto in mare ogni giorno.
+Смотри́, как бы́стро он бежи́т! = Guarda come corre veloce!
+
 ## Giorno 143 | Partire: пойти, поехать
 obiettivo: Dire che qualcuno è partito o partirà.
 breve: **по-** + идти́/е́хать = partire, avviarsi: **пойти́**, **пое́хать** (perfettivi).
@@ -159,6 +179,16 @@ E anche: **Пошли́!** / **Пое́хали!** — Andiamo! Via! (la famosa 
 ? «Ива́н ходи́л в магази́н» vuol dire che Ivan… {è andato ed è tornato | è ancora al negozio | sta andando}
 > я (пойти́, futuro) → пойду́
 ~ За́втра я пойду́ в кино́. = Domani andrò al cinema.
+
+### Traduci
+Пойдём в парк! = Andiamo al parco!
+Где па́па? — Он пое́хал на рабо́ту. = Dov'è papà? — È andato al lavoro.
+За́втра мы пое́дем на да́чу. = Domani andremo alla dacia.
+По́сле уро́ка я пойду́ домо́й. = Dopo la lezione andrò a casa.
+Ле́том я пое́ду в Росси́ю. = D'estate andrò in Russia.
+Куда́ она́ пошла́? — К подру́ге. = Dov'è andata? — Da un'amica.
+Ты пойдёшь с на́ми в теа́тр? = Vieni con noi a teatro?
+Мы пое́хали в аэропо́рт на такси́. = Siamo andati all'aeroporto in taxi.
 
 ## Giorno 144 | Arrivare e andarsene: при- e у-
 obiettivo: Dire che qualcuno arriva o va via.
@@ -219,6 +249,16 @@ Attaccati ai verbi di moto, i prefissi indicano la **direzione**. Oggi i due pi�
 > она́ (уйти́, passato) → ушла́
 ~ Когда́ ты придёшь? = Quando arrivi?
 
+### Traduci
+Во ско́лько ты придёшь? = A che ora arrivi?
+Он уже́ ушёл. = È già andato via.
+Го́сти пришли́ в семь часо́в. = Gli ospiti sono arrivati alle sette.
+Мы прие́хали в Москву́ в понеде́льник. = Siamo arrivati a Mosca lunedì.
+Брат уе́хал в Ита́лию. = Il fratello è partito per l'Italia.
+Не уходи́! = Non andare via!
+За́втра прие́дет ба́бушка. = Domani arriva la nonna.
+Я приду́ к тебе́ в суббо́ту. = Verrò da te sabato.
+
 ## Giorno 145 | Entrare e uscire: в- e вы-
 obiettivo: Dire entrare e uscire.
 breve: **в-** = entrare: войти́ (a piedi), въе́хать (con un mezzo) + **в** + accusativo.
@@ -268,6 +308,16 @@ E in metro: **Вы выхо́дите на сле́дующей?** — Scende al
 ? Где ___ ? = Dov'è l'uscita? {вы́ход | вход | у́ход}
 > я (вы́йти, futuro) → вы́йду
 ~ Мо́жно войти́? = Posso entrare?
+
+### Traduci
+Где вход в музе́й? = Dov'è l'ingresso del museo?
+Он вы́шел из маши́ны. = È sceso dalla macchina.
+Мы вошли́ в рестора́н и се́ли у окна́. = Siamo entrati nel ristorante e ci siamo seduti vicino alla finestra.
+Она́ вы́шла из ко́мнаты. = È uscita dalla stanza.
+Мы вы́йдем на сле́дующей остано́вке. = Scendiamo alla prossima fermata.
+Вы́ход напра́во. = L'uscita è a destra.
+Где вы́ход из метро́? = Dov'è l'uscita della metro?
+Он вошёл в дом с цвета́ми. = È entrato in casa con dei fiori.
 
 ## Giorno 146 | Avvicinarsi, passare, attraversare
 obiettivo: Usare gli altri prefissi dei verbi di moto.
@@ -321,6 +371,16 @@ Con il mezzo: **подъе́хать, отъе́хать, дое́хать, за
 ? Il prefisso «пере-» vuol dire… {attraversare | allontanarsi | avvicinarsi}
 ~ Перейди́те у́лицу и иди́те пря́мо. = Attraversi la strada e vada dritto.
 
+### Traduci
+Как пройти́ к музе́ю? = Come si arriva al museo?
+Подойди́ ко мне! = Vieni qui da me!
+Мы дошли́ до це́нтра пешко́м. = Siamo arrivati fino al centro a piedi.
+Зайди́ в магази́н и купи́ хлеб. = Passa al negozio e compra il pane.
+Мы перешли́ у́лицу и пошли́ в парк. = Abbiamo attraversato la strada e siamo andati al parco.
+Пройди́те, пожа́луйста! = Prego, passi pure!
+Я зайду́ к тебе́ за́втра. = Domani passo da te.
+Он подошёл к де́вушке и сказа́л: «Приве́т!» = Si è avvicinato alla ragazza e ha detto: «Ciao!»
+
 ## Giorno 147 | Ripasso della settimana
 obiettivo: Leggere una mattina di spostamenti per Mosca.
 
@@ -341,3 +401,11 @@ obiettivo: Leggere una mattina di spostamenti per Mosca.
 ? Quanti cambi ha fatto? {uno | due | nessuno}
 ? Dove è passata per strada? {al bar | in farmacia | al teatro}
 ? Perché Pëtr è in ritardo? {va in macchina ed è nel traffico | ha perso la metro | è malato}
+
+### Traduci
+Вчера́ я ходи́л в бассе́йн, а сего́дня пойду́ в парк. | Вчера́ я ходи́ла в бассе́йн, а сего́дня пойду́ в парк. = Ieri sono andato in piscina, e oggi andrò al parco.
+Мы вы́шли из до́ма и пошли́ на остано́вку. = Siamo usciti di casa e siamo andati alla fermata.
+Он пришёл домо́й и сра́зу сел у́жинать. = È tornato a casa e si è subito messo a cenare.
+Мы до́лго шли по доро́ге. = Abbiamo camminato a lungo per la strada.
+Зайди́те к нам в го́сти! = Passate a trovarci!
+Самолёт лети́т в Москву́. = L'aereo vola verso Mosca.

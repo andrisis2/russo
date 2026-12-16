@@ -53,6 +53,16 @@ E chi la dà: **хозя́ин** / **хозя́йка** (anche «padrone di casa
 > Scrivi «balcone» in russo → балко́н
 ~ Я снима́ю кварти́ру в це́нтре. = Ho in affitto un appartamento in centro.
 
+### Traduci
+Мы снима́ем кварти́ру на тре́тьем этаже́. = Affittiamo un appartamento al terzo piano.
+Хозя́ин кварти́ры живёт в Москве́. = Il proprietario dell'appartamento vive a Mosca.
+В на́шем до́ме есть лифт. = Nel nostro palazzo c'è l'ascensore.
+У нас большо́й балко́н. = Abbiamo un balcone grande.
+В како́м райо́не ты живёшь? = In che quartiere abiti?
+Я сдаю́ кварти́ру студе́нтам. = Affitto l'appartamento a degli studenti.
+Ско́лько сто́ит снима́ть кварти́ру в це́нтре? = Quanto costa affittare un appartamento in centro?
+Лифт не рабо́тает! = L'ascensore non funziona!
+
 ## Giorno 156 | Dov'è? стоять, лежать, висеть
 obiettivo: Dire dove si trovano le cose in casa.
 breve: Il russo dice **come** sta una cosa: стои́т (in piedi), лежи́т (sdraiata), виси́т (appesa), сиди́т (seduta).
@@ -101,6 +111,16 @@ Dove l'italiano dice «è», il russo spesso dice **come** è messa la cosa:
 ? Пальто́ ___ в шкафу́. = Il cappotto è (appeso) nell'armadio. {виси́т | лежи́т | сиди́т}
 > я (сиде́ть) → сижу́
 ~ Карти́на виси́т на стене́. = Il quadro è appeso alla parete.
+
+### Traduci
+Где лежи́т мой телефо́н? — На столе́. = Dov'è il mio telefono? — Sul tavolo.
+Твоя́ су́мка стои́т у две́ри. = La tua borsa è vicino alla porta.
+На по́лке стоя́т кни́ги. = Sullo scaffale ci sono dei libri.
+Пальто́ виси́т в шкафу́. = Il cappotto è appeso nell'armadio.
+Кто сиди́т ря́дом с тобо́й? = Chi è seduto accanto a te?
+Ба́бушка лежи́т, у неё боли́т голова́. = La nonna è a letto: le fa male la testa.
+Над дива́ном виси́т карти́на. = Sopra il divano c'è un quadro.
+Маши́на стои́т на у́лице. = La macchina è parcheggiata in strada.
 
 ## Giorno 157 | Metti qui: ставить, класть, вешать
 obiettivo: Dire dove metti le cose.
@@ -154,6 +174,16 @@ L'azione è un moto: **куда́?** → **в/на** + **accusativo**:
 ? Кни́га ___ на столе́. = Il libro è sul tavolo. {лежи́т | кладёт | положи́л}
 > я (класть) → кладу́
 ~ Куда́ ты положи́л ключи́? = Dove hai messo le chiavi?
+
+### Traduci
+Куда́ поста́вить ва́зу? = Dove metto il vaso?
+Положи́ ключи́ в су́мку. = Metti le chiavi nella borsa.
+Пове́сь пальто́ в шкаф. = Appendi il cappotto nell'armadio.
+Не ставь су́мку на стол! = Non mettere la borsa sul tavolo!
+Куда́ ты пове́сил мою́ ку́ртку? | Куда́ ты пове́сила мою́ ку́ртку? = Dove hai appeso la mia giacca?
+Обы́чно я кладу́ ключи́ на стол. = Di solito metto le chiavi sul tavolo.
+Поста́вь маши́ну у до́ма. = Parcheggia la macchina vicino a casa.
+Ма́ма положи́ла пода́рок под крова́ть. = La mamma ha messo il regalo sotto il letto.
 
 ## Giorno 158 | Le faccende di casa
 obiettivo: Parlare delle faccende domestiche.
@@ -209,6 +239,16 @@ breve: гла́дить (stirare), пылесо́сить (passare l'aspirapolve
 ? «посу́да» vuol dire… {stoviglie | posate | pulizia}
 > я (мыть) → мо́ю
 ~ Сего́дня твоя́ о́чередь мыть посу́ду! = Oggi tocca a te lavare i piatti!
+
+### Traduci
+Кто у вас до́ма мо́ет посу́ду? = Chi lava i piatti a casa vostra?
+Я убира́ю ко́мнату ка́ждую суббо́ту. = Metto in ordine la stanza ogni sabato.
+Ма́ма гла́дит руба́шки. = La mamma stira le camicie.
+Вчера́ я стира́л бельё. | Вчера́ я стира́ла бельё. = Ieri ho fatto il bucato.
+Иди́ мыть ру́ки! = Vai a lavarti le mani!
+Сего́дня я пылесо́сил всю кварти́ру. | Сего́дня я пылесо́сила всю кварти́ру. = Oggi ho passato l'aspirapolvere in tutto l'appartamento.
+Я не люблю́ гла́дить. = Non mi piace stirare.
+Дава́й убира́ть кварти́ру вме́сте! = Mettiamo in ordine l'appartamento insieme!
 
 ## Giorno 159 | In cucina
 obiettivo: Leggere e capire una ricetta semplice.
@@ -267,6 +307,16 @@ breve: Nelle ricette si usa l'imperativo «вы»: **Наре́жьте лук.*
 > Scrivi «pentola» in russo → кастрю́ля
 ~ Не меша́й мне, я гото́влю! = Non disturbarmi, sto cucinando!
 
+### Traduci
+Что ты ва́ришь? — Суп. = Cosa stai cucinando? — Una zuppa.
+Я ре́жу хлеб. = Taglio il pane.
+Не меша́й па́пе, он рабо́тает. = Non disturbare papà, sta lavorando.
+Положи́ ма́сло в холоди́льник. = Metti il burro in frigo.
+Ма́ма добавля́ет в суп немно́го ма́сла. = La mamma aggiunge un po' di burro alla zuppa.
+Сковорода́ стои́т на плите́. = La padella è sul fornello.
+Па́па жа́рит мя́со. = Papà cuoce la carne in padella.
+Меша́й суп, пожа́луйста. = Mescola la zuppa, per favore.
+
 ## Giorno 160 | La dacia
 obiettivo: Parlare della vita in campagna, nella dacia.
 breve: огоро́д (orto), сажа́ть (piantare), собира́ть (raccogliere): грибы́, я́годы.
@@ -317,6 +367,16 @@ La **да́ча** è la casa di campagna dei russi: d'estate milioni di persone 
 > Scrivi «fiume» in russo → река́
 ~ Мы ходи́ли в лес за гриба́ми. = Siamo andati nel bosco a funghi.
 
+### Traduci
+У ба́бушки большо́й огоро́д. = La nonna ha un grande orto.
+Ле́том мы пла́ваем в о́зере. = D'estate nuotiamo nel lago.
+Ря́дом с до́мом большо́е по́ле. = Accanto alla casa c'è un grande campo.
+Вы собира́ете грибы́? = Raccogliete funghi?
+Мы гуля́ли у реки́. = Abbiamo passeggiato lungo il fiume.
+Я собира́ю ма́рки. = Colleziono francobolli.
+Весно́й мы сажа́ем цветы́. = In primavera piantiamo fiori.
+В лесу́ мно́го я́год. = Nel bosco ci sono molte bacche.
+
 ## Giorno 161 | Ripasso della settimana
 obiettivo: Leggere un fine settimana in dacia.
 
@@ -337,3 +397,11 @@ obiettivo: Leggere un fine settimana in dacia.
 ? Che cosa hanno fatto la mamma e la nonna? {hanno piantato i pomodori | hanno raccolto funghi | hanno pulito la casa}
 ? Con che cosa è tornato il papà? {con un cesto di funghi | con del pesce | con dei frutti di bosco}
 ? Dove hanno cenato? {in giardino, all'aria aperta | in cucina | al ristorante}
+
+### Traduci
+Положи́ грибы́ в холоди́льник. = Metti i funghi in frigo.
+Мы снима́ем да́чу у о́зера. = Affittiamo una dacia vicino al lago.
+Таре́лки стоя́т в шкафу́. = I piatti sono nell'armadio.
+Ма́ма ва́рит суп из грибо́в. = La mamma cucina una zuppa di funghi.
+Ключи́ лежа́т на столе́ на ку́хне. = Le chiavi sono sul tavolo in cucina.
+Я пове́сил бельё на балко́не. | Я пове́сила бельё на балко́не. = Ho steso il bucato sul balcone.

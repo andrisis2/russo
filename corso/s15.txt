@@ -56,6 +56,16 @@ Al passato: **учи́лся, учи́лась, учи́лось, учи́лис
 > вы (улыба́ться) → улыба́етесь
 ~ Я учу́сь в университе́те. = Studio all'università.
 
+### Traduci
+Скажи́те, пожа́луйста, где нахо́дится по́чта? = Scusi, dove si trova la posta?
+Моя́ сестра́ у́чится в Ри́ме. = Mia sorella studia a Roma.
+Де́ти смею́тся. = I bambini ridono.
+Он ре́дко улыба́ется. = Sorride raramente.
+Па́па возвраща́ется домо́й в семь часо́в. = Il papà torna a casa alle sette.
+Гости́ница нахо́дится в це́нтре. = L'albergo si trova in centro.
+Мы возвраща́емся из о́тпуска в суббо́ту. = Torniamo dalle ferie sabato.
+Где ты у́чишься? — В университе́те. = Dove studi? — All'università.
+
 ## Giorno 100 | La mia routine
 obiettivo: Raccontare la tua mattina e la tua sera.
 breve: просыпа́ться (svegliarsi), встава́ть (alzarsi), умыва́ться (lavarsi il viso), одева́ться (vestirsi).
@@ -117,6 +127,16 @@ Si coniugano come **ходи́ть**: **ухожу́, ухо́дишь**; **пр
 > я (ложи́ться) → ложу́сь
 ~ Снача́ла я умыва́юсь, пото́м одева́юсь. = Prima mi lavo, poi mi vesto.
 
+### Traduci
+Ты ра́но просыпа́ешься? = Ti svegli presto?
+Де́ти бы́стро одева́ются. = I bambini si vestono in fretta.
+Ма́ма ухо́дит на рабо́ту в во́семь, а па́па в де́вять. = La mamma esce per andare al lavoro alle otto e il papà alle nove.
+Я прихожу́ домо́й по́здно. = Torno a casa tardi.
+Во ско́лько ты ложи́шься спать? = A che ora vai a letto?
+Он бре́ется, а она́ причёсывается. = Lui si fa la barba e lei si pettina.
+Я встаю́, умыва́юсь и за́втракаю. = Mi alzo, mi lavo e faccio colazione.
+В суббо́ту я ложу́сь спать по́здно. = Il sabato vado a letto tardi.
+
 ## Giorno 101 | Imparare: учить, учиться, изучать
 obiettivo: Scegliere il verbo giusto per «studiare» e «imparare».
 breve: учи́ть что = studiare/imparare a memoria (учу́ слова́); insegnare (учу́ дете́й).
@@ -166,6 +186,16 @@ Per «studiare» il russo ha tre verbi. Ecco come sceglierli:
 ? «предме́т» a scuola vuol dire… {materia | lezione | voto}
 > Scrivi «alunna» in russo → учени́ца
 ~ Я учу́сь води́ть маши́ну. = Sto imparando a guidare.
+
+### Traduci
+Мы изуча́ем исто́рию Росси́и. = Studiamo la storia della Russia.
+Сего́дня у нас нет дома́шнего зада́ния. = Oggi non abbiamo compiti.
+Како́й предме́т тебе́ нра́вится? = Quale materia ti piace?
+Моя́ дочь — хоро́шая учени́ца. = Mia figlia è una brava alunna.
+Я учу́ ру́сские слова́. = Imparo parole russe.
+Он у́чится игра́ть на гита́ре. = Sta imparando a suonare la chitarra.
+Учи́тель у́чит дете́й чита́ть. = Il maestro insegna ai bambini a leggere.
+Студе́нты изуча́ют литерату́ру. = Gli studenti studiano letteratura.
 
 ## Giorno 102 | Iniziare e finire
 obiettivo: Dire quando qualcosa comincia e finisce.
@@ -217,6 +247,15 @@ breve: продолжа́ть = continuare: **Продолжа́й!**
 ? Я начина́ю ___ . = Comincio a leggere. {чита́ть | прочита́ть | чита́ю}
 > он (продолжа́ть) → продолжа́ет
 ~ Фильм начина́ется в во́семь. = Il film comincia alle otto.
+
+### Traduci
+Конце́рт начина́ется в семь. = Il concerto comincia alle sette.
+Я начина́ю рабо́тать в во́семь. = Comincio a lavorare alle otto.
+Фильм конча́ется по́здно. = Il film finisce tardi.
+Я зака́нчиваю рабо́ту в пять часо́в. = Finisco il lavoro alle cinque.
+Мы продолжа́ем изуча́ть ру́сский язы́к. = Continuiamo a studiare il russo.
+О́тпуск ско́ро конча́ется. = Le ferie finiscono fra poco.
+Он начина́ет понима́ть по-ру́сски. = Comincia a capire il russo.
 
 ## Giorno 103 | Il primo, il secondo: ordinali e date
 obiettivo: Usare i numeri ordinali e dire la data.
@@ -275,6 +314,15 @@ Per dire **quando** tutto va al **genitivo**:
 > 10° (maschile) → деся́тый
 ~ Како́е сего́дня число́? = Che giorno è oggi?
 
+### Traduci
+Како́е сего́дня число́? — Деся́тое. = Quanti ne abbiamo oggi? — Il dieci.
+Э́то мой пе́рвый уро́к ру́сского языка́. = È la mia prima lezione di russo.
+Пе́рвый раз в Москве́? = È la prima volta a Mosca?
+Сего́дня пя́тый день о́тпуска. = Oggi è il quinto giorno di ferie.
+Пе́рвый уро́к о́чень интере́сный. = La prima lezione è molto interessante.
+Э́то деся́тый раз! = È la decima volta!
+Како́е число́ бы́ло вчера́? = Quanti ne avevamo ieri?
+
 ## Giorno 104 | Quando sei nato?
 obiettivo: Dire la tua data di nascita e parlare di compleanni.
 breve: **Когда́ ты роди́лся / родила́сь?** — Quando sei nato/a?
@@ -332,6 +380,16 @@ breve: I mesi: янва́рь, февра́ль, март, апре́ль, ма�
 > Scrivi «settembre» in russo → сентя́брь
 ~ Когда́ ты роди́лся? = Quando sei nato?
 
+### Traduci
+Где ты роди́лся? — В Ита́лии. | Где ты родила́сь? — В Ита́лии. = Dove sei nato? — In Italia.
+Я роди́лся в ма́рте. | Я родила́сь в ма́рте. = Sono nato a marzo.
+У бра́та день рожде́ния в январе́. = Il fratello compie gli anni a gennaio.
+В а́вгусте мы отдыха́ем на мо́ре. = Ad agosto andiamo in vacanza al mare.
+В декабре́ в Москве́ о́чень хо́лодно. = A dicembre a Mosca fa molto freddo.
+Твоя́ дочь родила́сь в ию́не? — Да, пя́того ию́ня. = Tua figlia è nata a giugno? — Sì, il cinque giugno.
+Сентя́брь — мой люби́мый ме́сяц. = Settembre è il mio mese preferito.
+В ма́рте начина́ется весна́. = A marzo comincia la primavera.
+
 ## Giorno 105 | Ripasso della settimana
 obiettivo: Leggere la giornata di una studentessa.
 
@@ -352,3 +410,10 @@ obiettivo: Leggere la giornata di una studentessa.
 ? A che ora comincia la prima lezione? {alle nove | alle otto | alle sette}
 ? Dove studia dopo le lezioni? {in biblioteca | a casa | al bar}
 ? Quando è nata Anna? {il 9 giugno | il 9 luglio | il 19 giugno}
+
+### Traduci
+Во ско́лько начина́ется уро́к? — В де́вять. = A che ora comincia la lezione? — Alle nove.
+Моя́ сестра́ родила́сь в феврале́. = Mia sorella è nata a febbraio.
+Я учу́сь в университе́те и изуча́ю исто́рию. = Frequento l'università e studio storia.
+Сего́дня пе́рвое число́: начина́ется но́вый ме́сяц. = Oggi è il primo: comincia un mese nuovo.
+Он всегда́ смеётся и улыба́ется. = Ride e sorride sempre.

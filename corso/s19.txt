@@ -56,6 +56,17 @@ Per il **вы** (e per più persone) si aggiunge **-те**: **чита́йте**
 ? L'imperativo di «пить» (ты) è… {пей | пий | пьи}
 ~ Подожди́ мину́тку! = Aspetta un attimo!
 
+### Traduci
+Подожди́те меня́ здесь, пожа́луйста. = Mi aspetti qui, per favore.
+Сади́сь сюда́, ря́дом со мной. = Siediti qui, accanto a me.
+Вста́ньте, пожа́луйста. = Si alzi, per favore.
+Чита́йте ме́дленно. = Leggete lentamente.
+Говори́те по-ру́сски! = Parlate russo!
+Слу́шай му́зыку и отдыха́й. = Ascolta la musica e riposati.
+Скажи́, где ты? = Dimmi, dove sei?
+Напиши́ мне сообще́ние. = Scrivimi un messaggio.
+Возьми́те меню́. = Prenda il menù.
+
 ## Giorno 128 | Imperativo e aspetto
 obiettivo: Scegliere l'aspetto giusto all'imperativo.
 breve: Perfettivo = richiesta concreta, una volta: **Закро́й окно́!** — Chiudi la finestra!
@@ -106,6 +117,16 @@ Con la negazione si usa quasi sempre l'**imperfettivo**:
 > Scrivi «Non preoccupatevi!» → не волну́йтесь / не волну́йтесь!
 ~ Не волну́йся, всё бу́дет хорошо́. = Non preoccuparti, andrà tutto bene.
 
+### Traduci
+Не волну́йтесь, мы не опозда́ем. = Non si preoccupi, non faremo tardi.
+Не опа́здывай на уро́к! = Non arrivare in ritardo a lezione!
+Извини́те, мы опозда́ли. = Scusate, siamo in ritardo.
+Не беспоко́йся, я позвоню́. = Non preoccuparti, telefono io.
+Он всегда́ опа́здывает. = Arriva sempre in ritardo.
+Ма́ма волну́ется: тебя́ нет до́ма. = La mamma è preoccupata: non sei a casa.
+Не забыва́й звони́ть ма́ме! = Non dimenticarti di telefonare alla mamma!
+Позвони́ мне за́втра! = Chiamami domani!
+
 ## Giorno 129 | Andiamo! давай, давайте
 obiettivo: Proporre di fare qualcosa insieme.
 breve: **Дава́й(те)** + infinito imperfettivo o + forma «мы» del perfettivo: **Дава́й пойдём в кино́!**
@@ -150,6 +171,15 @@ Spesso **дава́й** si omette: **Пойдём в кино́!** — Andiamo a
 ? Дава́йте ___ пять мину́т. = Riposiamoci cinque minuti. {отдохнём | отдыха́ем | отдохну́ть}
 ? «Дава́й на "ты"!» vuol dire… {Diamoci del tu! | Dammi il tu! | Dai a te!}
 ~ Дава́й пойдём в кино́! = Andiamo al cinema!
+
+### Traduci
+Дава́й отдохнём! = Riposiamoci!
+Дава́й познако́мимся: я Ма́рко. = Facciamo conoscenza: io sono Marco.
+Дава́йте говори́ть ме́дленнее. = Parliamo più lentamente.
+Дава́й ку́пим торт! = Compriamo una torta!
+Мы хорошо́ отдохну́ли на мо́ре. = Ci siamo riposati bene al mare.
+Дава́й посмо́трим фильм ве́чером. = Guardiamo un film stasera.
+Мы познако́мились в Москве́. = Ci siamo conosciuti a Mosca.
 
 ## Giorno 130 | Al telefono
 obiettivo: Fare e ricevere una telefonata.
@@ -202,6 +232,16 @@ breve: перезвони́ть = richiamare: **Я вам перезвоню́.*
 ? «За́нято» al telefono vuol dire… {è occupato | è chiuso | non c'è}
 ~ Я вам перезвоню́ по́зже. = La richiamerò più tardi.
 
+### Traduci
+Алло́! Э́то А́нна? = Pronto! Sei Anna?
+Оле́г до́ма? — Нет, его́ нет. Что ему́ переда́ть? = Oleg è a casa? — No, non c'è. Che cosa gli devo dire?
+Я перезвоню́ ве́чером. = Richiamo stasera.
+Сейча́с за́нято, перезвони́ мне. = Adesso è occupato, richiamami.
+Переда́й ма́ме приве́т! = Salutami la mamma!
+Перезвони́те, пожа́луйста. = Richiami, per favore.
+Кто говори́т? = Chi parla?
+Алло́, я вас не слы́шу! = Pronto, non la sento!
+
 ## Giorno 131 | Fissare un appuntamento
 obiettivo: Mettersi d'accordo su dove e quando vedersi.
 breve: **Где встре́тимся?** — Dove ci vediamo? **Во ско́лько?** — A che ora?
@@ -251,6 +291,16 @@ breve: договори́ться = mettersi d'accordo: **Договори́ли
 ? Хорошо́, ___ ! = Va bene, d'accordo! {договори́лись | догова́риваемся | говори́ли}
 ? «свида́ние» vuol dire… {appuntamento romantico | arrivederci | testimone}
 ~ Где встре́тимся? — У метро́. = Dove ci vediamo? — All'uscita della metro.
+
+### Traduci
+Дава́й встре́тимся на пло́щади в шесть. = Vediamoci in piazza alle sei.
+Мы ча́сто встреча́емся в кафе́. = Ci vediamo spesso al bar.
+Во ско́лько встре́ча? = A che ora è l'incontro?
+Договори́лись: в семь часо́в у теа́тра. = D'accordo: alle sette davanti al teatro.
+Вчера́ у бра́та бы́ло свида́ние. = Ieri mio fratello aveva un appuntamento.
+Мы договори́лись встре́титься в суббо́ту. = Ci siamo messi d'accordo per vederci sabato.
+Ты встреча́ешься с ним? = Esci con lui?
+За́втра у меня́ ва́жная встре́ча. = Domani ho un incontro importante.
 
 ## Giorno 132 | Accettare e rifiutare
 obiettivo: Accettare o rifiutare un invito con gentilezza.
@@ -305,6 +355,16 @@ breve: **Мо́жет быть, в друго́й раз.** — Forse un'altra v
 ? «к сожале́нию» vuol dire… {purtroppo | per fortuna | con rispetto}
 ~ К сожале́нию, я не могу́: я за́нят. = Purtroppo non posso: sono occupato.
 
+### Traduci
+Хо́чешь в кино́? — С удово́льствием! = Vuoi andare al cinema? — Con piacere!
+К сожале́нию, я сего́дня занята́. | К сожале́нию, я сего́дня за́нят. = Purtroppo oggi sono occupata.
+Мо́жет быть, в суббо́ту? = Forse sabato?
+Спаси́бо, но в друго́й раз. = Grazie, ma un'altra volta.
+Ты за́нят ве́чером? — Нет, а что? = Sei impegnato stasera? — No, perché?
+Приглаша́ю тебя́ на у́жин. — С удово́льствием! = Ti invito a cena. — Con piacere!
+К сожале́нию, я не могу́: у меня́ встре́ча. = Purtroppo non posso: ho un incontro.
+Мо́жет быть, за́втра бу́дет дождь. = Forse domani pioverà.
+
 ## Giorno 133 | Ripasso della settimana
 obiettivo: Leggere uno scambio di messaggi per organizzare una serata.
 
@@ -325,3 +385,11 @@ obiettivo: Leggere uno scambio di messaggi per organizzare una serata.
 ? A che ora comincia lo spettacolo? {alle sette | alle sei e mezza | alle otto}
 ? Dove si incontrano? {all'ingresso | alla metro | al bar}
 ? Che cosa chiede Lena? {di non arrivare in ritardo | di comprare i biglietti | di portare dei fiori}
+
+### Traduci
+Алло́! Дава́й встре́тимся за́втра? = Pronto! Ci vediamo domani?
+Не волну́йся, я перезвоню́. = Non preoccuparti, ti richiamo.
+Подожди́, я занята́! | Подожди́, я за́нят! = Aspetta, sono occupata!
+Сади́тесь, пожа́луйста, вот меню́. = Si accomodi, ecco il menù.
+К сожале́нию, мы опозда́ли на по́езд. = Purtroppo abbiamo perso il treno.
+Дава́йте познако́мимся: э́то мой брат. = Facciamo conoscenza: questo è mio fratello.

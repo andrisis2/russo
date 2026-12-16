@@ -54,6 +54,16 @@ Buona notizia: al plurale dativo, strumentale e prepositivo hanno **le stesse de
 > кни́ги → о … → кни́гах
 ~ Мы гуля́ли с друзья́ми по го́роду. = Abbiamo passeggiato per la città con gli amici.
 
+### Traduci
+Мы бы́ли на экску́рсии с ги́дом. = Siamo stati in visita con una guida.
+Я ча́сто звоню́ друзья́м. = Telefono spesso agli amici.
+Мы говори́м о де́тях. = Parliamo dei bambini.
+Он рабо́тает с тури́стами. = Lavora con i turisti.
+На́ша гру́ппа идёт на экску́рсию в музе́й. = Il nostro gruppo va a visitare il museo.
+Я помога́ю сосе́дям. = Aiuto i vicini.
+В магази́нах сейча́с мно́го люде́й. = Adesso nei negozi c'è molta gente.
+Де́ти лю́бят игра́ть с соба́ками. = Ai bambini piace giocare con i cani.
+
 ## Giorno 121 | L'accusativo plurale
 obiettivo: Usare l'accusativo plurale con cose e persone.
 breve: Cose (inanimati): accusativo plurale = **nominativo**: Я покупа́ю кни́ги.
@@ -103,6 +113,16 @@ Al plurale l'accusativo non ha desinenze sue:
 ? Самолёт ждёт ___ . = L'aereo aspetta i passeggeri. {пассажи́ров | пассажи́ры | пассажи́рам}
 ? L'accusativo plurale delle persone è uguale al… {genitivo | nominativo | dativo}
 ~ Я люблю́ дете́й. = Amo i bambini.
+
+### Traduci
+Мы приглаша́ем друзе́й на у́жин. = Invitiamo gli amici a cena.
+Учи́тель хорошо́ зна́ет студе́нтов. = L'insegnante conosce bene gli studenti.
+Магази́н ждёт покупа́телей. = Il negozio aspetta i clienti.
+Зри́тели слу́шают певи́цу. = Gli spettatori ascoltano la cantante.
+Мы встреча́ем госте́й. = Accogliamo gli ospiti.
+Я понима́ю роди́телей. = Capisco i genitori.
+Ты ви́дишь де́вочек? — Да, они́ в саду́. = Vedi le bambine? — Sì, sono in giardino.
+Самолёт ждёт пассажи́ров уже́ час. = L'aereo aspetta i passeggeri già da un'ora.
 
 ## Giorno 122 | Gli aggettivi: maschile e neutro
 obiettivo: Declinare gli aggettivi maschili e neutri in tutti i casi.
@@ -157,6 +177,16 @@ breve: Gli stessi finali hanno i pronomi: моего́, моему́, мои́м
 ? Come si pronuncia «но́вого»? {nòvava | nòvogo | novòga}
 ~ Я звоню́ мла́дшему бра́ту. = Telefono al fratello minore.
 
+### Traduci
+Мой ста́рший брат живёт в Москве́. = Il mio fratello maggiore abita a Mosca.
+Я ча́сто говорю́ с мла́дшим бра́том. = Parlo spesso con il fratello minore.
+Мы живём в ста́ром до́ме в це́нтре. = Abitiamo in una vecchia casa in centro.
+У ста́ршего сы́на но́вая рабо́та. = Il figlio maggiore ha un lavoro nuovo.
+Э́то пода́рок от бли́зкого дру́га. = È un regalo di un caro amico.
+Мы мечта́ем о большо́м до́ме. = Sogniamo una casa grande.
+В ма́леньком го́роде нет теа́тра, но есть кино́. = In una piccola città non c'è un teatro, ma c'è un cinema.
+Мы гуля́ем в зелёном па́рке. = Passeggiamo in un parco verde.
+
 ## Giorno 123 | Gli aggettivi: femminile
 obiettivo: Declinare gli aggettivi femminili.
 breve: Femminile: Nom. -ая, Acc. **-ую**, e poi quasi sempre **-ой/-ей** (gen., dat., strum., prep.).
@@ -210,6 +240,16 @@ Tolto l'accusativo (**-ую**), tutti gli altri casi «obliqui» finiscono in **
 ? Она́ говори́т о ___ рабо́те. = Parla del nuovo lavoro. {но́вой | но́вую | но́вая}
 > си́няя → (accusativo) → си́нюю
 ~ Мы живём в ую́тной кварти́ре на ти́хой у́лице. = Viviamo in un appartamento accogliente in una via tranquilla.
+
+### Traduci
+Мы живём на ти́хой у́лице. = Abitiamo in una via tranquilla.
+Я купи́ла удо́бную су́мку. | Я купи́л удо́бную су́мку. = Ho comprato una borsa comoda.
+В но́вой кварти́ре две ко́мнаты. = Nel nuovo appartamento ci sono due stanze.
+Дорога́я ма́ма! = Cara mamma!
+Мне нра́вится э́та ую́тная ку́хня. = Mi piace questa cucina accogliente.
+Он рабо́тает в большо́й больни́це. = Lavora in un grande ospedale.
+Я не люблю́ шу́мную му́зыку. = Non mi piace la musica rumorosa.
+Мы говори́м с ру́сской учи́тельницей. = Parliamo con l'insegnante russa.
 
 ## Giorno 124 | Gli aggettivi al plurale
 obiettivo: Declinare gli aggettivi al plurale.
@@ -266,6 +306,16 @@ Al plurale gli aggettivi non distinguono il genere:
 ? Э́то ___ день. = È l'ultimo giorno. {после́дний | после́дный | после́днее}
 > ва́жный + вопро́сы → … → ва́жные вопро́сы
 ~ Я гуля́ю с ру́сскими друзья́ми. = Passeggio con amici russi.
+
+### Traduci
+На ры́нке све́жие о́вощи. = Al mercato c'è verdura fresca.
+У нас ва́жные пла́ны. = Abbiamo programmi importanti.
+Я люблю́ ра́зные фи́льмы. = Mi piacciono film di tutti i generi.
+Э́то после́дний по́езд. = È l'ultimo treno.
+Он расска́зывает о ру́сских города́х. = Racconta delle città russe.
+Я гуля́ю с ма́ленькими детьми́. = Passeggio con i bambini piccoli.
+В после́дний раз я был в Москве́ давно́. | В после́дний раз я была́ в Москве́ давно́. = L'ultima volta che sono stato a Mosca è stato tanto tempo fa.
+Да́йте, пожа́луйста, све́жий хлеб. = Mi dia del pane fresco, per favore.
 
 ## Giorno 125 | Этот, мой, наш declinati
 obiettivo: Declinare dimostrativi e possessivi.
@@ -324,6 +374,16 @@ breve: весь (tutto): весь день, вся неде́ля, всё вре
 ? Я ___ по́нял. = Ho capito tutto. {всё | все | весь}
 ~ Я всё по́нял! = Ho capito tutto!
 
+### Traduci
+Я весь день рабо́тал. | Я весь день рабо́тала. = Ho lavorato tutto il giorno.
+Вся семья́ до́ма. = Tutta la famiglia è a casa.
+Ты зна́ешь мою́ сестру́? = Conosci mia sorella?
+Я живу́ в э́том до́ме. = Abito in questa casa.
+Мы говори́ли о на́шем путеше́ствии. = Abbiamo parlato del nostro viaggio.
+Э́то не моя́ су́мка, э́то чужа́я. = Non è la mia borsa, è di qualcun altro.
+Все студе́нты здесь? = Ci sono tutti gli studenti?
+Я звоню́ моему́ дру́гу ка́ждый день. = Telefono al mio amico ogni giorno.
+
 ## Giorno 126 | Ripasso della settimana
 obiettivo: Leggere la descrizione dei vicini di casa.
 
@@ -344,3 +404,11 @@ obiettivo: Leggere la descrizione dei vicini di casa.
 ? Quanti figli ha la giovane famiglia? {tre | due | uno}
 ? Che cosa fa il musicista ogni sera? {suona il pianoforte | canta | suona la chitarra}
 ? Dove giocano i bambini? {nel cortile | nel parco | a scuola}
+
+### Traduci
+Мы бы́ли на экску́рсии с на́шим ги́дом. = Siamo stati in visita con la nostra guida.
+Все мои́ друзья́ живу́т в э́том го́роде. = Tutti i miei amici abitano in questa città.
+Я купи́л све́жие фру́кты для дете́й. | Я купи́ла све́жие фру́кты для дете́й. = Ho comprato frutta fresca per i bambini.
+Мой мла́дший брат у́чится в ста́рой шко́ле. = Il mio fratello minore va in una vecchia scuola.
+Мы до́лго разгова́ривали о после́днем фи́льме. = Abbiamo chiacchierato a lungo dell'ultimo film.
+Мы встреча́ем госте́й на вокза́ле. = Andiamo a prendere gli ospiti alla stazione.

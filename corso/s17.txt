@@ -55,6 +55,17 @@ Il **genitivo plurale** serve dopo i numeri da 5 in su, dopo **мно́го** (m
 > каранда́ш → мно́го … → карандаше́й
 ~ В Москве́ мно́го музе́ев. = A Mosca ci sono molti musei.
 
+### Traduci
+На столе́ шесть карандаше́й. = Sul tavolo ci sono sei matite.
+В университе́те ты́сяча студе́нтов. = All'università ci sono mille studenti.
+Ско́лько у вас словаре́й? — Два. = Quanti dizionari avete? — Due.
+На пра́зднике бы́ло пять пирого́в. = Alla festa c'erano cinque torte.
+У нас два гаража́ и пять велосипе́дов. = Abbiamo due garage e cinque biciclette.
+У па́пы три костю́ма. = Il papà ha tre abiti.
+В го́роде шесть теа́тров и во́семь музе́ев. = In città ci sono sei teatri e otto musei.
+У неё пять бра́тьев! = Lei ha cinque fratelli!
+Мы бы́ли в Москве́ шесть дней. = Siamo stati a Mosca sei giorni.
+
 ## Giorno 114 | Il genitivo plurale femminile e neutro
 obiettivo: Formare il genitivo plurale dei nomi femminili e neutri.
 breve: -а e -о **perdono la vocale** (desinenza zero): кни́га → книг, сло́во → слов.
@@ -119,6 +130,17 @@ Se alla fine restano due consonanti attaccate, in mezzo spunta una **о** o una 
 > окно́ → мно́го … → о́кон
 ~ У меня́ нет де́нег. = Non ho soldi.
 
+### Traduci
+У меня́ пять су́мок. = Ho cinque borse.
+В ко́мнате три кре́сла. = Nella stanza ci sono tre poltrone.
+Мне ну́жно пять ма́рок. = Mi servono cinque francobolli.
+В до́ме нет полоте́нец. = In casa non ci sono asciugamani.
+В го́роде де́сять церкве́й. = In città ci sono dieci chiese.
+Я прочита́л пять книг. | Я прочита́ла пять книг. = Ho letto cinque libri.
+Ско́лько у вас ко́мнат? — Четы́ре. = Quante stanze avete? — Quattro.
+Ско́лько сестёр у А́нны? = Quante sorelle ha Anna?
+В кварти́ре во́семь о́кон. = Nell'appartamento ci sono otto finestre.
+
 ## Giorno 115 | Molti, pochi, alcuni
 obiettivo: Esprimere le quantità con мно́го, ма́ло, не́сколько, ско́лько.
 breve: мно́го, ма́ло, не́сколько, ско́лько + **genitivo plurale** (cose contabili): мно́го книг.
@@ -172,6 +194,16 @@ Dopo queste parole il verbo va al **singolare neutro** (al passato) :
 > Scrivi «abbastanza» in russo → доста́точно
 ~ У меня́ ма́ло вре́мени. = Ho poco tempo.
 
+### Traduci
+В Москве́ мно́го теа́тров и музе́ев. = A Mosca ci sono molti teatri e musei.
+У нас ма́ло де́нег. = Abbiamo pochi soldi.
+Я был в Москве́ не́сколько раз. | Я была́ в Москве́ не́сколько раз. = Sono stato a Mosca alcune volte.
+У тебя́ доста́точно вре́мени? = Hai abbastanza tempo?
+На у́лице мно́го люде́й. = Per strada c'è molta gente.
+Я зна́ю не́сколько слов по-ру́сски. = So qualche parola di russo.
+В дере́вне ма́ло магази́нов. = In campagna ci sono pochi negozi.
+Он пьёт мно́го ко́фе. = Beve molto caffè.
+
 ## Giorno 116 | I numeri con i nomi: il quadro completo
 obiettivo: Mettere insieme la regola dei numeri.
 breve: 1 → nominativo singolare · 2-4 → genitivo singolare · 5-20 → genitivo plurale.
@@ -222,6 +254,16 @@ Con **2-4** l'aggettivo va al **genitivo plurale** (maschili/neutri) o al **nomi
 ? ___ сестры́ = entrambe le sorelle {О́бе | О́ба | Оба́}
 ? два ___ до́ма = due case grandi {больши́х | больши́е | большо́й}
 ~ Фильм идёт полтора́ часа́. = Il film dura un'ora e mezza.
+
+### Traduci
+Мне три́дцать оди́н год, а бра́ту два́дцать четы́ре. = Io ho trentun anni e il fratello ventiquattro.
+Я жду тебя́ уже́ полтора́ часа́! = Ti aspetto già da un'ora e mezza!
+О́бе сестры́ живу́т в Ри́ме. = Entrambe le sorelle abitano a Roma.
+У нас два́дцать пять мину́т. = Abbiamo venticinque minuti.
+Я купи́л три но́вых словаря́. | Я купи́ла три но́вых словаря́. = Ho comprato tre dizionari nuovi.
+Мы е́хали полтора́ дня. = Abbiamo viaggiato un giorno e mezzo.
+О́ба фи́льма о́чень интере́сные. = Entrambi i film sono molto interessanti.
+В до́ме со́рок одна́ кварти́ра. = Nel palazzo ci sono quarantuno appartamenti.
 
 ## Giorno 117 | Quantità in cucina
 obiettivo: Parlare di quantità a tavola e in cucina.
@@ -278,6 +320,15 @@ Si mangia **ло́жкой**, **ви́лкой** (strumentale: «con»): **Су�
 > Scrivi «coltello» in russo → нож
 ~ Да́йте, пожа́луйста, стака́н воды́. = Mi dia un bicchiere d'acqua, per favore.
 
+### Traduci
+Да́йте, пожа́луйста, ча́шку ко́фе. = Mi dia una tazza di caffè, per favore.
+Мо́жно стака́н со́ка? = Posso avere un bicchiere di succo?
+Где ло́жки? — В шкафу́. = Dove sono i cucchiai? — Nell'armadio.
+Мне нужны́ нож и ви́лка. = Mi servono un coltello e una forchetta.
+Две ло́жки са́хара, пожа́луйста. = Due cucchiaini di zucchero, per favore.
+На столе́ шесть таре́лок и шесть стака́нов. = Sul tavolo ci sono sei piatti e sei bicchieri.
+Ча́шка ча́я — э́то хоро́шая иде́я! = Una tazza di tè è una buona idea!
+
 ## Giorno 118 | Anni e secoli
 obiettivo: Parlare di anni, decenni e secoli.
 breve: **в про́шлом году́** (l'anno scorso), **в э́том году́** (quest'anno), **в сле́дующем году́** (l'anno prossimo).
@@ -328,6 +379,16 @@ Allo stesso modo: **на э́той неде́ле**, **на про́шлой н
 > Scrivi «secolo» in russo → век
 ~ В про́шлом году́ я был в Москве́. = L'anno scorso sono stato a Mosca.
 
+### Traduci
+В про́шлом году́ я на́чал изуча́ть ру́сский язы́к. | В про́шлом году́ я начала́ изуча́ть ру́сский язы́к. = L'anno scorso ho cominciato a studiare il russo.
+В сле́дующем году́ мы бу́дем жить в Ри́ме. = L'anno prossimo abiteremo a Roma.
+Э́то бы́ло в про́шлом ве́ке. = È successo nel secolo scorso.
+На про́шлой неде́ле бы́ло хо́лодно. = La settimana scorsa faceva freddo.
+Сле́дующая остано́вка — центр. = La prossima fermata è il centro.
+Э́то была́ интере́сная эпо́ха. = È stata un'epoca interessante.
+В э́том году́ у нас но́вая кварти́ра. = Quest'anno abbiamo un appartamento nuovo.
+В сле́дующую суббо́ту у меня́ день рожде́ния. = Sabato prossimo è il mio compleanno.
+
 ## Giorno 119 | Ripasso della settimana
 obiettivo: Leggere una ricetta della nonna.
 
@@ -348,3 +409,11 @@ obiettivo: Leggere una ricetta della nonna.
 ? Che cosa serve per il ripieno? {un chilo di mele | un chilo di formaggio | due cucchiai di zucchero}
 ? Quanto tempo ci vuole a preparare la torta? {un'ora, a volte un'ora e mezza | mezz'ora | tre ore}
 ? Com'è la torta di chi scrive? {meno buona di quella della nonna | più buona | uguale}
+
+### Traduci
+В Ри́ме мно́го музе́ев, но ма́ло па́рков. = A Roma ci sono molti musei, ma pochi parchi.
+Ско́лько сто́ят две ча́шки ко́фе? = Quanto costano due tazze di caffè?
+В про́шлом году́ я прочита́л два́дцать книг. | В про́шлом году́ я прочита́ла два́дцать книг. = L'anno scorso ho letto venti libri.
+У меня́ не́сколько вопро́сов. = Ho alcune domande.
+О́ба словаря́ о́чень хоро́шие. = Entrambi i dizionari sono molto buoni.
+Да́йте, пожа́луйста, стака́н молока́ и два пирога́. = Mi dia un bicchiere di latte e due pirog, per favore.
