@@ -67,6 +67,16 @@ E sempre pane in tavola: **Хлеб — всему́ голова́.** — Il pa
 > пирожо́к (plurale) → пирожки́
 ~ Како́е твоё люби́мое блю́до? = Qual è il tuo piatto preferito?
 
+### Traduci
+Пельме́ни — моё люби́мое блю́до. = I pelmeni sono il mio piatto preferito.
+На пе́рвое у нас щи. = Per primo abbiamo gli šči.
+А что на второ́е? = E per secondo?
+Ма́ма де́лает пирожки́ с карто́шкой. = La mamma fa i fagottini con le patate.
+Я не люблю́ ка́шу. = Non mi piace la kaša.
+Де́ти лю́бят котле́ты. = Ai bambini piacciono le polpette.
+Щи гото́вят из капу́сты. = Gli šči si fanno con il cavolo.
+Ско́лько сто́ят пельме́ни? = Quanto costano i pelmeni?
+
 ## Giorno 240 | Ospiti in casa russa
 obiettivo: Essere ospiti (e ospitare) alla russa.
 breve: **Проходи́те, раздева́йтесь!** — Entrate, toglietevi il cappotto! **Чу́вствуйте себя́ как до́ма!**
@@ -125,6 +135,16 @@ Agli ospiti si dà del **вы**: **проходи́те, сади́тесь, у�
 ? Ру́сские о́чень ___ . = I russi sono molto ospitali. {гостеприи́мные | гостеприи́мный | го́сти}
 > Scrivi «Servitevi!» → Угоща́йтесь!
 ~ Спаси́бо, всё бы́ло о́чень вку́сно! = Grazie, era tutto buonissimo!
+
+### Traduci
+Попро́буй э́тот суп! = Assaggia questa zuppa!
+Угоща́йтесь, пожа́луйста! = Servitevi, prego!
+Вы сы́ты? — Да, спаси́бо! = Siete sazi? — Sì, grazie!
+Де́ти, раздева́йтесь и мо́йте ру́ки! = Bambini, toglietevi il cappotto e lavatevi le mani!
+Хозя́йка о́чень гостеприи́мная. = La padrona di casa è molto ospitale.
+Я никогда́ не про́бовал икру́. | Я никогда́ не про́бовала икру́. = Non ho mai assaggiato il caviale.
+Ба́бушка всегда́ угоща́ет нас пирога́ми. = La nonna ci offre sempre delle torte.
+Ру́сские о́чень гостеприи́мные лю́ди. = I russi sono persone molto ospitali.
 
 ## Giorno 241 | Ricette: l'imperativo nelle istruzioni
 obiettivo: Capire e dare istruzioni in cucina.
@@ -191,6 +211,16 @@ Per un'azione che dura o si ripete, l'**imperfettivo**: **Вари́те суп 
 > наре́зать (imperativo, вы) → наре́жьте
 ~ Наре́жьте карто́шку и капу́сту. = Tagliate le patate e il cavolo.
 
+### Traduci
+Доба́вь немно́го пе́рца. = Aggiungi un po' di pepe.
+Наре́жь хлеб, пожа́луйста. = Taglia il pane, per favore.
+Посоли́ суп. = Sala la zuppa.
+Где соль? = Dov'è il sale?
+Купи́, пожа́луйста, муку́ и са́хар. = Compra la farina e lo zucchero, per favore.
+Доба́вьте щепо́тку со́ли. = Aggiungete un pizzico di sale.
+Перемеша́й сала́т. = Mescola l'insalata.
+Наре́жьте мя́со и доба́вьте пе́рец. = Tagliate la carne e aggiungete il pepe.
+
 ## Giorno 242 | Al mercato
 obiettivo: Comprare frutta e verdura al mercato.
 breve: **Почём?** = A quanto? (colloquiale): **Почём помидо́ры? — Сто рубле́й за килогра́мм.**
@@ -250,6 +280,16 @@ Attenzione: **морко́вь** e **лук** non hanno plurale: **килогр�
 > огуре́ц (plurale) → огурцы́
 ~ Мо́жно попро́бовать клубни́ку? = Posso assaggiare le fragole?
 
+### Traduci
+Почём огурцы́? = A quanto sono i cetrioli?
+Взве́сьте, пожа́луйста, килогра́мм помидо́ров. = Mi pesi un chilo di pomodori, per favore.
+Э́та клубни́ка о́чень спе́лая. = Queste fragole sono molto mature.
+Я купи́л большо́й арбу́з. | Я купи́ла большо́й арбу́з. = Ho comprato una grande anguria.
+Я не люблю́ лук. = Non mi piace la cipolla.
+Помидо́ры ещё не спе́лые. = I pomodori non sono ancora maturi.
+Ле́том мы еди́м мно́го клубни́ки. = D'estate mangiamo molte fragole.
+Почём морко́вь? = A quanto sono le carote?
+
 ## Giorno 243 | Il tè e il samovar
 obiettivo: Parlare del tè, la bevanda nazionale.
 breve: **самова́р** — il grande bollitore tradizionale; oggi si usa il **ча́йник**.
@@ -302,6 +342,16 @@ Il **самова́р** (da **сам** + **вари́ть**: «che bolle da sé�
 ? «самова́р» vuol dire, alla lettera… {che bolle da sé | grande tè | pentola d'oro}
 > Scrivi «miele» → мёд
 ~ Я пью чай с лимо́ном и с мёдом. = Bevo il tè con il limone e il miele.
+
+### Traduci
+Ча́йник на плите́. = Il bollitore è sul fornello.
+Хо́чешь варе́нья? = Vuoi un po' di marmellata?
+У ба́бушки ста́рый самова́р. = La nonna ha un vecchio samovar.
+Де́ти лю́бят пече́нье. = Ai bambini piacciono i biscotti.
+Э́то варе́нье из клубни́ки? = È marmellata di fragole?
+Купи́ пря́ники к ча́ю. = Compra dei pan di zenzero per il tè.
+Где зава́рка? = Dov'è l'infuso?
+Мы пи́ли чай из самова́ра. = Abbiamo bevuto il tè dal samovar.
 
 ## Giorno 244 | Sapori e gusti
 obiettivo: Descrivere il sapore di un cibo.
@@ -362,6 +412,16 @@ Come in italiano «il dolce», «il piccante»:
 > Scrivi «dolce» (aggettivo maschile) → сла́дкий
 ~ Как вку́сно па́хнет! = Che buon profumo!
 
+### Traduci
+Э́тот торт о́чень сла́дкий. = Questa torta è molto dolce.
+Ко́фе го́рький. = Il caffè è amaro.
+Э́тот суп о́чень о́стрый! = Questa zuppa è molto piccante!
+Как вку́сно! = Che buono!
+Чем здесь па́хнет? = Cos'è questo odore?
+Пиро́г па́хнет я́блоками. = La torta profuma di mele.
+Я люблю́ солёные огурцы́. = Mi piacciono i cetrioli sottaceto.
+Како́е ки́слое я́блоко! = Che mela aspra!
+
 ## Giorno 245 | Ripasso della settimana
 obiettivo: Leggere il racconto di una cena in una casa russa.
 
@@ -382,3 +442,11 @@ obiettivo: Leggere il racconto di una cena in una casa russa.
 ? Con che cosa erano i pirožki di Nataša? {con il cavolo | con la carne | con le patate}
 ? A che cosa ha brindato Sergej? {all'amicizia tra Russia e Italia | alla salute di Marco | alla padrona di casa}
 ? Che cosa ha dato Nataša a Marco alla fine? {dei pirožki da portare via | un barattolo di marmellata | un samovar}
+
+### Traduci
+Хозя́йка угоща́ла нас вку́сными пирожка́ми. = La padrona di casa ci ha offerto dei fagottini buonissimi.
+Попро́буй варе́нье, оно́ о́чень сла́дкое. = Assaggia la marmellata, è molto dolce.
+Почём арбу́з? = A quanto è l'anguria?
+На второ́е у нас котле́ты. = Per secondo abbiamo le polpette.
+Доба́вь в суп соль и пе́рец. = Aggiungi sale e pepe alla zuppa.
+На ку́хне па́хнет блина́ми. = In cucina c'è profumo di blinì.

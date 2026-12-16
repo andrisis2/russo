@@ -57,6 +57,16 @@ Una **балери́на** del Bolšoj è una star, come da noi un calciatore.
 > Scrivi «opera» (lirica) → о́пера
 ~ Вчера́ мы бы́ли в теа́тре на бале́те. = Ieri siamo stati a teatro a un balletto.
 
+### Traduci
+Ты лю́бишь бале́т? = Ti piace il balletto?
+Мы бы́ли в о́пере. = Siamo stati all'opera.
+В како́м ряду́ на́ши места́? = In che fila sono i nostri posti?
+Где гардеро́б? = Dov'è il guardaroba?
+Моя́ сестра́ — балери́на. = Mia sorella è una ballerina.
+Антра́кт два́дцать мину́т. = L'intervallo è di venti minuti.
+На сце́не мно́го актёров. = Sul palcoscenico ci sono molti attori.
+Мы сиде́ли в пе́рвом ряду́. = Eravamo seduti in prima fila.
+
 ## Giorno 247 | Musica
 obiettivo: Parlare della musica che ascolti e che suoni.
 breve: **игра́ть на** + prepositivo = suonare: **на гита́ре, на роя́ле**. Ma **игра́ть в** + accusativo = giocare: **в ша́хматы**.
@@ -111,6 +121,15 @@ breve: **Каку́ю му́зыку ты слу́шаешь?** — Che musica a
 ? Čajkovskij era un… {compositore | pittore | scrittore}
 > Scrivi «orchestra» → орке́стр
 ~ Я игра́ю на гита́ре уже́ пять лет. = Suono la chitarra già da cinque anni.
+
+### Traduci
+Ты игра́ешь на роя́ле? = Suoni il pianoforte?
+Мой па́па слу́шает то́лько рок. = Mio papà ascolta solo rock.
+Кто твой люби́мый компози́тор? = Chi è il tuo compositore preferito?
+Мой сын у́чится игра́ть на скри́пке. = Mio figlio impara a suonare il violino.
+Орке́стр игра́ет Чайко́вского. = L'orchestra suona Čajkovskij.
+Э́то класси́ческий рок. = È rock classico.
+Мы слу́шали конце́рт орке́стра. = Abbiamo ascoltato il concerto dell'orchestra.
 
 ## Giorno 248 | Cinema
 obiettivo: Parlare di film e serie tv.
@@ -172,6 +191,16 @@ breve: **О чём э́тот фильм?** — Di che cosa parla questo film?
 > Scrivi «commedia» → коме́дия
 ~ Кто игра́ет гла́вную роль? = Chi interpreta il ruolo principale?
 
+### Traduci
+Кто режиссёр э́того фи́льма? = Chi è il regista di questo film?
+Я люблю́ коме́дии. = Amo le commedie.
+Како́й сериа́л ты смо́тришь? = Che serie guardi?
+Каку́ю роль он игра́ет? = Che ruolo interpreta?
+Э́тот мультфи́льм для дете́й. = Questo cartone animato è per bambini.
+Мне не нра́вится сюже́т. = Non mi piace la trama.
+Режиссёр снима́ет но́вый фильм. = Il regista sta girando un nuovo film.
+Э́то хоро́шая коме́дия. = È una bella commedia.
+
 ## Giorno 249 | Pittura e musei
 obiettivo: Visitare un museo e descrivere un quadro.
 breve: **худо́жник** (pittore), **карти́на** (quadro), **иску́сство** (arte), **портре́т** (ritratto), **пейза́ж** (paesaggio).
@@ -227,6 +256,16 @@ breve: Musei: la **Третьяко́вская галере́я** (Mosca), l'**
 > Scrivi «ritratto» → портре́т
 ~ Я люблю́ ру́сское иску́сство. = Amo l'arte russa.
 
+### Traduci
+Кто твой люби́мый худо́жник? = Chi è il tuo pittore preferito?
+Я люблю́ иску́сство. = Amo l'arte.
+Э́то портре́т мое́й ба́бушки. = È il ritratto di mia nonna.
+На карти́не изображено́ мо́ре. = Nel quadro è raffigurato il mare.
+В галере́е мно́го пейза́жей. = Nella galleria ci sono molti paesaggi.
+Мой друг — худо́жник. = Il mio amico è un pittore.
+На портре́те изображена́ де́вушка. = Nel ritratto è raffigurata una ragazza.
+Мы бы́ли в галере́е весь день. = Siamo stati alla galleria tutto il giorno.
+
 ## Giorno 250 | Sport e scacchi
 obiettivo: Parlare di sport, partite e tifo.
 breve: **боле́ть за** + accusativo = tifare per: **Я боле́ю за «Спарта́к».** **боле́льщик** = tifoso.
@@ -281,6 +320,16 @@ breve: **хокке́й** e **ша́хматы**, i due sport-simbolo. **игр�
 ? Il contrario di «вы́играть» è… {проигра́ть | сыгра́ть | игра́ть}
 > Scrivi «tifoso» → боле́льщик
 ~ Ты за кого́ боле́ешь? = Per chi tifi?
+
+### Traduci
+За каку́ю кома́нду ты боле́ешь? = Per che squadra tifi?
+На́ша кома́нда вы́играла! = La nostra squadra ha vinto!
+Мы проигра́ли матч. = Abbiamo perso la partita.
+Ты игра́ешь в ша́хматы? = Giochi a scacchi?
+Он чемпио́н ми́ра. = È campione del mondo.
+Ничья́! = Pareggio!
+В Росси́и лю́бят хокке́й. = In Russia piace l'hockey.
+На ма́тче бы́ло мно́го боле́льщиков. = Alla partita c'erano molti tifosi.
 
 ## Giorno 251 | Lo spazio
 obiettivo: Raccontare la conquista dello spazio.
@@ -342,6 +391,16 @@ Il 12 aprile in Russia è il **День космона́втики**.
 > Scrivi «la Luna» → Луна́
 ~ Гага́рин — пе́рвый челове́к в ко́смосе. = Gagarin è il primo uomo nello spazio.
 
+### Traduci
+Посмотри́ на не́бо! = Guarda il cielo!
+Кака́я краси́вая луна́! = Che bella luna!
+Земля́ — на́ша плане́та. = La Terra è il nostro pianeta.
+Я люблю́ смотре́ть на звёзды. = Mi piace guardare le stelle.
+Раке́та лети́т к Луне́. = Il razzo vola verso la Luna.
+Э́то был пе́рвый полёт в ко́смос. = È stato il primo volo nello spazio.
+Спу́тник лета́ет над Землёй. = Il satellite vola sopra la Terra.
+Ко́смос — э́то о́чень интере́сно. = Lo spazio è molto interessante.
+
 ## Giorno 252 | Ripasso e test del modulo 9
 obiettivo: Leggere la storia di Gagarin e fare il test del modulo.
 
@@ -362,3 +421,11 @@ obiettivo: Leggere la storia di Gagarin e fare il test del modulo.
 ? Che lavoro faceva prima di diventare cosmonauta? {il pilota | il medico | l'ingegnere}
 ? Quanto durò il suo volo? {108 minuti | due giorni | dodici ore}
 ? Che cosa si festeggia il 12 aprile? {la Giornata della cosmonautica | il compleanno di Gagarin | la festa della Russia}
+
+### Traduci
+Петербу́рг нахо́дится на се́вере Росси́и. = San Pietroburgo si trova nel nord della Russia.
+Поздравля́ю тебя́ с Но́вым го́дом! = Auguri di buon anno!
+Попро́буйте пельме́ни, они́ о́чень вку́сные! = Assaggiate i pelmeni, sono buonissimi!
+На́ша кома́нда проигра́ла, мне гру́стно. = La nostra squadra ha perso, sono triste.
+Вчера́ мы ходи́ли на бале́т. = Ieri siamo andati a vedere il balletto.
+На карти́не изображена́ зима́. = Nel quadro è raffigurato l'inverno.
