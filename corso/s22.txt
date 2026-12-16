@@ -54,6 +54,16 @@ Come per «andare», il russo distingue **come** si porta qualcosa:
 > я (носи́ть) → ношу́
 ~ Ма́ма ведёт сы́на в шко́лу. = La mamma accompagna il figlio a scuola.
 
+### Traduci
+Что ты несёшь? — Цветы́ для ма́мы. = Cosa porti? — Dei fiori per la mamma.
+Я везу́ ба́бушке пода́рки. = Porto dei regali alla nonna (in macchina).
+Он не но́сит часы́. = Non porta l'orologio.
+Па́па хорошо́ во́дит маши́ну. = Papà guida bene.
+Я веду́ друзе́й в рестора́н. = Porto gli amici al ristorante.
+Такси́ везёт нас в аэропо́рт. = Il taxi ci porta all'aeroporto.
+Мы несём стол в ко́мнату. = Portiamo il tavolo nella stanza.
+Ле́том он во́зит дете́й на мо́ре. = D'estate porta i bambini al mare.
+
 ## Giorno 149 | Portare con i prefissi
 obiettivo: Usare i verbi «portare» con i prefissi.
 breve: при- = portare qui: принести́ (in mano), привезти́ (col mezzo), привести́ (accompagnare qui).
@@ -101,6 +111,16 @@ Gli imperfettivi: **приноси́ть**, **привози́ть**, **прив
 ? Я ___ тебя́ в аэропо́рт. = Ti accompagno all'aeroporto (in macchina). {отвезу́ | отнесу́ | отведу́}
 ? Что тебе́ ___ из Москвы́? = Che cosa ti porto da Mosca? {привезти́ | принести́ | привести́}
 ~ Что тебе́ привезти́ из Москвы́? = Che cosa ti porto da Mosca?
+
+### Traduci
+Официа́нт принёс нам меню́. = Il cameriere ci ha portato il menù.
+Что ты принёс? — Торт! | Что ты принесла́? — Торт! = Cosa hai portato? — Una torta!
+Привези́ мне кни́гу из Мила́на! = Portami un libro da Milano!
+Мо́жно привести́ дру́га? = Posso portare un amico?
+Отнеси́ письмо́ на по́чту. = Porta la lettera alla posta.
+Она́ привела́ к нам свою́ подру́гу. = Ha portato da noi la sua amica.
+Мы привезли́ из Ита́лии мно́го вина́. = Abbiamo portato dall'Italia molto vino.
+Принеси́ стул из ку́хни. = Porta una sedia dalla cucina.
 
 ## Giorno 150 | In metro e in autobus
 obiettivo: Muoverti in città con i mezzi pubblici.
@@ -150,6 +170,16 @@ breve: проездно́й = abbonamento; води́тель = autista.
 ? Вы ___ на сле́дующей? = Scende alla prossima? {выхо́дите | вы́йдите | вхо́дите}
 ? «води́тель» vuol dire… {autista | viaggiatore | controllore}
 ~ Вы выхо́дите на сле́дующей? = Scende alla prossima?
+
+### Traduci
+Где ста́нция метро́? = Dov'è la stazione della metro?
+Мне ну́жно сде́лать переса́дку. = Devo cambiare linea.
+Мой па́па — води́тель авто́буса. = Mio papà fa l'autista di autobus.
+Вам нужна́ зелёная ли́ния. = Le serve la linea verde.
+Ско́лько сто́ит проездно́й? = Quanto costa l'abbonamento?
+На сле́дующей ста́нции переса́дка. = Alla prossima stazione si cambia.
+Води́тель не говори́т по-англи́йски. = L'autista non parla inglese.
+Э́то кака́я ста́нция? = Che stazione è questa?
 
 ## Giorno 151 | In aeroporto e in stazione
 obiettivo: Cavartela in aeroporto e alla stazione.
@@ -208,6 +238,16 @@ breve: **Рейс заде́рживается.** — Il volo è in ritardo.
 > Scrivi «orario» (dei treni) in russo → расписа́ние
 ~ Наш рейс заде́рживается на час. = Il nostro volo è in ritardo di un'ora.
 
+### Traduci
+Во ско́лько вы́лет? = A che ora parte l'aereo?
+Где мой бага́ж? = Dov'è il mio bagaglio?
+Э́то ва́ше ме́сто? — Нет, моё ме́сто у окна́. = È il suo posto? — No, il mio posto è vicino al finestrino.
+Како́й у вас ваго́н? — Тре́тий. = Che carrozza ha? — La terza.
+Прилёт в Москву́ в де́сять ве́чера. = Arrivo a Mosca alle dieci di sera.
+У меня́ ма́ло багажа́: одна́ су́мка. = Ho poco bagaglio: una borsa sola.
+Идёт поса́дка на рейс в Рим. = È in corso l'imbarco del volo per Roma.
+Где мо́жно посмотре́ть расписа́ние? = Dove si può vedere l'orario?
+
 ## Giorno 152 | Da dove? откуда
 obiettivo: Mettere in tabella dove, verso dove e da dove.
 breve: где? (в/на + prep.) · куда́? (в/на + acc.) · отку́да? (из/с + gen.).
@@ -264,6 +304,16 @@ La regola: **в → из**, **на → с**, **у / к → от**.
 ? Мой брат живёт ___ . = Mio fratello vive all'estero. {за грани́цей | за грани́цу | из-за грани́цы}
 ~ Я иду́ с рабо́ты. = Torno dal lavoro.
 
+### Traduci
+Отку́да вы прие́хали? — Из Ита́лии. = Da dove siete arrivati? — Dall'Italia.
+Я иду́ из библиоте́ки. = Vengo dalla biblioteca.
+Вы ча́сто е́здите за грани́цу? = Andate spesso all'estero?
+Отсю́да до мо́ря де́сять мину́т. = Da qui al mare sono dieci minuti.
+Он верну́лся с рабо́ты по́здно. = È tornato dal lavoro tardi.
+Я живу́ за грани́цей уже́ пять лет. = Vivo all'estero già da cinque anni.
+Отку́да у тебя́ э́та кни́га? = Dove hai preso questo libro?
+Мы бы́ли в Ри́ме, а отту́да пое́хали в Неа́поль. = Siamo stati a Roma, e da lì siamo andati a Napoli.
+
 ## Giorno 153 | Raccontare un viaggio
 obiettivo: Raccontare un viaggio dall'inizio alla fine.
 breve: Racconto: пое́хали → прие́хали → жи́ли → ходи́ли / е́здили → верну́лись.
@@ -311,6 +361,16 @@ breve: **Как съе́здили?** — Com'è andato il viaggio?
 ? «о́стров» vuol dire… {isola | ostrica | lago}
 ~ Как съе́здили? — Отли́чно! = Com'è andato il viaggio? — Benissimo!
 
+### Traduci
+Как прошла́ пое́здка? = Com'è andato il viaggio?
+Мы жи́ли на о́строве две неде́ли. = Siamo stati sull'isola due settimane.
+Ле́том мы е́здили в го́ры. = D'estate siamo andati in montagna.
+Весь день мы бы́ли на пля́же. = Siamo stati in spiaggia tutto il giorno.
+Э́то была́ о́чень интере́сная пое́здка. = È stato un viaggio molto interessante.
+Э́та гора́ о́чень высо́кая. = Questa montagna è molto alta.
+Мы верну́лись домо́й в воскресе́нье. = Siamo tornati a casa domenica.
+На о́строве мно́го пля́жей. = Sull'isola ci sono molte spiagge.
+
 ## Giorno 154 | Ripasso della settimana
 obiettivo: Leggere il racconto di un viaggio sul lago Bajkal.
 
@@ -331,3 +391,11 @@ obiettivo: Leggere il racconto di un viaggio sul lago Bajkal.
 ? Chi li ha portati al lago? {il loro amico Andrej | un tassista | nessuno, ci sono andati a piedi}
 ? Com'è l'acqua del Bajkal? {pulita e fredda | calda e torbida | salata}
 ? Che cosa hanno portato a casa? {foto e pesce affumicato | dei souvenir | dell'acqua del lago}
+
+### Traduci
+Отку́да ты идёшь? — С пля́жа. = Da dove vieni? — Dalla spiaggia.
+Принеси́те нам, пожа́луйста, ещё хле́ба. = Ci porti ancora un po' di pane, per favore.
+Води́тель привёз нас в гости́ницу. = L'autista ci ha portati in albergo.
+Он уе́хал за грани́цу и не верну́лся. = È partito per l'estero e non è più tornato.
+Мы до́лго иска́ли наш ваго́н. = Abbiamo cercato a lungo la nostra carrozza.
+На э́той ста́нции ну́жно сде́лать переса́дку. = A questa stazione bisogna cambiare.

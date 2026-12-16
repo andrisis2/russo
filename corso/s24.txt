@@ -48,6 +48,16 @@ breve: **за** + accusativo = in (tempo impiegato) · **на** + accusativo = p
 ? Che cosa vuol dire «два го́да наза́д»? {due anni fa | fra due anni | per due anni}
 ~ Я верну́сь че́рез час. = Torno fra un'ora.
 
+### Traduci
+По́езд ухо́дит че́рез де́сять мину́т. = Il treno parte fra dieci minuti.
+Я был в Москве́ два го́да наза́д. | Я была́ в Москве́ два го́да наза́д. = Sono stato a Mosca due anni fa.
+Я на́чал учи́ть ру́сский год наза́д. | Я начала́ учи́ть ру́сский год наза́д. = Ho cominciato a studiare il russo un anno fa.
+Я прие́хал в Москву́ на ме́сяц. | Я прие́хала в Москву́ на ме́сяц. = Sono venuto a Mosca per un mese.
+Я написа́л письмо́ за де́сять мину́т. | Я написа́ла письмо́ за де́сять мину́т. = Ho scritto la lettera in dieci minuti.
+Позвони́ мне че́рез час. = Chiamami fra un'ora.
+Че́рез год я бу́ду говори́ть по-ру́сски! = Fra un anno parlerò russo!
+Он ушёл пять мину́т наза́д. = È andato via cinque minuti fa.
+
 ## Giorno 163 | Quante volte? Da quando?
 obiettivo: Esprimere frequenza, durata e inizio di un'azione.
 breve: **раз в** + accusativo = … volte a/al: раз в неде́лю, два ра́за в день.
@@ -96,6 +106,16 @@ breve: **уже́ не / бо́льше не** = non più · **всё ещё** =
 ? Я ___ не курю́. = Non fumo più. {бо́льше | ещё | всё}
 ? Как давно́ ты ___ ру́сский? = Da quanto studi il russo? {у́чишь | учи́л | бу́дешь учи́ть}
 ~ Я бо́льше не курю́. = Non fumo più.
+
+### Traduci
+Я звоню́ ма́ме раз в неде́лю. = Chiamo la mamma una volta a settimana.
+Мы хо́дим в теа́тр два ра́за в ме́сяц. = Andiamo a teatro due volte al mese.
+Он всё ещё живёт в Москве́? = Vive ancora a Mosca?
+Я бо́льше не пью ко́фе. = Non bevo più caffè.
+Библиоте́ка рабо́тает с девяти́ до семи́. = La biblioteca è aperta dalle nove alle sette.
+Мы познако́мились в Ри́ме и с тех пор дру́жим. = Ci siamo conosciuti a Roma e da allora siamo amici.
+Она́ бо́льше не рабо́тает здесь. = Non lavora più qui.
+Ты всё ещё у́чишь ру́сский? — Да! = Studi ancora il russo? — Sì!
 
 ## Giorno 164 | Quando, mentre, prima che
 obiettivo: Collegare due azioni nel tempo.
@@ -147,6 +167,16 @@ Con lo stesso soggetto si usa l'infinito: **Пе́ред тем как есть,
 ? Жди, пока́ я ___ приду́. = Aspetta finché non arrivo. {не | ни | уже́}
 ~ Когда́ я прие́ду, я тебе́ позвоню́. = Quando arriverò, ti chiamerò.
 
+### Traduci
+Когда́ я учи́лся в шко́ле, я игра́л в футбо́л. | Когда́ я учи́лась в шко́ле, я игра́ла в футбо́л. = Quando andavo a scuola, giocavo a calcio.
+Пока́ ты спал, приходи́л Ива́н. | Пока́ ты спала́, приходи́л Ива́н. = Mentre dormivi, è passato Ivan.
+Как то́лько придёшь домо́й, напиши́ мне. = Appena arrivi a casa, scrivimi.
+Пе́ред тем как е́хать в Росси́ю, я учи́л ру́сский. | Пе́ред тем как е́хать в Росси́ю, я учи́ла ру́сский. = Prima di andare in Russia ho studiato il russo.
+По́сле того́ как го́сти ушли́, мы убира́ли кварти́ру. = Dopo che gli ospiti se ne sono andati, abbiamo messo in ordine l'appartamento.
+Когда́ у тебя́ бу́дет вре́мя, позвони́ мне. = Quando avrai tempo, chiamami.
+Когда́ я пришёл, все уже́ спа́ли. | Когда́ я пришла́, все уже́ спа́ли. = Quando sono arrivato, dormivano già tutti.
+Когда́ ты вернёшься? = Quando tornerai?
+
 ## Giorno 165 | Se: если
 obiettivo: Fare frasi ipotetiche reali (se… allora…).
 breve: **е́сли** = se (condizione reale): **Е́сли бу́дет хоро́шая пого́да, мы пойдём гуля́ть.**
@@ -191,6 +221,16 @@ Nella seconda parte si può aggiungere **то** (allora): **Е́сли ты не
 ? ___ уви́димся за́втра! = Allora ci vediamo domani! {Тогда́ | Когда́ | Пото́м}
 ? «Non so se viene» si dice con… {ли | е́сли | бы}
 ~ Е́сли бу́дет хоро́шая пого́да, мы пойдём гуля́ть. = Se farà bel tempo, andremo a fare una passeggiata.
+
+### Traduci
+Е́сли хо́чешь, пойдём в кино́. = Se vuoi, andiamo al cinema.
+Е́сли за́втра бу́дет хо́лодно, я возьму́ пальто́. = Se domani farà freddo, prenderò il cappotto.
+Е́сли ты уста́л, отдохни́. | Е́сли ты уста́ла, отдохни́. = Se sei stanco, riposati.
+Е́сли у вас есть вопро́сы, спра́шивайте. = Se avete domande, chiedete pure.
+Ты за́нят? Тогда́ я приду́ за́втра. | Ты занята́? Тогда́ я приду́ за́втра. = Sei occupato? Allora vengo domani.
+Е́сли опозда́ешь, мы уе́дем без тебя́. = Se arrivi in ritardo, partiamo senza di te.
+Е́сли не зна́ешь сло́во, посмотри́ в словаре́. = Se non sai una parola, guardala nel dizionario.
+Е́сли по́езд опозда́ет, я возьму́ такси́. = Se il treno arriva in ritardo, prendo un taxi.
 
 ## Giorno 166 | Se fossi: если бы
 obiettivo: Esprimere ipotesi irreali e desideri.
@@ -242,6 +282,16 @@ Nelle ipotesi irreali **бы** compare in **tutte e due** le parti:
 ? «Я бы пошёл» può voler dire… {andrei e sarei andato | sono andato | andrò}
 ~ Е́сли бы я знал, я бы тебе́ сказа́л. = Se l'avessi saputo, te l'avrei detto.
 
+### Traduci
+Е́сли бы я жил в Москве́, я бы ча́сто ходи́л в теа́тр. | Е́сли бы я жила́ в Москве́, я бы ча́сто ходи́ла в теа́тр. = Se abitassi a Mosca, andrei spesso a teatro.
+Я бы пошёл, но у меня́ нет вре́мени. | Я бы пошла́, но у меня́ нет вре́мени. = Ci andrei, ma non ho tempo.
+Жаль, что ты ухо́дишь. = Peccato che tu vada via.
+Е́сли бы у меня́ бы́ли де́ньги, я бы купи́л да́чу. | Е́сли бы у меня́ бы́ли де́ньги, я бы купи́ла да́чу. = Se avessi i soldi, comprerei una dacia.
+Ты бы мог мне позвони́ть! | Ты бы могла́ мне позвони́ть! = Avresti potuto chiamarmi!
+Бы́ло бы хорошо́ пое́хать на мо́ре. = Sarebbe bello andare al mare.
+Жаль, что сего́дня идёт дождь. = Peccato che oggi piova.
+Е́сли бы не́ было дождя́, мы бы пошли́ гуля́ть. = Se non piovesse, andremmo a fare una passeggiata.
+
 ## Giorno 167 | Perché tu…: чтобы
 obiettivo: Esprimere lo scopo e i desideri sugli altri.
 breve: **что́бы** + infinito = per (scopo, stesso soggetto): **Я учу́ ру́сский, что́бы чита́ть Толсто́го.**
@@ -289,6 +339,16 @@ Con un nome si usa **для** + genitivo: **Э́то для тебя́.** — È
 ? Ма́ма про́сит, что́бы мы не ___ . = La mamma chiede che non facciamo tardi. {опа́здывали | опа́здываем | опа́здывать}
 ~ Я хочу́, что́бы ты пришёл. = Voglio che tu venga.
 
+### Traduci
+Я пришёл, что́бы сказа́ть тебе́ спаси́бо. | Я пришла́, что́бы сказа́ть тебе́ спаси́бо. = Sono venuto per dirti grazie.
+Ма́ма хо́чет, что́бы я стал врачо́м. | Ма́ма хо́чет, что́бы я ста́ла врачо́м. = La mamma vuole che io diventi medico.
+Скажи́ де́тям, что́бы они́ шли домо́й. = Di' ai bambini di andare a casa.
+Мы прие́хали в Москву́, что́бы учи́ться. = Siamo venuti a Mosca per studiare.
+Что́бы не опозда́ть, я вы́шел ра́но. | Что́бы не опозда́ть, я вы́шла ра́но. = Per non arrivare in ritardo, sono uscito presto.
+Па́па про́сит, что́бы я помога́л ему́ в огоро́де. | Па́па про́сит, что́бы я помога́ла ему́ в огоро́де. = Papà chiede che lo aiuti nell'orto.
+Мы вста́ли ра́но, что́бы е́хать на да́чу. = Ci siamo alzati presto per andare alla dacia.
+Говори́ ме́дленно, что́бы все понима́ли. = Parla lentamente, così tutti capiscono.
+
 ## Giorno 168 | Ripasso e test del modulo 6
 obiettivo: Leggere un testo pieno di ipotesi e fare il test del modulo.
 
@@ -309,3 +369,11 @@ obiettivo: Leggere un testo pieno di ipotesi e fare il test del modulo.
 ? Che cosa farebbe d'inverno a Mosca? {pattinerebbe sulla Piazza Rossa | andrebbe a sciare | resterebbe a casa}
 ? Per quanto tempo vuole andare a Mosca fra un anno? {per un mese | per un anno | per una settimana}
 ? Perché vuole andarci? {per fare pratica con la lingua | per lavoro | per vedere un amico}
+
+### Traduci
+Когда́ я прие́хал в Рим, шёл дождь. | Когда́ я прие́хала в Рим, шёл дождь. = Quando sono arrivato a Roma pioveva.
+Е́сли бы я знал доро́гу, я бы пошёл пешко́м. | Е́сли бы я зна́ла доро́гу, я бы пошла́ пешко́м. = Se conoscessi la strada, andrei a piedi.
+Че́рез неде́лю мы пое́дем на да́чу за гриба́ми. = Fra una settimana andremo alla dacia per funghi.
+Как то́лько мы вошли́, пошёл дождь. = Appena siamo entrati, ha cominciato a piovere.
+Пе́ред тем как уе́хать, мы убира́ли да́чу весь день. = Prima di partire abbiamo pulito la dacia tutto il giorno.
+Принеси́ мне, пожа́луйста, кни́гу: она́ лежи́т на столе́. = Portami il libro, per favore: è sul tavolo.
