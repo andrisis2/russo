@@ -337,7 +337,7 @@ breve: далеко́ (lontano), бли́зко (vicino), ря́дом (accanto)
 Музе́й пря́мо, а пото́м нале́во. = Il museo è dritto e poi a sinistra.
 Апте́ка далеко́? — Нет, бли́зко, ря́дом. = La farmacia è lontana? — No, è vicina, qui accanto.
 Банк напра́во, а по́чта нале́во. = La banca è a destra e la posta a sinistra.
-На́ш дом напро́тив. = La nostra casa è qui di fronte.
+Наш дом напро́тив. = La nostra casa è qui di fronte.
 Вокза́л далеко́: мы е́дем на такси́. = La stazione è lontana: andiamo in taxi.
 Э́то бли́зко? Мо́жно идти́ пешко́м? = È vicino? Ci si può andare a piedi?
 Остано́вка ря́дом, на пло́щади. = La fermata è qui vicino, in piazza.

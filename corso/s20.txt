@@ -61,6 +61,16 @@ Capelli: **све́тлые** (chiari, biondi), **тёмные** (scuri), **ры
 > Scrivi «alto» in russo → высо́кий
 ~ Ты о́чень похо́жа на ма́му! = Somigli tantissimo alla mamma!
 
+### Traduci
+Мой оте́ц высо́кий, а ма́ма ни́зкая. = Mio padre è alto e la mamma bassa.
+У него́ чёрная борода́. = Ha la barba nera.
+Ты о́чень похо́ж на па́пу! = Somigli molto al papà!
+Где мои́ очки́? = Dove sono i miei occhiali?
+Како́й у тебя́ рост? = Quanto sei alto?
+Он не худо́й и не по́лный. = Non è né magro né grasso.
+У неё голубы́е глаза́ и чёрные во́лосы. = Ha gli occhi azzurri e i capelli neri.
+Сын похо́ж на ма́му, а дочь на па́пу. = Il figlio somiglia alla mamma e la figlia al papà.
+
 ## Giorno 135 | Il carattere
 obiettivo: Descrivere il carattere delle persone.
 breve: до́брый (buono), у́мный (intelligente), весёлый (allegro), серьёзный (serio), споко́йный (calmo).
@@ -120,6 +130,16 @@ breve: **Како́й у него́ хара́ктер?** — Che carattere ha?
 ? Il contrario di «весёлый» (allegro) può essere… {гру́стный | глу́пый | ще́дрый}
 > Scrivi «onesto» in russo → че́стный
 ~ Он у́мный, но лени́вый. = È intelligente, ma pigro.
+
+### Traduci
+Мой брат о́чень до́брый и весёлый. = Mio fratello è molto buono e allegro.
+Како́й у тебя́ хара́ктер? = Che carattere hai?
+Она́ у́мная и серьёзная. = Lei è intelligente e seria.
+Наш учи́тель споко́йный и че́стный. = Il nostro insegnante è calmo e onesto.
+Ба́бушка о́чень ще́драя. = La nonna è molto generosa.
+Он скро́мный челове́к. = È una persona modesta.
+У меня́ споко́йный хара́ктер. = Ho un carattere calmo.
+Не будь лени́вым! = Non essere pigro!
 
 ## Giorno 136 | Il comparativo
 obiettivo: Confrontare persone e cose.
@@ -184,6 +204,16 @@ Due modi:
 > бы́стрый → (comparativo) → быстре́е
 ~ Москва́ бо́льше, чем Рим. = Mosca è più grande di Roma.
 
+### Traduci
+Рим ме́ньше, чем Москва́. = Roma è più piccola di Mosca.
+Моя́ сестра́ моло́же меня́. = Mia sorella è più giovane di me.
+Кни́га интере́снее, чем фильм. = Il libro è più interessante del film.
+На́ша кварти́ра бо́льше, чем ва́ша. = Il nostro appartamento è più grande del vostro.
+Сего́дня я чу́вствую себя́ лу́чше. = Oggi mi sento meglio.
+Вчера́ пого́да была́ ху́же. = Ieri il tempo era peggiore.
+Мя́со доро́же, чем ры́ба? = La carne costa più del pesce?
+Он говори́т по-ру́сски гора́здо лу́чше меня́. = Parla russo molto meglio di me.
+
 ## Giorno 137 | Il superlativo
 obiettivo: Dire «il più…» di tutti.
 breve: са́мый + aggettivo: **са́мый большо́й го́род** (la città più grande); са́мый si accorda.
@@ -232,6 +262,16 @@ Comparativo + **всех** (di tutti) / **всего́** (di tutto):
 ? Бо́льше ___ я люблю́ ле́то. = Più di tutto amo l'estate. {всего́ | всех | весь}
 ? Байка́л — са́мое глубо́кое о́зеро в ___ . = …del mondo. {ми́ре | мир | ми́ра}
 ~ Он мой лу́чший друг. = È il mio migliore amico.
+
+### Traduci
+Э́то са́мый интере́сный музе́й в го́роде. = È il museo più interessante della città.
+Э́то лу́чший рестора́н в Москве́. = È il miglior ristorante di Mosca.
+Како́й са́мый большо́й го́род в ми́ре? = Qual è la città più grande del mondo?
+Э́то был ху́дший день в мое́й жи́зни. = È stato il giorno peggiore della mia vita.
+Ма́ма гото́вит лу́чше всех. = La mamma cucina meglio di tutti.
+Ле́то — са́мое краси́вое вре́мя го́да. = L'estate è la stagione più bella.
+Э́то са́мая дорога́я маши́на. = È la macchina più cara.
+Я мечта́ю путеше́ствовать по всему́ ми́ру. = Sogno di viaggiare per tutto il mondo.
 
 ## Giorno 138 | Amici e relazioni
 obiettivo: Parlare di amicizia, amore e matrimonio.
@@ -282,6 +322,16 @@ breve: сва́дьба = matrimonio (la festa); влюби́ться в + accus
 ? «сва́дьба» vuol dire… {matrimonio (festa) | fidanzamento | svago}
 ~ Ма́ша вы́шла за́муж за италья́нца. = Maša ha sposato un italiano.
 
+### Traduci
+Мы дру́жим уже́ де́сять лет. = Siamo amici da dieci anni.
+Э́то мой знако́мый из Москвы́. = È un mio conoscente di Mosca.
+Он влюби́лся в сосе́дку. = Si è innamorato della vicina.
+Мой брат жени́лся в про́шлом году́. = Mio fratello si è sposato l'anno scorso.
+А́нна вы́шла за́муж за Оле́га. = Anna ha sposato Oleg.
+Сва́дьба бу́дет в а́вгусте. = Il matrimonio sarà ad agosto.
+Мы бы́ли на сва́дьбе у друзе́й. = Siamo stati al matrimonio di alcuni amici.
+Ты дру́жишь с ним? = Siete amici, tu e lui?
+
 ## Giorno 139 | Свой: il possessivo riflessivo
 obiettivo: Usare «свой» quando il possessore è il soggetto.
 breve: **свой** = il proprio, il suo (del soggetto): **Он лю́бит свою́ жену́.** (la sua, di lui stesso).
@@ -330,6 +380,16 @@ Con **он, она́, они́** la differenza è obbligatoria.
 ? «Ива́н ви́дит его́ сестру́» vuol dire… {Ivan vede la sorella di un altro | Ivan vede sua sorella | Ivan vede le sorelle}
 ~ Ма́рко лю́бит свою́ жену́. = Marco ama sua moglie.
 
+### Traduci
+Я люблю́ свою́ рабо́ту. = Amo il mio lavoro.
+Он ча́сто звони́т свое́й ма́ме. = Telefona spesso a sua madre.
+Они́ живу́т в своём до́ме. = Vivono in casa loro.
+Она́ расска́зывает о свое́й семье́. = Racconta della sua famiglia.
+У него́ со́бственная маши́на. = Ha una macchina tutta sua.
+Ка́ждый лю́бит свой го́род. = Ognuno ama la sua città.
+Ты взял свой па́спорт? | Ты взяла́ свой па́спорт? = Hai preso il tuo passaporto?
+Де́ти игра́ют со свои́ми соба́ками. = I bambini giocano con i loro cani.
+
 ## Giorno 140 | Ripasso e test del modulo 5
 obiettivo: Leggere la descrizione di un amico e fare il test del modulo.
 
@@ -350,3 +410,11 @@ obiettivo: Leggere la descrizione di un amico e fare il test del modulo.
 ? Com'è Dima fisicamente? {alto e magro | basso e robusto | alto e robusto}
 ? In che cosa è il migliore Dima? {negli scacchi | nel calcio | nella musica}
 ? Chi ha sposato Dima? {Katja | Maša | Anna}
+
+### Traduci
+Мой лу́чший друг высо́кий и о́чень весёлый. = Il mio migliore amico è alto e molto allegro.
+Дава́й встре́тимся у метро́ в шесть часо́в. = Vediamoci alla metro alle sei.
+В Москве́ гора́здо бо́льше люде́й, чем в Ри́ме. = A Mosca c'è molta più gente che a Roma.
+Не опа́здывай: по́езд в во́семь! = Non fare tardi: il treno è alle otto!
+Она́ расска́зывала мне о свое́й сва́дьбе. = Mi ha raccontato del suo matrimonio.
+Купи́, пожа́луйста, хлеб и два ли́тра молока́. = Compra il pane e due litri di latte, per favore.
