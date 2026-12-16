@@ -55,6 +55,16 @@ Alcuni sono diventati aggettivi o nomi comuni: **бу́дущий** (futuro), **
 > ду́мать → (они́ ду́мают) → ду́мающий
 ~ Он настоя́щий друг. = È un vero amico.
 
+### Traduci
+Челове́к, говоря́щий по телефо́ну, — мой нача́льник. = L'uomo che parla al telefono è il mio capo.
+Э́то настоя́щая ру́сская зима́! = È un vero inverno russo!
+Студе́нты, изуча́ющие ру́сский, чита́ют мно́го. = Gli studenti che studiano il russo leggono molto.
+Мой сосе́д, живу́щий на пя́том этаже́, — врач. = Il mio vicino, che abita al quinto piano, è medico.
+Все уча́щиеся сда́ли экза́мен. = Tutti gli studenti hanno superato l'esame.
+Де́ти, игра́ющие в па́рке, о́чень шу́мные. = I bambini che giocano nel parco sono molto rumorosi.
+Э́то его́ настоя́щее и́мя? = È il suo vero nome?
+Я зна́ю челове́ка, рабо́тающего в э́том ба́нке. = Conosco una persona che lavora in questa banca.
+
 ## Giorno 205 | Il participio attivo passato
 obiettivo: Riconoscere il participio attivo passato (che ha fatto, che faceva).
 breve: Dal passato: tolta **-л**, si aggiunge **-вший**: чита́-л → чита́**вший** (che leggeva, che ha letto).
@@ -104,6 +114,16 @@ Eccezioni con **-ший**: **пришёл → прише́дший**, **нёс �
 ? прийти́ → «che è arrivato» (m) → {прише́дший | прише́лший | прийти́вший}
 ? «Челове́к, позвони́вший у́тром» = {Челове́к, кото́рый позвони́л у́тром | Челове́к, кото́рому позвони́ли | Челове́к, кото́рый позвони́т}
 ~ Э́то мой бы́вший нача́льник. = È il mio ex capo.
+
+### Traduci
+Э́то моя́ бы́вшая жена́. = Questa è la mia ex moglie.
+Студе́нт, сда́вший экза́мен, пошёл домо́й. = Lo studente che ha superato l'esame è andato a casa.
+Проше́дшая неде́ля была́ тру́дной. = La settimana passata è stata difficile.
+Мы с ним бы́вшие колле́ги. = Io e lui siamo ex colleghi.
+Де́вушка, прише́дшая к нам, — подру́га сестры́. = La ragazza che è venuta da noi è un'amica di mia sorella.
+Лю́ди, жи́вшие здесь ра́ньше, уе́хали. = Le persone che abitavano qui prima se ne sono andate.
+Друг, прие́хавший из Москвы́, привёз мне кни́гу. = L'amico arrivato da Mosca mi ha portato un libro.
+Я встре́тил бы́вшего колле́гу. | Я встре́тила бы́вшего колле́гу. = Ho incontrato un ex collega.
 
 ## Giorno 206 | Il participio passivo passato
 obiettivo: Usare il participio passivo passato (fatto, scritto, chiuso).
@@ -160,6 +180,16 @@ Nei forme brevi in **-нный** resta una sola **н**: **напи́сан**.
 ? «изве́стный» vuol dire… {famoso | informato | estraneo}
 ~ Магази́н закры́т на ремо́нт. = Il negozio è chiuso per lavori.
 
+### Traduci
+Банк уже́ закры́т. = La banca è già chiusa.
+Окно́ откры́то. = La finestra è aperta.
+Э́то изве́стный рестора́н. = È un ristorante famoso.
+Письмо́ напи́сано по-ру́сски. = La lettera è scritta in russo.
+Рабо́та сде́лана. = Il lavoro è fatto.
+Музе́й закры́т по понеде́льникам. = Il museo è chiuso il lunedì.
+Дверь была́ откры́та. = La porta era aperta.
+Э́тот дом изве́стен во всём ми́ре. = Questa casa è famosa in tutto il mondo.
+
 ## Giorno 207 | Il participio passivo presente
 obiettivo: Riconoscere il participio passivo presente.
 breve: Dalla forma «мы» dei verbi imperfettivi + **-ый**: лю́бим → **люби́мый** (amato), уважа́ем → **уважа́емый** (stimato).
@@ -208,6 +238,16 @@ Nei testi scientifici e giornalistici: **Вопро́сы, обсужда́ем�
 ? «са́мая чита́емая кни́га» = {il libro più letto | il libro che legge di più | il libro letto ieri}
 ~ Э́то мой люби́мый фильм. = È il mio film preferito.
 
+### Traduci
+Э́то необходи́мые докуме́нты. = Questi sono i documenti necessari.
+Мой люби́мый го́род — Рим. = La mia città preferita è Roma.
+Он незави́симый челове́к. = È una persona indipendente.
+Для рабо́ты необходи́м о́пыт. = Per il lavoro è necessaria esperienza.
+Э́то уважа́емый преподава́тель. = È un docente stimato.
+Мне необходи́мо отдохну́ть. = Ho assolutamente bisogno di riposare.
+Ита́лия — незави́симое госуда́рство. = L'Italia è uno stato indipendente.
+Како́й твой люби́мый фильм? = Qual è il tuo film preferito?
+
 ## Giorno 208 | Participio o который?
 obiettivo: Trasformare un participio in una frase con кото́рый (e viceversa).
 breve: Participio attivo = кото́рый (soggetto): чита́ющий студе́нт = студе́нт, кото́рый чита́ет.
@@ -250,6 +290,15 @@ Nello stile ufficiale «essere» si dice spesso **явля́ться** + strumen
 ? Nel parlato di tutti i giorni si preferisce… {кото́рый | il participio}
 ? «лю́ди, сидя́щие в за́ле» = {le persone sedute in sala | le persone che si sono sedute ieri | le persone sedute dalla sala}
 ~ Москва́ явля́ется столи́цей Росси́и. = Mosca è la capitale della Russia.
+
+### Traduci
+Ива́н явля́ется на́шим преподава́телем. = Ivan è il nostro docente.
+Студе́нтка, сдаю́щая экза́мен, о́чень волну́ется. = La studentessa che sta dando l'esame è molto agitata.
+Фильм, сня́тый мои́м дру́гом, о́чень интере́сный. = Il film girato da un mio amico è molto interessante.
+Де́вушка, стоя́щая у две́ри, — наш преподава́тель. = La ragazza in piedi vicino alla porta è la nostra docente.
+Э́то письмо́, напи́санное вчера́. = È la lettera scritta ieri.
+Сотру́дники, рабо́тающие в э́том отде́ле, о́чень молоды́е. = I dipendenti che lavorano in questo reparto sono molto giovani.
+Друг, кото́рому я звони́л, не отве́тил. | Друг, кото́рому я звони́ла, не отве́тил. = L'amico a cui ho telefonato non ha risposto.
 
 ## Giorno 209 | Il gerundio imperfettivo
 obiettivo: Usare il gerundio per due azioni contemporanee.
@@ -305,6 +354,16 @@ Dalla forma **они́** del presente, togliendo la desinenza e aggiungendo **-�
 > слу́шать → gerundio → слу́шая
 ~ Он всегда́ говори́т, улыба́ясь. = Parla sempre sorridendo.
 
+### Traduci
+Возвраща́ясь домо́й, я купи́л хлеб. | Возвраща́ясь домо́й, я купи́ла хлеб. = Tornando a casa, ho comprato il pane.
+Он ест, чита́я газе́ту. = Mangia leggendo il giornale.
+Рабо́тая в ба́нке, он мно́го путеше́ствовал. = Lavorando in banca, viaggiava molto.
+Не зна́я а́дреса, мы до́лго иска́ли гости́ницу. = Non conoscendo l'indirizzo, abbiamo cercato a lungo l'albergo.
+Он одновре́менно рабо́тает и у́чится. = Lavora e studia contemporaneamente.
+Занима́ясь спо́ртом, она́ слу́шает му́зыку. = Mentre fa sport, ascolta la musica.
+Отдыха́я на мо́ре, мы мно́го пла́вали. = In vacanza al mare abbiamo nuotato molto.
+Си́дя до́ма, я смотре́л фи́льмы. | Си́дя до́ма, я смотре́ла фи́льмы. = Stando a casa, guardavo dei film.
+
 ## Giorno 210 | Ripasso della settimana
 obiettivo: Leggere un testo scritto in stile «da libro», pieno di participi.
 
@@ -324,3 +383,11 @@ obiettivo: Leggere un testo scritto in stile «da libro», pieno di participi.
 ? Chi ha scritto la lettera? {la nonna | il nonno | la mamma}
 ? Dove si trovava il nonno? {nell'Estremo Oriente, nell'esercito | a Leningrado | all'estero per lavoro}
 ? Per quanti anni hanno vissuto insieme i nonni? {cinquanta | trenta | sessantacinque}
+
+### Traduci
+Челове́к, сидя́щий ря́дом со мной, говори́т по-ру́сски. = La persona seduta accanto a me parla russo.
+Дверь закры́та, окно́ откры́то. = La porta è chiusa, la finestra è aperta.
+Слу́шая преподава́теля, я понима́ю всё. = Ascoltando il docente, capisco tutto.
+Э́то настоя́щий друг, помога́ющий всем. = È un vero amico, che aiuta tutti.
+Э́то изве́стная кни́га, напи́санная давно́. = È un libro famoso, scritto tanto tempo fa.
+Отдыха́я, не ду́май о рабо́те. = Quando riposi, non pensare al lavoro.
