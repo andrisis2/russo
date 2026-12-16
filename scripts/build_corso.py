@@ -12,6 +12,14 @@ Uso:
                                             lascia dubbi, poi costruisce
   python scripts/build_corso.py --copertura stampa anche le parole delle frasi non
                                             ancora introdotte dal corso
+  python scripts/build_corso.py --traduci   stampa, giorno per giorno, quante frasi da
+                                            tradurre ci sono (### Traduci)
+
+Le frasi da tradurre (### Traduci) devono usare solo parole già introdotte
+fino a quel giorno: con pymorphy3 lo script lo controlla (avviso per ogni
+parola nuova) e calcola le «parole-aiuto» di ogni frase (gli id delle parole
+del corso che usa). Senza pymorphy3 le parole-aiuto si riprendono dal
+corso.json di prima.
 
 Controlli facoltativi, se disponibili:
   - pymorphy3 (pip install pymorphy3 pymorphy3-dicts-ru): parole russe sconosciute
@@ -365,7 +373,7 @@ TIPI = {
     'num': 'numero', 'prep': 'preposizione', 'cong': 'congiunzione', 'part': 'particella',
     'inter': 'interiezione', 'espr': 'espressione', 'nome': 'nome proprio',
 }
-SEZIONI = ('Lezione', 'Parole', 'Frasi', 'Esercizi', 'Lettura', 'Domande')
+SEZIONI = ('Lezione', 'Parole', 'Frasi', 'Esercizi', 'Lettura', 'Domande', 'Traduci')
 
 RE_SETT = re.compile(r'^# Settimana (\d+) \| (.+)$')
 RE_GIORNO = re.compile(r'^## Giorno (\d+) \| (.+)$')
@@ -456,7 +464,7 @@ def leggi_settimana(path):
         if m:
             giorno = {'g': int(m.group(1)), 'titolo': m.group(2).strip(), 'breve': [], 'vedi': [],
                       'lezione': [], 'parole': [], 'frasi': [], 'esercizi': [], 'lettura': None,
-                      'domande': [], '_file': path, '_riga': n}
+                      'domande': [], 'traduci': [], '_file': path, '_riga': n}
             giorni.append(giorno)
             sez = None
             continue
@@ -516,7 +524,7 @@ def leggi_settimana(path):
                 p['nota'] = nota.strip()
             p['_riga'] = n
             giorno['parole'].append(p)
-        elif sez in ('Frasi', 'Lettura'):
+        elif sez in ('Frasi', 'Lettura', 'Traduci'):
             m = RE_FRASE.match(s)
             if not m:
                 avviso(path, n, f'frase senza traduzione: {s[:60]}')
@@ -526,6 +534,14 @@ def leggi_settimana(path):
                 fr['nota'] = m.group('n').strip()
             if sez == 'Frasi':
                 giorno['frasi'].append(fr)
+            elif sez == 'Traduci':
+                # più traduzioni giuste: «Я живу́ в Москве́. | Живу́ в Москве́. = …» (la prima è quella che si mostra)
+                alt = [x.strip() for x in fr['ru'].split(' | ') if x.strip()]
+                fr['ru'] = alt[0]
+                if len(alt) > 1:
+                    fr['alt'] = alt[1:]
+                fr['_riga'] = n
+                giorno['traduci'].append(fr)
             else:
                 giorno['lettura']['frasi'].append(fr)
         elif sez in ('Esercizi', 'Domande'):
@@ -561,7 +577,7 @@ def accenta_sorgenti(idx, files):
                     continue
                 ru, sep, resto = riga, '', ''
             # nelle parole e nelle frasi si accenta solo la parte russa (prima di " = ")
-            elif sez in ('Parole', 'Frasi', 'Lettura'):
+            elif sez in ('Parole', 'Frasi', 'Lettura', 'Traduci'):
                 if ' = ' not in riga:
                     continue
                 ru, sep, resto = riga.partition(' = ')
@@ -646,6 +662,143 @@ def controlla_testo(idx, morph, testo, f, n, dove, mancanti):
                     avviso(f, n, f'{dove}: accento di «{parte}»? il dizionario dice {var}')
                 elif stato == 'aggiunto':
                     mancanti.append((f, n, parte, forma))
+
+
+# ---------------------------------------------------------------------------
+# Frasi da tradurre (### Traduci): solo parole già introdotte
+# ---------------------------------------------------------------------------
+# Nomi di persona e di città italiane: si usano liberamente nelle frasi (non
+# sono vocaboli da imparare). I nomi russi si declinano: conta il lemma.
+NOMI_OK = set('''
+марко анна иван маша мария ольга олег лена елена саша наташа андрей дима дмитрий катя таня петя пётр миша
+нина вера борис сергей антон джулия лаура паоло джузеппе лука франческа джованни алессандро кьяра
+никита игорь павел николай коля ирина света светлана юля юлия максим алексей алёша аня оля вика
+виктор татьяна людмила галина зоя соня полина даша дарья маргарита рита костя константин вадим
+милан венеция флоренция неаполь турин болонья генуя сицилия
+'''.replace('ё', 'е').split())
+RE_TOK = re.compile(r'[а-яё]+(?:-[а-яё]+)*')
+TIPI_AIUTO = {'m', 'f', 'n', 'pl', 'mf', 'v', 'agg', 'avv', 'num', 'espr', 'nome', ''}
+# parole troppo semplici per servire da aiuto
+AIUTO_NO = set('там здесь тут где вот да нет так тоже очень не и а но или это что кто как когда уже ещё'.split())
+
+
+def traduci(giorni, idx, morph, mancanti):
+    """Id, controlli e parole-aiuto delle frasi da tradurre. Restituisce quante sono."""
+    # parole-aiuto di prima, per costruire senza pymorphy3
+    prima = {}
+    if morph is None and os.path.exists(OUT):
+        try:
+            with open(OUT, encoding='utf-8') as fh:
+                for d in json.load(fh).get('giorni', []):
+                    for t in d.get('traduci', []):
+                        if t.get('w'):
+                            prima[t['id']] = t['w']
+        except Exception:
+            pass
+
+    lemmi_cache = {}
+    def lemmi(w):
+        if w not in lemmi_cache:
+            out = {w}
+            if morph is not None:
+                for parte in [w] + (w.split('-') if '-' in w else []):
+                    out |= {p.normal_form.replace('ё', 'е') for p in morph.parse(parte)}
+            lemmi_cache[w] = out
+        return lemmi_cache[w]
+
+    # chiave (forma o lemma) → [(giorno, id, tipo, una sola parola)]
+    noti = defaultdict(list)
+    espressioni = []                # (parole, giorno, id, tipo): «как вас зову́т?», «до́брый день»
+    for g in giorni:
+        for p in g['parole']:
+            toks = RE_TOK.findall(chiave(p['ru']))
+            for w in toks:
+                for k in lemmi(w):
+                    noti[k].append((g['g'], p['id'], p.get('t', ''), len(toks) == 1))
+            if len(toks) > 1:
+                espressioni.append((toks, g['g'], p['id'], p.get('t', '')))
+    espressioni.sort(key=lambda e: -len(e[0]))
+
+    # le frasi del corso (per non ripeterle tali e quali)
+    del_corso = {}
+    for g in giorni:
+        for fr in g['frasi'] + ((g['lettura'] or {}).get('frasi') or []):
+            del_corso.setdefault(norm_frase(fr['ru']), g['g'])
+        for e in g['esercizi']:
+            if e.get('t') == 'c':
+                del_corso.setdefault(norm_frase(e['ru']), g['g'])
+
+    visti = {}
+    n = 0
+    for g in giorni:
+        f = g['_file']
+        out = []
+        for fr in g['traduci']:
+            riga = fr.pop('_riga', g['_riga'])
+            n += 1
+            nf = norm_frase(fr['ru'])
+            for testo in [fr['ru']] + fr.get('alt', []):
+                controlla_testo(idx, morph, testo, f, riga, 'traduci', mancanti)
+            if nf in visti:
+                avviso(f, riga, f'frase da tradurre ripetuta (già il giorno {visti[nf]}): {fr["ru"][:50]}')
+            visti.setdefault(nf, g['g'])
+            if nf in del_corso:
+                avviso(f, riga, f'frase da tradurre uguale a una frase del corso (giorno {del_corso[nf]}): {fr["ru"][:50]}')
+            q = OrderedDict([('id', 'ct' + hash36(nf)), ('ru', fr['ru']), ('it', fr['it'])])
+            if fr.get('alt'):
+                q['alt'] = fr['alt']
+            if fr.get('nota'):
+                q['nota'] = fr['nota']
+            if morph is not None:
+                aiuto = []
+                for testo in [fr['ru']] + fr.get('alt', []):
+                    principale = testo is fr['ru']
+                    toks = RE_TOK.findall(chiave(testo))
+                    # prima le espressioni intere (как вас зову́т?, до́брый ве́чер)
+                    coperti, trovate = set(), []
+                    for e_toks, e_g, e_id, e_t in espressioni:
+                        if e_g > g['g']:
+                            continue
+                        L = len(e_toks)
+                        for i in range(len(toks) - L + 1):
+                            if toks[i:i + L] == e_toks and not coperti & set(range(i, i + L)):
+                                coperti |= set(range(i, i + L))
+                                trovate.append((i, e_id, e_t))
+                                break
+                    da_aggiungere = [(i, e_id, e_t) for i, e_id, e_t in trovate]
+                    for i, w in enumerate(toks):
+                        if i in coperti:
+                            continue
+                        cand = [(k, x) for k in lemmi(w) for x in noti.get(k, ())]
+                        ok = [(k, x) for k, x in cand if x[0] <= g['g']]
+                        if not ok:
+                            if w in NOMI_OK or lemmi(w) & NOMI_OK:
+                                continue
+                            dopo = sorted(x[0] for _, x in cand)
+                            msg = f'si introduce il giorno {dopo[0]}' if dopo else 'non è tra le parole del corso'
+                            avviso(f, riga, f'traduci: «{w}» {msg}')
+                            continue
+                        # per l'aiuto: una parola singola prima dell'espressione che la contiene;
+                        # poi la parola stessa, il lemma più probabile, la prima introdotta
+                        primo = morph.parse(w)[0].normal_form.replace('ё', 'е')
+                        ok.sort(key=lambda kx: (not kx[1][3], kx[0] != w, kx[0] != primo, kx[1][0]))
+                        gid, pid, tipo, _ = ok[0][1]
+                        if chiave(w) not in AIUTO_NO:
+                            da_aggiungere.append((i, pid, tipo))
+                    if not principale:
+                        continue
+                    for _, pid, tipo in sorted(da_aggiungere, key=lambda x: x[0]):
+                        if tipo in TIPI_AIUTO and pid not in aiuto:
+                            aiuto.append(pid)
+                if aiuto:
+                    q['w'] = aiuto
+            elif q['id'] in prima:
+                q['w'] = prima[q['id']]
+            out.append(q)
+        g['traduci'] = out
+    if morph is None and n:
+        print('(controllo delle parole delle frasi da tradurre saltato: pymorphy3 non installato)')
+    return n
 
 
 def main():
@@ -750,6 +903,9 @@ def main():
             avviso(f, g['_riga'], f'giorno {g["g"]}: giorno di ripasso senza lettura')
         controlla_testo(idx, morph, '\n'.join(g['lezione'] + g['breve'] + [g.get('obiettivo', '')]), f, g['_riga'], 'lezione', mancanti)
 
+    # ---- frasi da tradurre: id, controlli, parole-aiuto ----
+    n_trad = traduci(giorni, idx, morph, mancanti)
+
     # ---- uscita ----
     out_giorni = []
     for g in giorni:
@@ -776,6 +932,8 @@ def main():
             o['lettura'] = g['lettura']
         if g['vedi']:
             o['vedi'] = g['vedi']
+        if g['traduci']:
+            o['traduci'] = g['traduci']
         out_giorni.append(o)
 
     corso = OrderedDict()
@@ -789,7 +947,13 @@ def main():
 
     # ---- resoconto ----
     print(f'corso.json: {len(out_giorni)} giorni in {len(settimane)} settimane · {n_parole} parole · '
-          f'{n_frasi} frasi · {n_es} esercizi · {os.path.getsize(OUT) // 1024} KB')
+          f'{n_frasi} frasi · {n_es} esercizi · {n_trad} frasi da tradurre · {os.path.getsize(OUT) // 1024} KB')
+    senza = [g['g'] for g in giorni if not g['traduci']]
+    if senza and n_trad:
+        print(f'Giorni senza frasi da tradurre: {len(senza)} (dal {senza[0]})')
+    if '--traduci' in args:
+        for g in giorni:
+            print(f'  giorno {g["g"]:>3}  {len(g["traduci"]):>2} frasi da tradurre  {g["titolo"]}')
     mancano = [g for g in range(1, 366) if g not in visti]
     if mancano:
         print(f'Giorni ancora da scrivere: {len(mancano)} (dal {mancano[0]})')

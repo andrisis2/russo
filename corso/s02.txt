@@ -65,6 +65,16 @@ Il saluto formale ha anche una versione «da ты»: **Здра́вствуй!**
 > Scrivi «come va?» → как дела́ / как дела́?
 ~ Приве́т! Как дела́? = Ciao! Come va?
 
+### Traduci
+Приве́т, ма́ма! Как дела́? = Ciao, mamma! Come va?
+До́брый ве́чер, па́па! = Buonasera, papà!
+До́брое у́тро, тётя! = Buongiorno, zia! // Di mattina.
+Как дела́? — Норма́льно. = Come va? — Così così.
+Спаси́бо, до свида́ния! = Grazie, arrivederci!
+Как дела́, брат? — Отли́чно! = Come va, fratello? — Benissimo!
+До́брый день! Э́то музе́й? = Buongiorno! È questo il museo? // До́брый день: di giorno, dopo la mattina.
+Э́то ты? — Да, э́то я. = Sei tu? — Sì, sono io.
+
 ## Giorno 9 | Come ti chiami?
 obiettivo: Presentarti e chiedere il nome a qualcuno.
 breve: **Меня́ зову́т…** — Mi chiamo… (alla lettera: «mi chiamano…»).
@@ -130,6 +140,16 @@ E per ricambiare la domanda basta **А тебя́?** / **А вас?** — E tu? 
 > Scrivi «molto» in russo → о́чень
 ~ Меня́ зову́т А́нна. = Mi chiamo Anna.
 ~ Как тебя́ зову́т? = Come ti chiami?
+
+### Traduci
+Приве́т! Меня́ зову́т А́нна. А тебя́? = Ciao! Mi chiamo Anna. E tu?
+Здра́вствуйте! Как вас зову́т? = Buongiorno! Come si chiama (Lei)?
+Э́то па́па. Его́ зову́т Серге́й. = Questo è papà. Si chiama Sergej.
+Э́то тётя. Её зову́т Ве́ра. = Questa è la zia. Si chiama Vera.
+О́чень прия́тно, Ива́н! = Molto piacere, Ivan!
+Меня́ зову́т Ма́рко, а её — А́нна. = Io mi chiamo Marco, e lei Anna.
+Э́то сестра́? Как её зову́т? = Questa è la sorella? Come si chiama?
+Приве́т, Ива́н! Как дела́? — О́чень хорошо́! = Ciao, Ivan! Come va? — Molto bene!
 
 ## Giorno 10 | Io, tu, lui: i pronomi (e niente «essere»)
 obiettivo: Usare i pronomi personali e fare le prime frasi «X è Y».
@@ -199,6 +219,16 @@ Quando ci sono due nomi, nello scritto si mette una lineetta al posto di «è»:
 > Scrivi «qui» in russo → здесь
 ~ Я студе́нт, а она́ студе́нтка. = Io sono uno studente, e lei una studentessa.
 
+### Traduci
+Я студе́нт, а ты? = Io sono uno studente, e tu?
+Он тури́ст. = Lui è un turista.
+Па́па до́ма? — Да, он до́ма. = Papà è a casa? — Sì, è a casa.
+Ма́ма здесь, а па́па там. = La mamma è qui, e papà là.
+Мы до́ма, а вы? = Noi siamo a casa, e voi?
+Они́ здесь! = Sono qui! // Loro.
+Он тури́ст, а она́ студе́нтка. = Lui è un turista, e lei una studentessa.
+Ива́н до́ма? — Нет, он здесь. = Ivan è a casa? — No, è qui.
+
 ## Giorno 11 | Maschile, femminile, neutro
 obiettivo: Riconoscere il genere di un nome dalla sua ultima lettera.
 breve: Consonante (o -й) → maschile: стол, музе́й.
@@ -261,6 +291,16 @@ Per le cose si usano **он**, **она́**, **оно́** secondo il genere dell
 > Scrivi «tavolo» in russo → стол
 ~ Вот кни́га. Она́ там. = Ecco il libro. È là.
 
+### Traduci
+Вот ру́чка. Она́ здесь. = Ecco la penna. È qui.
+Телефо́н? Он до́ма. = Il telefono? È a casa.
+Э́то письмо́? — Нет, э́то кни́га. = È una lettera? — No, è un libro.
+Маши́на там, а метро́ здесь. = La macchina è là, e la metro qui.
+Что э́то? — Сло́во. = Che cos'è? — Una parola.
+Вот стол, а там окно́. = Ecco il tavolo, e là c'è la finestra.
+Письмо́ до́ма. = La lettera è a casa.
+Ру́чка и кни́га здесь. = La penna e il libro sono qui.
+
 ## Giorno 12 | Domande: кто? что? где?
 obiettivo: Fare domande semplici e rispondere sì o no.
 breve: **кто?** chi? (persone e animali) · **что?** che cosa? · **где?** dove?
@@ -321,6 +361,16 @@ E se ci sono due possibilità: **Э́то кот и́ли ко́шка?** — È
 > Scrivi «dove» in russo → где
 > Scrivi «cane» in russo → соба́ка
 ~ Э́то не кот, э́то соба́ка. = Non è un gatto, è un cane.
+
+### Traduci
+Где кот? — Он здесь. = Dov'è il gatto? — È qui.
+Э́то соба́ка и́ли ко́шка? = È un cane o una gatta?
+Я не тури́ст, я студе́нт. = Non sono un turista, sono uno studente.
+Он то́же до́ма. = Anche lui è a casa.
+Где кино́? — Там, коне́чно. = Dov'è il cinema? — Là, naturalmente.
+Кто э́то? Ива́н и́ли Ма́рко? = Chi è? Ivan o Marco?
+Ко́шка не до́ма. = La gatta non è a casa.
+Ты до́ма? — Коне́чно! = Sei a casa? — Certo!
 
 ## Giorno 13 | I numeri da 0 a 10
 obiettivo: Contare fino a dieci e dettare un numero di telefono.
@@ -387,6 +437,13 @@ Il numero di telefono (**но́мер**) si dice cifra per cifra o a gruppi di d
 > Scrivi «dieci» in russo → де́сять
 > Scrivi «sei» in russo → шесть
 
+### Traduci
+Вот но́мер: два, ноль, оди́н, четы́ре. = Ecco il numero: due, zero, uno, quattro.
+Телефо́н: три, пять, семь, де́вять. = Telefono: tre, cinque, sette, nove.
+Но́мер — шесть и́ли во́семь? = Il numero è sei o otto?
+Где но́мер де́сять? — Там. = Dov'è il numero dieci? — Là.
+Ноль и́ли де́вять? = Zero o nove?
+
 ## Giorno 14 | Ripasso della settimana
 obiettivo: Capire una conversazione in cui due persone si conoscono.
 
@@ -410,3 +467,11 @@ obiettivo: Capire una conversazione in cui due persone si conoscono.
 ? Che cosa fa Marco? {è uno studente | è un turista | è un insegnante}
 ? Chi è Ivan? {un turista | uno studente | il fratello di Anna}
 ? Come sta Ivan? {benissimo | così così | male}
+
+### Traduci
+До́брый ве́чер! Как вас зову́т? — Меня́ зову́т Ни́на. = Buonasera! Come si chiama (Lei)? — Mi chiamo Nina.
+Где ру́чка? — Она́ здесь. = Dov'è la penna? — È qui.
+Ма́рко студе́нт? — Да, и А́нна то́же. = Marco è uno studente? — Sì, e anche Anna.
+Как дела́? — Отли́чно, спаси́бо! А как ты? = Come va? — Benissimo, grazie! E tu come stai?
+Э́то кни́га и́ли журна́л? = È un libro o una rivista?
+Кто там? — Э́то я, Ма́ша. = Chi c'è là? — Sono io, Maša.

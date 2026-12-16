@@ -65,6 +65,16 @@ Con **э́то** e **вот** sai già farlo:
 > Scrivi «nonna» in russo → ба́бушка
 ~ Вот ба́бушка и де́душка. = Ecco la nonna e il nonno.
 
+### Traduci
+Ба́бушка до́ма, а де́душка здесь. = La nonna è a casa, e il nonno è qui.
+Э́то сын? — Нет, э́то муж. = È il figlio? — No, è il marito.
+Где де́ти? — Они́ здесь. = Dove sono i bambini? — Sono qui.
+Дочь до́ма? — Да, и сын то́же. = La figlia è a casa? — Sì, e anche il figlio.
+Кто э́то? Мать и́ли дочь? = Chi è? La madre o la figlia?
+Роди́тели не до́ма. = I genitori non sono a casa.
+Э́то де́душка. Его́ зову́т Бори́с. = Questo è il nonno. Si chiama Boris.
+Ива́н — оте́ц, А́нна — дочь. = Ivan è il padre, Anna è la figlia.
+
 ## Giorno 16 | Mio, tuo, nostro: i possessivi
 obiettivo: Dire di chi è qualcosa.
 breve: мой брат, моя́ сестра́, моё окно́, мои́ роди́тели: il possessivo si accorda col nome.
@@ -127,6 +137,16 @@ Questi tre non cambiano mai:
 > мой + кни́га → моя́ кни́га
 > наш + окно́ → на́ше окно́
 ~ Э́то моя́ сестра́. = Questa è mia sorella.
+
+### Traduci
+Э́то моя́ ба́бушка. = Questa è mia nonna.
+Где твой телефо́н? — Вот он. = Dov'è il tuo telefono? — Eccolo.
+Чья э́то маши́на? — На́ша. = Di chi è questa macchina? — Nostra.
+Чьё э́то письмо́? — Твоё. = Di chi è questa lettera? — Tua.
+Наш кот здесь, а ваш? = Il nostro gatto è qui, e il vostro?
+Их де́ти до́ма. = I loro figli sono a casa.
+Э́то ваш дом? = È la Sua casa? // Вы: Lei di cortesia (o «voi»).
+Мой брат и моя́ сестра́ здесь. = Mio fratello e mia sorella sono qui.
 
 ## Giorno 17 | Il plurale
 obiettivo: Formare il plurale dei nomi.
@@ -193,6 +213,16 @@ Spesso al plurale l'accento cambia posto: окно́ → **о́кна**, мо́�
 ? Il plurale di «ма́льчик» è… {ма́льчики | ма́льчикы | ма́льчика}
 ~ Э́то на́ши друзья́. = Questi sono i nostri amici.
 
+### Traduci
+Газе́ты здесь, а журна́лы там. = I giornali sono qui, e le riviste là.
+Ма́ма, па́па, э́то мои́ друзья́: Ива́н и Ма́ша. = Mamma, papà, questi sono i miei amici: Ivan e Maša.
+Там па́рень и де́вушка. = Là ci sono un ragazzo e una ragazza.
+Де́вушки — студе́нтки. = Le ragazze sono studentesse.
+Вот я́блоки! = Ecco le mele!
+Кто э́то? — Тури́сты. = Chi sono? — Turisti.
+Ребёнок до́ма. = Il bambino è a casa.
+На́ши телефо́ны там. = I nostri telefoni sono là.
+
 ## Giorno 18 | I mestieri
 obiettivo: Dire che lavoro fai tu e che lavoro fanno gli altri.
 breve: **Кто вы по профе́ссии?** — Che lavoro fa? **Я экономи́ст.**
@@ -249,6 +279,16 @@ Molti mestieri moderni sono parole che conosci già: **журнали́ст**, *
 > Scrivi «medico» in russo → врач
 > Scrivi «lavoro» in russo → рабо́та
 ~ Мой па́па врач, а ма́ма учи́тельница. = Mio padre è medico e mia madre è insegnante.
+
+### Traduci
+Мой па́па инжене́р, а ма́ма юри́ст. = Mio papà è ingegnere, e la mamma è avvocato.
+Твой брат врач? — Нет, он журнали́ст. = Tuo fratello è medico? — No, è giornalista.
+А́нна то́же учи́тельница. = Anche Anna è insegnante.
+Где врач? — Он здесь. = Dov'è il medico? — È qui.
+Он экономи́ст, а она́ журнали́ст. = Lui è economista, e lei giornalista.
+Мои́ роди́тели — учителя́. = I miei genitori sono insegnanti.
+Рабо́та? Отли́чно! = Il lavoro? Benissimo!
+Он не врач, он инжене́р. = Non è medico, è ingegnere.
 
 ## Giorno 19 | Com'è? Gli aggettivi
 obiettivo: Descrivere persone e cose con gli aggettivi.
@@ -311,6 +351,16 @@ E **како́й** serve anche per esclamare: **Кака́я краси́вая 
 > но́вый + кни́га → но́вая кни́га
 > хоро́ший + де́ти → хоро́шие де́ти
 ~ Э́то интере́сная кни́га. = Questo è un libro interessante.
+
+### Traduci
+Кака́я э́то кни́га? — Но́вая и интере́сная. = Che libro è? — Nuovo e interessante.
+Наш го́род ма́ленький, но краси́вый. = La nostra città è piccola, ma bella.
+Мой телефо́н ста́рый. = Il mio telefono è vecchio.
+Кака́я краси́вая де́вушка! = Che bella ragazza!
+Он хоро́ший врач. = È un bravo medico.
+Э́то плохо́е сло́во! = È una brutta parola!
+Э́то большо́й и краси́вый го́род. = È una città grande e bella.
+Маши́на но́вая и́ли ста́рая? = La macchina è nuova o vecchia?
 
 ## Giorno 20 | I colori
 obiettivo: Dire di che colore sono le cose.
@@ -378,6 +428,16 @@ Per un russo **си́ний** (blu scuro, come il mare profondo) e **голуб�
 > Scrivi «bianco» in russo → бе́лый
 ~ Моя́ ко́шка чёрная. = La mia gatta è nera.
 
+### Traduci
+Мой телефо́н чёрный. = Il mio telefono è nero.
+Кот се́рый, а соба́ка бе́лая. = Il gatto è grigio, e il cane bianco.
+Вот кра́сная ру́чка и си́няя ру́чка. = Ecco una penna rossa e una penna blu.
+Наш дом жёлтый. = La nostra casa è gialla.
+Я́блоки зелёные. = Le mele sono verdi.
+Чай чёрный и́ли зелёный? = Il tè è nero o verde?
+Её маши́на но́вая и бе́лая. = La sua macchina (di lei) è nuova e bianca.
+Мой цвет? Си́ний! = Il mio colore? Il blu!
+
 ## Giorno 21 | Ripasso della settimana
 obiettivo: Leggere la presentazione di una famiglia.
 
@@ -401,3 +461,11 @@ obiettivo: Leggere la presentazione di una famiglia.
 ? Chi è Giulia? {la sorella | la mamma | la nonna}
 ? Com'è Bella? {piccola e bianca | grande e nera | piccola e nera}
 ? Com'è la loro casa? {non grande, ma bella | grande e nuova | vecchia e brutta}
+
+### Traduci
+Э́то моя́ семья́: па́па, ма́ма и сестра́. = Questa è la mia famiglia: papà, mamma e mia sorella.
+Мой де́душка — ста́рый врач. = Mio nonno è un vecchio medico.
+Чей э́то чёрный телефо́н? — Мой. = Di chi è questo telefono nero? — Mio.
+Мои́ роди́тели молоды́е. = I miei genitori sono giovani.
+Он хоро́ший учи́тель. = È un bravo insegnante.
+Де́вочки ма́ленькие и краси́вые. = Le bambine sono piccole e belle.

@@ -36,6 +36,7 @@ Dal 27/11/2026 il percorso principale dell'app è il **Corso in 365 giorni** (so
 2. Si ricostruisce: `python scripts/build_corso.py --accenta` (accenti e controlli: servono pymorphy3 e il dizionario di OpenRussian indicato da `OPENRUSSIAN_DIR`, altrimenti i controlli si saltano e il corso si costruisce lo stesso).
 3. Si sistemano gli avvisi (accenti dubbi, parole già introdotte in un altro giorno, opzioni ripetute…) e si fa commit **sia** dei sorgenti **sia** di `corso.json`.
 - Una parola si introduce una sola volta in tutto il corso; gli id nascono dal testo russo (cambiare una frase ne azzera il ripasso).
+- `### Traduci` (sezione «Traduci tu»): frasi italiane da dire in russo **solo con le parole e la grammatica introdotte fino a quel giorno**; il build avvisa se una parola arriva più tardi o non è nel corso. A che punto sono le frasi: vedi `STATO.md`.
 - Nell'app: `integraCorso` unisce il corso alle voci, stato in `russo_corso_v1` (giorno corrente, passi fatti, risultati dei test) e `russo_corso_sess_v1` (sessioni in corso).
 
 ### Traslocata: l'app *Articoli*

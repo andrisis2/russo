@@ -62,6 +62,16 @@ Quasi tutti i verbi «transitivi»: **чита́ть, писа́ть, слу́ш
 > ру́чка → ищу́ … → ру́чку
 ~ Я ищу́ ка́рту Москвы́. = Cerco la cartina di Mosca.
 
+### Traduci
+Я чита́ю кни́гу, а ты чита́ешь газе́ту. = Io leggo un libro e tu leggi il giornale.
+Что ты и́щешь? — Ка́рту. = Che cosa cerchi? — La mappa.
+Ве́чером мы слу́шаем му́зыку и чита́ем. = La sera ascoltiamo musica e leggiamo.
+Моя́ подру́га о́чень лю́бит литерату́ру. = La mia amica ama molto la letteratura.
+Кака́я твоя́ люби́мая пе́сня? = Qual è la tua canzone preferita?
+Па́па и́щет телефо́н, а ма́ма — ру́чку. = Il papà cerca il telefono e la mamma la penna.
+Мы у́чим исто́рию и литерату́ру. = Studiamo storia e letteratura.
+Я ищу́ ка́рту, но не ви́жу её. = Cerco la mappa, ma non la vedo. // Её: la (lei, oggetto). Per le cose femminili si usa anche così.
+
 ## Giorno 44 | Mangiare e bere
 obiettivo: Dire che cosa mangi e bevi.
 breve: есть (mangiare) è irregolare: ем, ешь, ест, еди́м, еди́те, едя́т.
@@ -127,6 +137,16 @@ Il cibo è il complemento oggetto: **ем ры́бу**, **пью во́ду**, *
 ? «ко́фе» è… {maschile | neutro | femminile}
 ~ Я не ем мя́со. = Non mangio carne.
 
+### Traduci
+У́тром я ем хлеб и сыр и пью ко́фе. = La mattina mangio pane e formaggio e bevo il caffè.
+Мы не еди́м мя́со. = Non mangiamo carne.
+Де́ти пьют молоко́, а мы пьём вино́. = I bambini bevono latte e noi beviamo vino.
+Ты ешь ры́бу? = Mangi il pesce?
+Сего́дня мы еди́м суп и сала́т. = Oggi mangiamo zuppa e insalata.
+Что вы пьёте? — Во́ду. = Che cosa bevete? — Acqua.
+Он ест яйцо́ и пьёт сок. = Lui mangia un uovo e beve un succo.
+Ве́чером па́па пьёт чай, а ма́ма — ко́фе. = La sera il papà beve il tè e la mamma il caffè.
+
 ## Giorno 45 | Voglio: хотеть
 obiettivo: Dire che cosa vuoi (mangiare, fare, comprare).
 breve: хоте́ть: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т (singolare come la 1ª, plurale come la 2ª coniugazione).
@@ -180,6 +200,16 @@ breve: Più gentile: **Я хоте́л бы…** / **Я хоте́ла бы…**
 ? Una donna dice: «Vorrei un caffè» {Я хоте́ла бы ко́фе. | Я хоте́л бы ко́фе. | Я хочу́ бы ко́фе.}
 > он (хоте́ть) → хо́чет
 ~ Ты хо́чешь моро́женое? = Vuoi un gelato?
+
+### Traduci
+Я хочу́ моро́женое! = Voglio un gelato!
+Что ты хо́чешь? — Торт и ко́фе. = Che cosa vuoi? — Una torta e un caffè.
+Де́ти хотя́т спать. = I bambini hanno sonno. // Alla lettera: «vogliono dormire».
+Мы хоти́м жить в Ита́лии. = Vogliamo vivere in Italia.
+Я хоте́л бы чай, пожа́луйста. | Я хоте́ла бы чай, пожа́луйста. = Vorrei un tè, per favore.
+Вы хоти́те конфе́ту? = Vuole una caramella? (Lei)
+Она́ хо́чет шокола́д, а он хо́чет моро́женое. = Lei vuole il cioccolato e lui il gelato.
+Хоти́те ко́фе? — Да, спаси́бо. = Vuole un caffè? — Sì, grazie.
 
 ## Giorno 46 | Posso? мочь e уметь
 obiettivo: Dire che cosa puoi fare e che cosa sai fare.
@@ -243,6 +273,16 @@ Per le **abilità imparate** (nuotare, cucinare, guidare, ballare) il russo usa 
 > я (гото́вить) → гото́влю
 ~ Я уме́ю пла́вать, но пло́хо. = So nuotare, ma male.
 
+### Traduci
+Ты уме́ешь пла́вать? — Да, уме́ю. = Sai nuotare? — Sì.
+Я не могу́ сейча́с: я на рабо́те. | Сейча́с я не могу́: я на рабо́те. = Adesso non posso: sono al lavoro.
+Здесь нельзя́ есть. = Qui non si può mangiare.
+Моя́ ба́бушка о́чень хорошо́ гото́вит. = Mia nonna cucina benissimo.
+Мы не уме́ем танцева́ть. = Non sappiamo ballare.
+Она́ поёт, а он танцу́ет. = Lei canta e lui balla.
+Вы мо́жете говори́ть ме́дленнее? = Può parlare più lentamente? (Lei)
+Кто уме́ет гото́вить борщ? = Chi sa cucinare il boršč?
+
 ## Giorno 47 | Mi piace: любить e нравиться
 obiettivo: Dire che cosa ti piace (e che cosa ami).
 breve: **Мне нра́вится** + singolare, **мне нра́вятся** + plurale: alla lettera «a me piace / piacciono».
@@ -299,6 +339,16 @@ Funziona come in italiano «piacere»: la cosa che piace è il **soggetto**, la 
 > Scrivi «calcio» in russo → футбо́л
 ~ Мне нра́вится Москва́. = Mi piace Mosca.
 
+### Traduci
+Мне о́чень нра́вится Рим. = Mi piace molto Roma.
+Тебе́ нра́вится му́зыка? = Ti piace la musica?
+Нам нра́вятся фру́кты, а им — о́вощи. = A noi piace la frutta, a loro la verdura. // Фру́кты e о́вощи sono plurali: нра́вятся.
+Я о́чень люблю́ футбо́л. = Amo molto il calcio.
+Нам нра́вится жить в Ри́ме. = Ci piace vivere a Roma.
+Вам нра́вится наш го́род? = Le piace la nostra città? (Lei)
+Им нра́вятся кни́ги и фи́льмы. = A loro piacciono i libri e i film.
+Тебе́ нра́вится спорт? — Нет, не о́чень. = Ti piace lo sport? — No, non molto.
+
 ## Giorno 48 | Al ristorante
 obiettivo: Ordinare, chiedere il conto, dire che è buono.
 breve: **Мо́жно меню́?** — Posso avere il menù? **Я бу́ду…** — Prendo… (alla lettera «sarò…»).
@@ -354,6 +404,16 @@ breve: **Ско́лько сто́ит?** — Quanto costa? **О́чень вк�
 > Scrivi «conto» in russo → счёт
 ~ Принеси́те, пожа́луйста, счёт. = Il conto, per favore.
 
+### Traduci
+Мо́жно меню́ и во́ду, пожа́луйста? = Possiamo avere il menù e dell'acqua, per favore?
+Я бу́ду суп и сала́т. = Prendo la zuppa e l'insalata.
+Принеси́те, пожа́луйста, чай и торт. = Ci porti un tè e una torta, per favore.
+Официа́нт, счёт, пожа́луйста! = Cameriere, il conto, per favore!
+Э́то о́чень вку́сно! = È buonissimo!
+Ско́лько сто́ит моро́женое? = Quanto costa il gelato?
+У вас есть сто́лик? — Да, вот он. = Avete un tavolo? — Sì, eccolo.
+Что вы бу́дете? — Я бу́ду ры́бу. = Che cosa prende? — Prendo il pesce.
+
 ## Giorno 49 | Ripasso della settimana
 obiettivo: Leggere una scena al bar.
 
@@ -376,3 +436,12 @@ obiettivo: Leggere una scena al bar.
 ? Perché Anna non prende la carne? {non mangia carne | è troppo cara | ha già mangiato}
 ? Che cosa beve Anna? {un tè | un caffè | del vino}
 ? Quanto costa tutto? {mille rubli | cento rubli | diecimila rubli}
+
+### Traduci
+Я хочу́ пить. У вас есть сок? = Ho sete. Avete del succo?
+Ты уме́ешь гото́вить? — Да, я гото́влю суп и сала́т. = Sai cucinare? — Sì, preparo zuppe e insalate.
+Мне о́чень нра́вится твоя́ пе́сня. = Mi piace molto la tua canzone.
+Мы не мо́жем есть мя́со. = Non possiamo mangiare carne.
+Что ты и́щешь? — Меню́. = Che cosa cerchi? — Il menù.
+Вам нра́вится вино́? — О́чень! = Le piace il vino? — Molto!
+Моя́ подру́га уме́ет петь и танцева́ть. = La mia amica sa cantare e ballare.

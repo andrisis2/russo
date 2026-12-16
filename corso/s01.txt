@@ -64,6 +64,13 @@ Tocca le parole russe per ascoltarle.
 > Scrivi «là» in russo → там
 ~ Там ма́ма. = Là c'è la mamma.
 
+### Traduci
+Ма́ма, кто там? = Mamma, chi c'è là?
+Ма́ма там. = La mamma è là.
+Кот там? = Il gatto è là?
+Там кака́о. = Là c'è il cacao.
+Тот кот там. = Quel gatto è là.
+
 ## Giorno 2 | Lettere trabocchetto: В, Е, Н, Р, С, У, Х
 obiettivo: Riconoscere le lettere che sembrano latine ma si leggono in un altro modo.
 breve: В = v, Н = n, Р = r, С = s, У = u, Х = h aspirata, Е = e (o «je»).
@@ -129,6 +136,14 @@ E due parole utilissime: **нет** (no) e **вот** (ecco): **Вот метр�
 > Scrivi «succo» in russo → сок
 > Scrivi «no» in russo → нет
 ~ Вот рестора́н. = Ecco il ristorante.
+
+### Traduci
+Вот кот. = Ecco il gatto.
+Сестра́ там? — Нет. = La sorella è là? — No.
+Там метро́? — Нет, там рестора́н. = Là c'è la metro? — No, là c'è un ristorante.
+Вот нос, вот рука́. = Ecco il naso, ecco la mano.
+Там сок? — Нет, там кака́о. = Là c'è il succo? — No, là c'è il cacao.
+Вот метро́. Рестора́н там. = Ecco la metro. Il ristorante è là.
 
 ## Giorno 3 | Lettere nuove: Б, Г, Д, З, И, Й, Л, П, Ф
 obiettivo: Imparare nove lettere nuove e leggere parole come «приве́т» e «парк».
@@ -196,6 +211,15 @@ E una piccolissima: **и** vuol dire «e»: **брат и сестра́** — f
 > Scrivi «casa» in russo → дом
 ~ Приве́т, па́па! = Ciao, papà!
 
+### Traduci
+Приве́т, брат! = Ciao, fratello!
+Там па́па и ма́ма. = Là ci sono papà e mamma.
+Кто там? — Па́па и сестра́. = Chi c'è là? — Papà e la sorella.
+Вот фо́то: ма́ма, па́па и брат. = Ecco la foto: mamma, papà e il fratello.
+Там кафе́ и рестора́н. = Là ci sono un bar e un ristorante.
+Друг там? — Да. = L'amico è là? — Sì.
+Вот дом и парк. = Ecco la casa e il parco.
+
 ## Giorno 4 | Lettere nuove: Ж, Ш, Щ, Ч, Ц, Ы, Э
 obiettivo: Imparare i suoni «fruscianti» e la vocale Ы.
 breve: Ж = j francese, Ш = sc di «scena», Щ = sc più lunga e morbida, Ч = c di «cena», Ц = z di «pizza».
@@ -262,6 +286,16 @@ E una parola che userai sempre: **хорошо́!** — bene, va bene!
 > Scrivi «pesce» in russo → ры́ба
 ~ Что э́то? = Che cos'è?
 
+### Traduci
+Что там? — Ры́ба. = Che cosa c'è là? — Pesce.
+Э́то па́па и брат. = Questi sono papà e il fratello.
+Что э́то? — Э́то журна́л. = Che cos'è? — È una rivista.
+Вот у́лица, там шко́ла. = Ecco la via, là c'è la scuola.
+Там шко́ла? — Нет, там музе́й. = Là c'è la scuola? — No, là c'è un museo.
+Э́то хорошо́! = Questo va bene!
+Кто э́то? — Э́то сестра́. = Chi è? — È la sorella.
+Э́то чай и кака́о. = Questi sono tè e cacao.
+
 ## Giorno 5 | Я, Ю, Ё e i segni Ь, Ъ
 obiettivo: Leggere le vocali «iotate» e capire a cosa servono i due segni.
 breve: Я = ja, Ю = ju, Ё = jo (sempre accentata), Е = je.
@@ -324,6 +358,15 @@ La parola più corta del russo è anche una delle più importanti: **я** — io
 > Scrivi «io» in russo → я
 > Scrivi «mela» in russo → я́блоко
 ~ Вот тётя и дя́дя. = Ecco la zia e lo zio.
+
+### Traduci
+Кто там? — Я! = Chi c'è là? — Io!
+Вот семья́: ма́ма, па́па, брат и сестра́. = Ecco la famiglia: mamma, papà, fratello e sorella.
+Тётя там? — Нет, там дя́дя. = La zia è là? — No, là c'è lo zio.
+Что э́то? Я́блоко? = Che cos'è? Una mela?
+Вот ёлка! = Ecco l'albero di Natale!
+Э́то я и брат. = Siamo io e il fratello. // Alla lettera: «questo sono io e il fratello».
+Там юг. = Là c'è il sud.
 
 ## Giorno 6 | La pronuncia: accento, «o» che diventa «a», consonanti finali
 obiettivo: Pronunciare come un russo: la «o» senza accento, le consonanti in fondo alla parola.
@@ -398,6 +441,15 @@ E il saluto formale, lungo ma importantissimo: **Здра́вствуйте!** �
 > Scrivi «acqua» in russo → вода́
 ~ Спаси́бо! — Пожа́луйста! = Grazie! — Prego!
 
+### Traduci
+Чай, пожа́луйста. = Un tè, per favore.
+Молоко́? — Нет, спаси́бо. = Latte? — No, grazie.
+Здра́вствуйте! Э́то рестора́н? = Buongiorno! Questo è un ristorante?
+Э́то Росси́я. Там Москва́. = Questa è la Russia. Là c'è Mosca.
+Вот хлеб и вода́. = Ecco il pane e l'acqua.
+Хлеб и молоко́, пожа́луйста. = Pane e latte, per favore.
+Вот го́род: у́лица, шко́ла, парк и музе́й. = Ecco la città: la via, la scuola, il parco e il museo.
+
 ## Giorno 7 | Ripasso della settimana
 obiettivo: Leggere un primo testo tutto in russo.
 
@@ -419,3 +471,11 @@ obiettivo: Leggere un primo testo tutto in russo.
 ? Chi è Maša? {la sorella | la mamma | la zia}
 ? Cosa c'è là? {una scuola e un parco | un museo e un parco | una via e un museo}
 ? «Кремль» è… {il Cremlino | il ristorante | la metro}
+
+### Traduci
+Вот Москва́: метро́, у́лица и музе́й. = Ecco Mosca: la metro, la via e il museo.
+Кто там? — Па́па и дя́дя. = Chi c'è là? — Papà e lo zio.
+Что э́то? — Э́то борщ. = Che cos'è? — È boršč.
+Чай и хлеб, пожа́луйста. = Tè e pane, per favore.
+Вот шко́ла. Парк там. = Ecco la scuola. Il parco è là.
+Да, э́то Росси́я! = Sì, questa è la Russia!

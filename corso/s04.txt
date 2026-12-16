@@ -57,6 +57,16 @@ Dopo **из** (da) il nome cambia la sua ultima lettera: **Ита́лия → и
 > Scrivi «italiana» in russo → италья́нка
 ~ Я италья́нец, а она́ ру́сская. = Io sono italiano, e lei è russa.
 
+### Traduci
+Отку́да ты? — Я из Ри́ма. = Di dove sei? — Sono di Roma.
+А́нна италья́нка, а Ива́н ру́сский. = Anna è italiana, e Ivan è russo.
+Рим — ста́рый и краси́вый го́род. = Roma è una città antica e bella.
+Росси́я — о́чень больша́я страна́. = La Russia è un paese molto grande.
+Они́ италья́нцы? — Нет, они́ ру́сские. = Sono italiani? — No, sono russi.
+Отку́да твои́ роди́тели? — Из Ита́лии. = Di dove sono i tuoi genitori? — Dall'Italia.
+Наш друг ру́сский, из Москвы́. = Il nostro amico è russo, di Mosca.
+Ты италья́нка? — Да, из Ри́ма. = Sei italiana? — Sì, di Roma.
+
 ## Giorno 23 | Il presente: la prima coniugazione
 obiettivo: Coniugare al presente i verbi come «чита́ть» (leggere).
 breve: Tolto -ть all'infinito, si aggiungono: -ю, -ешь, -ет, -ем, -ете, -ют.
@@ -120,6 +130,16 @@ Il russo ha un solo presente: **Я чита́ю** vuol dire «leggo» e anche «
 ? Они́ ___ му́зыку. = Ascoltano la musica. {слу́шают | слу́шаем | слу́шает}
 ~ Мы рабо́таем, а они́ отдыха́ют. = Noi lavoriamo e loro si riposano.
 
+### Traduci
+Что вы де́лаете? — Мы отдыха́ем. = Che cosa fate? — Ci riposiamo.
+Он рабо́тает, а она́ чита́ет. = Lui lavora, e lei legge.
+Вы понима́ете? — Да, понима́ем. = Capite? — Sì, capiamo.
+Мой па́па рабо́тает, а ма́ма отдыха́ет. = Mio papà lavora, e la mamma si riposa.
+Что ты чита́ешь? — Журна́л. = Che cosa leggi? — Una rivista.
+Ты зна́ешь? — Нет, не зна́ю. = Lo sai? — No, non lo so.
+Что ду́мает твой брат? = Che cosa pensa tuo fratello?
+Де́ти чита́ют, а роди́тели слу́шают. = I bambini leggono, e i genitori ascoltano.
+
 ## Giorno 24 | Parli russo?
 obiettivo: Dire quali lingue parli e quanto bene.
 breve: **Вы говори́те по-ру́сски? — Да, немно́го.** — Parla russo? — Sì, un po'.
@@ -181,6 +201,16 @@ Per dire «la lingua russa» invece: **ру́сский язы́к**, **итал
 ? «немно́го» vuol dire… {un po' | molto | male}
 > Scrivi «in russo» → по-ру́сски
 ~ Я говорю́ по-италья́нски и по-англи́йски. = Parlo italiano e inglese.
+
+### Traduci
+Ты говори́шь по-англи́йски? — Да, немно́го. = Parli inglese? — Sì, un po'.
+Он о́чень хорошо́ говори́т по-италья́нски. = Parla italiano molto bene.
+Мы говори́м по-ру́сски ме́дленно. = Parliamo russo lentamente.
+Моя́ ба́бушка пло́хо говори́т по-англи́йски. = Mia nonna parla male l'inglese.
+А́нна понима́ет по-италья́нски, но не говори́т. = Anna capisce l'italiano, ma non lo parla.
+Како́й э́то язы́к? — Ру́сский. = Che lingua è? — Il russo.
+Вы говори́те бы́стро! = Voi parlate velocemente!
+Мои́ роди́тели говоря́т по-италья́нски и по-англи́йски. = I miei genitori parlano italiano e inglese.
 
 ## Giorno 25 | La seconda coniugazione
 obiettivo: Coniugare i verbi come «люби́ть» e «смотре́ть».
@@ -246,6 +276,17 @@ Spesso l'accento è sulla desinenza solo in **я**, e poi torna indietro: **лю
 ? Quale verbo è della seconda coniugazione? {говори́ть | чита́ть | знать}
 ~ Мы у́чим ру́сский язы́к. = Studiamo la lingua russa.
 
+### Traduci
+Па́па лю́бит борщ. = Papà adora il boršč.
+Мы смо́трим ру́сский фильм. = Guardiamo un film russo.
+Ты ви́дишь музе́й? — Да, ви́жу. = Vedi il museo? — Sì, lo vedo.
+Ты меня́ слы́шишь? — Да, слы́шу. = Mi senti? — Sì, ti sento.
+Вы у́чите ру́сский язы́к? = Studiate il russo?
+Ты по́мнишь но́мер? — Нет, не по́мню. = Ti ricordi il numero? — No, non me lo ricordo.
+Она́ смо́трит телеви́зор, а он чита́ет журна́л. = Lei guarda la tv, e lui legge una rivista.
+Де́ти у́чат слова́. = I bambini studiano le parole.
+Я тебя́ о́чень люблю́! = Ti voglio tanto bene!
+
 ## Giorno 26 | Sempre, spesso, mai
 obiettivo: Dire quanto spesso fai qualcosa.
 breve: всегда́, ча́сто, иногда́, ре́дко, никогда́: sempre, spesso, a volte, raramente, mai.
@@ -307,6 +348,16 @@ Con **никогда́** (mai) il verbo vuole **anche** il **не**:
 > Scrivi «oggi» in russo → сего́дня
 ~ Он никогда́ не отдыха́ет. = Non si riposa mai.
 
+### Traduci
+Ты сейча́с рабо́таешь? — Нет, отдыха́ю. = Adesso stai lavorando? — No, mi riposo.
+Я ре́дко смотрю́ телеви́зор. = Guardo raramente la tv.
+Мой де́душка всегда́ чита́ет журна́лы. = Mio nonno legge sempre le riviste.
+Я никогда́ не говорю́ по-англи́йски. = Non parlo mai inglese.
+Сего́дня ма́ма рабо́тает, а па́па отдыха́ет. = Oggi la mamma lavora, e papà si riposa.
+Иногда́ мы говори́м по-ру́сски. = A volte parliamo russo.
+Ка́ждый день ты у́чишь но́вые слова́? = Ogni giorno impari parole nuove?
+Я ча́сто не понима́ю. = Spesso non capisco.
+
 ## Giorno 27 | Frasi di sopravvivenza
 obiettivo: Cavartela quando non capisci.
 breve: **Я не понима́ю.** — Non capisco. **Повтори́те, пожа́луйста.** — Ripeta, per favore.
@@ -365,6 +416,16 @@ Le frasi più utili per un principiante: chiedere aiuto quando non si capisce.
 ~ Извини́те, я не понима́ю. = Mi scusi, non capisco.
 ~ Говори́те ме́дленнее, пожа́луйста. = Parli più lentamente, per favore.
 
+### Traduci
+Извини́те, вы говори́те по-англи́йски? = Mi scusi, parla inglese?
+Повтори́те ещё раз, пожа́луйста. = Ripeta ancora una volta, per favore.
+Как сказа́ть «grazie» по-ру́сски? = Come si dice «grazie» in russo?
+Что зна́чит «хорошо́»? = Che cosa vuol dire «хорошо́»?
+Извини́те, помоги́те, пожа́луйста! = Mi scusi, mi aiuti, per favore!
+Мо́жно? — Коне́чно, пожа́луйста! = Si può? — Certo, prego!
+Я не понима́ю. Ме́дленнее, пожа́луйста. = Non capisco. Più lentamente, per favore.
+Извини́те, я не по́мню сло́во. = Mi scusi, non ricordo la parola.
+
 ## Giorno 28 | Ripasso e test del modulo 1
 obiettivo: Leggere un testo su una persona che studia il russo e fare il test del modulo.
 
@@ -386,3 +447,11 @@ obiettivo: Leggere un testo su una persona che studia il russo e fare il test de
 ? Come parla russo Marco? {lentamente | velocemente | non lo parla}
 ? Chi studia russo con Marco? {la sorella | la mamma | il papà}
 ? Che cosa fanno mamma e papà? {ascoltano e sorridono | parlano russo | leggono}
+
+### Traduci
+Меня́ зову́т Лу́ка. Я италья́нец. = Mi chiamo Luca. Sono italiano.
+Мой брат ка́ждый день у́чит ру́сский язы́к. = Mio fratello studia il russo ogni giorno.
+Я понима́ю по-ру́сски, но говорю́ ме́дленно. = Capisco il russo, ma parlo lentamente.
+Мои́ роди́тели рабо́тают, а я отдыха́ю. = I miei genitori lavorano, e io mi riposo.
+Что ты сейча́с де́лаешь? — Смотрю́ фильм. = Che cosa fai adesso? — Guardo un film.
+Наш учи́тель всегда́ говори́т ме́дленно. = Il nostro insegnante parla sempre lentamente.
