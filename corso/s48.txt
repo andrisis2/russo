@@ -58,6 +58,16 @@ Il verbo è alla **3ª persona singolare** (al passato, neutro): **Мне хот
 > хоте́ться (passato, мне) → хоте́лось
 ~ Мне всегда́ не хвата́ет вре́мени. = Mi manca sempre il tempo.
 
+### Traduci
+Мне хо́чется на мо́ре. = Ho voglia di andare al mare.
+Почему́ тебе́ не спи́тся? = Perché non riesci a dormire?
+Нам не хвата́ет де́нег. = Non ci bastano i soldi.
+Хва́тит! Я уста́л. | Хва́тит! Я уста́ла. = Basta! Sono stanco.
+Мне удало́сь найти́ рабо́ту. = Sono riuscito a trovare lavoro.
+Уже́ темне́ет, пора́ домо́й. = Si fa buio, è ora di andare a casa.
+Куда́ пойти́ ве́чером? = Dove andare stasera?
+Тебе́ хва́тит одного́ дня? = Ti basta un giorno?
+
 ## Giorno 331 | Il passivo al completo
 obiettivo: Riconoscere il passivo nei cartelli, nei giornali e nei documenti.
 breve: I cartelli usano il participio breve: **Закры́то** (chiuso), **Откры́то**, **За́нято** (occupato), **Сде́лано в Росси́и** (fatto in Russia).
@@ -115,6 +125,16 @@ breve: Il passivo impersonale: **Бы́ло решено́…** (si è deciso…
 > Scrivi «Chiuso per lavori» → Закры́то на ремо́нт
 ~ Магази́н закры́т на ремо́нт. = Il negozio è chiuso per lavori.
 
+### Traduci
+У нас до́ма ремо́нт. = A casa nostra ci sono i lavori.
+Продаётся маши́на. = Vendesi auto.
+Сдаётся ко́мната. = Affittasi camera.
+Решено́: ле́том е́дем на Байка́л! = Deciso: d'estate andiamo sul Bajkal!
+— Закро́й окно́! — Ска́зано — сде́лано! = — Chiudi la finestra! — Detto fatto!
+Музе́й закры́т на ремо́нт. = Il museo è chiuso per lavori.
+Ру́сский — са́мый изуча́емый язы́к в на́шей шко́ле. = Il russo è la lingua più studiata nella nostra scuola.
+Где сде́лан э́тот телефо́н? = Dove è stato fatto questo telefono?
+
 ## Giorno 332 | L'ordine delle parole
 obiettivo: Usare l'ordine delle parole per mettere in evidenza l'informazione.
 breve: In russo l'informazione **nuova** va alla fine: **Кни́гу купи́ла Ма́ша.** (Il libro l'ha comprato Maša) / **Ма́ша купи́ла кни́гу.** (Maša ha comprato un libro).
@@ -168,6 +188,16 @@ L'ordine «normale» è soggetto – verbo – oggetto, ma il russo sposta le pa
 ? Nella frase russa, l'informazione nuova di solito va… {alla fine | all'inizio | sempre dopo il verbo}
 > Scrivi «accento (tonico)» → ударе́ние
 ~ Гла́вное — не сдава́ться. = L'importante è non arrendersi.
+
+### Traduci
+Да́же па́па зна́ет э́то сло́во! = Perfino papà conosce questa parola!
+Гла́вное — здоро́вье! = L'importante è la salute!
+Всё в поря́дке. = È tutto a posto.
+Здесь друго́й поря́док слов. = Qui l'ordine delle parole è diverso.
+Где ударе́ние в э́том сло́ве? = Dov'è l'accento in questa parola?
+У тебя́ хоро́шая интона́ция. = Hai una buona intonazione.
+Э́то сде́лал не я, а брат. = Non l'ho fatto io, ma mio fratello.
+Э́тот торт сде́лала ба́бушка. = Questa torta l'ha fatta la nonna.
 
 ## Giorno 333 | Le virgole in russo
 obiettivo: Mettere le virgole dove le vuole il russo.
@@ -230,6 +260,16 @@ In russo **ogni** frase secondaria è separata da una virgola, anche quando in i
 > Scrivi «virgola» → запята́я
 ~ Я зна́ю, что ты прав. = So che hai ragione.
 
+### Traduci
+Пе́ред «что» нужна́ запята́я. = Prima di «что» ci vuole la virgola.
+В конце́ нужна́ то́чка. = Alla fine ci vuole il punto.
+Здесь ну́жно тире́. = Qui ci vuole il trattino.
+Напиши́ э́то сло́во в кавы́чках. = Scrivi questa parola tra virgolette.
+Ты забы́л вопроси́тельный знак. = Hai dimenticato il punto interrogativo.
+Я не зна́ю, когда́ он придёт. = Non so quando verrà.
+Наве́рное, он уже́ до́ма. = Probabilmente è già a casa.
+Како́й э́то знак? = Che segno è questo?
+
 ## Giorno 334 | Congiunzioni avanzate
 obiettivo: Collegare le idee con le congiunzioni del russo scritto.
 breve: Coppie: **как…, так и…** (sia… sia…), **ни…, ни…** (né… né…), **ли́бо…, ли́бо…** (o… o…), **то…, то…** (ora… ora…).
@@ -286,6 +326,16 @@ breve: **пре́жде чем** + infinito = prima di: **Поду́май, пр
 > Scrivi «grazie a» (preposizione) → благодаря́
 ~ Из-за дождя́ мы оста́лись до́ма. = A causa della pioggia siamo rimasti a casa.
 
+### Traduci
+Я не люблю́ ни чай, ни ко́фе. = Non mi piacciono né il tè né il caffè.
+Ли́бо ты е́дешь с на́ми, ли́бо сиди́шь до́ма. = O vieni con noi o resti a casa.
+То дождь, то снег. = Ora pioggia, ora neve.
+Благодаря́ дру́гу я нашёл рабо́ту. | Благодаря́ дру́гу я нашла́ рабо́ту. = Grazie a un amico ho trovato lavoro.
+Из-за тебя́ мы опозда́ли! = Per colpa tua siamo arrivati in ritardo!
+Прочита́й пра́вило, пре́жде чем писа́ть. = Leggi la regola prima di scrivere.
+Как зимо́й, так и ле́том здесь мно́го тури́стов. = Sia d'inverno sia d'estate qui ci sono molti turisti.
+Я рабо́таю, в то вре́мя как ты спишь! = Io lavoro, mentre tu dormi!
+
 ## Giorno 335 | Il discorso indiretto avanzato
 obiettivo: Riferire domande, richieste e consigli.
 breve: Domande sì/no: **ли**: **Он спроси́л, придёшь ли ты.** — Ha chiesto se verrai.
@@ -339,6 +389,16 @@ In italiano diciamo «ha detto che viveva», in russo resta il presente: **Он 
 > Discorso indiretto: «Ты придёшь?» → Он спроси́л, придёшь ли ты.
 ~ Друг предложи́л пойти́ в кино́. = L'amico ha proposto di andare al cinema.
 
+### Traduci
+Она́ спроси́ла, люблю́ ли я борщ. = Mi ha chiesto se mi piace il boršč.
+Ма́ма попроси́ла, что́бы я купи́л хлеб. | Ма́ма попроси́ла, что́бы я купи́ла хлеб. = La mamma mi ha chiesto di comprare il pane.
+Он предложи́л мне рабо́ту. = Mi ha offerto un lavoro.
+Учи́тель объясни́л нам но́вое пра́вило. = L'insegnante ci ha spiegato la nuova regola.
+Напо́мни мне, пожа́луйста, позвони́ть врачу́. = Ricordami di chiamare il medico, per favore.
+Он пообеща́л, что не опозда́ет. = Ha promesso che non arriverà in ritardo.
+Посове́туй мне хоро́шую кни́гу. = Consigliami un buon libro.
+Она́ призна́лась, что лю́бит его́. = Ha confessato che lo ama.
+
 ## Giorno 336 | Ripasso e test del modulo 12
 obiettivo: Leggere una lettera formale piena di frasi complesse e fare il test del modulo.
 
@@ -360,3 +420,11 @@ obiettivo: Leggere una lettera formale piena di frasi complesse e fare il test d
 ? Quanti anni ha il parco? {più di cento | cinquanta | duecento}
 ? Quante firme hanno raccolto gli abitanti? {più di duemila | cento | diecimila}
 ? Che cosa chiedono al giornale? {di parlare del problema | di pagare il parcheggio | di piantare nuovi alberi}
+
+### Traduci
+Он сказа́л, что живёт в Ри́ме. = Ha detto che vive a Roma.
+Из-за командиро́вки я не́ был до́ма две неде́ли. | Из-за командиро́вки я не была́ до́ма две неде́ли. = Per la trasferta non sono stato a casa per due settimane.
+Мне удало́сь уговори́ть бра́та. = Sono riuscito a convincere mio fratello.
+Я ни ра́зу не ви́дел снег. | Я ни ра́зу не ви́дела снег. = Non ho mai visto la neve.
+Благодаря́ ски́дке мы сэконо́мили мно́го де́нег. = Grazie allo sconto abbiamo risparmiato molti soldi.
+Напо́мни мне, во ско́лько у нас по́езд. = Ricordami a che ora abbiamo il treno.

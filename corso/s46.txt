@@ -51,6 +51,16 @@ L'avvertimento si rafforza con **Смотри́…**: **Смотри́, не о�
 > Scrivi «Non dimenticare!» → Не забу́дь!
 ~ Смотри́, не упади́! = Attento a non cadere!
 
+### Traduci
+Зимо́й на у́лице ско́льзко. = D'inverno per strada si scivola.
+Не забу́дь мне позвони́ть! = Non dimenticare di chiamarmi!
+Смотри́, не разбе́й ча́шку! = Attento a non rompere la tazza!
+Не проле́й ко́фе! = Non rovesciare il caffè!
+Не гуля́й без ку́ртки, просту́дишься! = Non uscire senza giacca, ti prenderai il raffreddore!
+Бери́те, пожа́луйста, торт! = Prendete la torta, prego!
+Ну, расска́зывай, как отдохну́л! = Dai, racconta come sono andate le vacanze!
+Не ешь так бы́стро! = Non mangiare così in fretta!
+
 ## Giorno 317 | L'aspetto con la negazione
 obiettivo: Usare l'aspetto giusto nelle frasi negative.
 breve: **Я не чита́л э́ту кни́гу.** — Non l'ho letta (l'azione non c'è stata): imperfettivo.
@@ -103,6 +113,16 @@ Sempre con l'imperfettivo: **Не на́до звони́ть, я сам при�
 ? Он мне так и не ___ . = Alla fine non mi ha chiamato. {позвони́л | звони́т | позвони́т}
 > Scrivi «neanche una volta» → ни ра́зу
 ~ Здесь нельзя́ фотографи́ровать. = Qui è vietato fotografare.
+
+### Traduci
+Ты посмотре́л фильм до конца́? = Hai guardato il film fino alla fine?
+Я ни ра́зу не ел борщ. | Я ни ра́зу не е́ла борщ. = Non ho mai mangiato il boršč.
+Она́ так и не пришла́. = Alla fine non è venuta.
+Не на́до! Я сам. | Не на́до! Я сама́. = Non serve! Faccio io.
+Мо́жно тебя́ сфотографи́ровать? = Posso farti una foto?
+Я не смотре́л э́тот фильм. | Я не смотре́ла э́тот фильм. = Non ho visto questo film.
+Сфотографи́руй нас, пожа́луйста! = Facci una foto, per favore!
+Я так и не по́нял, что он хоте́л. | Я так и не поняла́, что он хоте́л. = Alla fine non ho capito cosa volesse.
 
 ## Giorno 318 | Una volta o tante volte?
 obiettivo: Distinguere azioni abituali e azioni singole.
@@ -160,6 +180,16 @@ I perfettivi in **-ну-** indicano un'azione istantanea, fatta una volta sola:
 > чихну́ть (passato, он) → чихну́л
 ~ Ка́ждый раз, когда́ я его́ ви́жу, он улыба́ется. = Ogni volta che lo vedo, sorride.
 
+### Traduci
+Ты когда́-нибудь был в Росси́и? = Sei mai stato in Russia?
+Ка́ждый раз он опа́здывает. = Ogni volta arriva in ritardo.
+Не кричи́! = Non urlare!
+Он кри́кнул: «Стой!» = Ha gridato: «Fermo!»
+Де́ти пры́гают в во́ду. = I bambini saltano in acqua.
+Ко́шка пры́гнула на стол. = Il gatto è saltato sul tavolo.
+Я чихну́л три ра́за. | Я чихну́ла три ра́за. = Ho starnutito tre volte.
+Обы́чно я хожу́ пешко́м, но сего́дня пое́хал на авто́бусе. | Обы́чно я хожу́ пешко́м, но сего́дня пое́хала на авто́бусе. = Di solito vado a piedi, ma oggi ho preso l'autobus.
+
 ## Giorno 319 | Verbi che cambiano significato
 obiettivo: Capire le coppie in cui l'imperfettivo è il tentativo e il perfettivo il risultato.
 breve: **сдава́ть экза́мен** = sostenere un esame; **сдать экза́мен** = superarlo!
@@ -209,6 +239,17 @@ breve: **иска́ть** = cercare / **найти́** = trovare; **лови́т
 ? «уговори́ть» vuol dire… {convincere | cercare di convincere | discutere}
 > найти́ (passato, она́) → нашла́
 ~ Я иска́л ключи́ це́лый час и наконе́ц нашёл. = Ho cercato le chiavi un'ora intera e alla fine le ho trovate.
+
+### Traduci
+Я нашёл свои́ очки́! | Я нашла́ свои́ очки́! = Ho trovato i miei occhiali!
+Мой брат поступи́л в университе́т в Москве́. = Mio fratello è stato ammesso all'università a Mosca.
+Я до́лго её угова́ривал. | Я до́лго её угова́ривала. = Ho cercato a lungo di convincerla.
+Я уговори́л бра́та пойти́ в кино́. | Я уговори́ла бра́та пойти́ в кино́. = Ho convinto mio fratello ad andare al cinema.
+Де́душка ло́вит ры́бу. = Il nonno pesca.
+Ко́шка пойма́ла пти́цу. = Il gatto ha preso un uccello.
+Я уже́ привы́к к Москве́. | Я уже́ привы́кла к Москве́. = Mi sono già abituato a Mosca.
+Я привыка́ю к но́вой рабо́те. = Mi sto abituando al nuovo lavoro.
+Я сдава́л экза́мен три ра́за. | Я сдава́ла экза́мен три ра́за. = Ho sostenuto l'esame tre volte.
 
 ## Giorno 320 | Coppie speciali
 obiettivo: Conoscere le coppie aspettuali irregolari e i verbi senza coppia.
@@ -266,6 +307,16 @@ Gli imperfettivi di stato non hanno coppia, ma con **по-** si dice «per un po
 > лечь (passato, она́) → легла́
 ~ Дава́й посиди́м в кафе́ и поговори́м. = Sediamoci un po' al bar e facciamo due chiacchiere.
 
+### Traduci
+Сего́дня я ля́гу ра́но. = Stasera vado a letto presto.
+Во ско́лько ты обы́чно ложи́шься? = A che ora vai a letto di solito?
+Посиди́ со мной! = Stai un po' qui con me!
+Мне ну́жно поспа́ть. = Ho bisogno di fare un sonnellino.
+Пойдём погуля́ем! = Andiamo a fare una passeggiata!
+Нам ну́жно поговори́ть. = Dobbiamo parlare.
+Положи́ кни́гу на стол. = Metti il libro sul tavolo.
+Где ты взял э́ту кни́гу? = Dove hai preso questo libro?
+
 ## Giorno 321 | За час o час?
 obiettivo: Esprimere la durata e il tempo impiegato con l'aspetto giusto.
 breve: **Час** (senza preposizione) = quanto è durata l'azione: **Я чита́л час.** (imperfettivo)
@@ -319,6 +370,17 @@ breve: **На неде́лю** = per quanto dura il risultato: **Он уе́ха
 > Traduci «in un'ora» (tempo impiegato) → за час
 ~ Я прочита́л э́ту кни́гу за два дня. = Ho letto questo libro in due giorni.
 
+### Traduci
+Я написа́л письмо́ за час. | Я написа́ла письмо́ за час. = Ho scritto la lettera in un'ora.
+За ско́лько ты сде́лал э́то упражне́ние? = In quanto tempo hai fatto questo esercizio?
+На ско́лько ты е́дешь в Москву́? = Per quanto tempo vai a Mosca?
+Ма́ма уе́хала к ба́бушке на ме́сяц. = La mamma è andata dalla nonna per un mese.
+В тече́ние дня я пью мно́го воды́. = Durante il giorno bevo molta acqua.
+Постепе́нно я привы́к. | Постепе́нно я привы́кла. = A poco a poco mi sono abituato.
+Я до сих пор не зна́ю его́ и́мени. = Ancora non so il suo nome.
+Мы гуля́ли два часа́. = Abbiamo passeggiato per due ore.
+Че́рез час я бу́ду до́ма. = Tra un'ora sarò a casa.
+
 ## Giorno 322 | Ripasso della settimana
 obiettivo: Leggere una storia piena di contrasti di aspetto.
 
@@ -340,3 +402,11 @@ obiettivo: Leggere una storia piena di contrasti di aspetto.
 ? Come è arrivato in ufficio? {in metro | in taxi | a piedi}
 ? Che cosa ha dimenticato a casa? {il telefono | la cartella | le chiavi}
 ? Che cosa fa ora Dima? {punta due sveglie | va a letto alle nove | prende sempre il taxi}
+
+### Traduci
+Не забу́дь купи́ть молоко́! = Non dimenticare di comprare il latte!
+Ты когда́-нибудь лови́л ры́бу? = Sei mai andato a pescare?
+Я так и не нашёл ключи́. | Я так и не нашла́ ключи́. = Alla fine non ho trovato le chiavi.
+Дава́й погуля́ем в па́рке. = Facciamo una passeggiata al parco.
+Он до сих пор в командиро́вке. = È ancora in trasferta.
+Смотри́, не простуди́сь! = Attento a non prendere il raffreddore!

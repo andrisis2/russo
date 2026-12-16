@@ -50,6 +50,15 @@ breve: Le parole dei giornali: **строи́тельство** (costruzione), *
 > Scrivi «costruzione» → строи́тельство
 ~ Строи́тельство продолжа́лось три го́да. = La costruzione è durata tre anni.
 
+### Traduci
+Когда́ откры́тие вы́ставки? = Quando è l'inaugurazione della mostra?
+Строи́тельство но́вого метро́ идёт уже́ пять лет. = La costruzione della nuova metro va avanti da cinque anni.
+Губерна́тор прие́дет в наш го́род. = Il governatore verrà nella nostra città.
+Как сообща́ет газе́та, за́втра бу́дет снег. = Come riferisce il giornale, domani nevicherà.
+Како́й интере́сный заголо́вок! = Che titolo interessante!
+Э́то большо́е откры́тие! = È una grande scoperta!
+Вчера́ в це́нтре был пожа́р. = Ieri in centro c'è stato un incendio.
+
 ## Giorno 352 | Annunci e pubblicità
 obiettivo: Capire annunci, offerte e pubblicità.
 breve: Annunci: **Сдаю́ кварти́ру** (affitto appartamento), **Продаю́ велосипе́д**, **Тре́буется продаве́ц** (cercasi commesso).
@@ -104,6 +113,16 @@ breve: **в хоро́шем состоя́нии** (in buono stato), **недо
 > Scrivi «gratis» → беспла́тно
 ~ Продаю́ велосипе́д в хоро́шем состоя́нии. = Vendo bicicletta in buono stato.
 
+### Traduci
+Я написа́л объявле́ние. | Я написа́ла объявле́ние. = Ho scritto un annuncio.
+Тре́буется официа́нт. = Cercasi cameriere.
+В магази́не сего́дня а́кция. = Oggi nel negozio c'è una promozione.
+Де́тям вход беспла́тно. = Per i bambini l'ingresso è gratuito.
+В э́том кафе́ недо́рого и вку́сно. = In questo bar si spende poco e si mangia bene.
+Телефо́н в хоро́шем состоя́нии. = Il telefono è in buono stato.
+Кто найдёт ко́шку, полу́чит вознагражде́ние. = Chi troverà il gatto riceverà una ricompensa.
+Спеши́те! Ски́дки то́лько до суббо́ты! = Affrettatevi! Sconti solo fino a sabato!
+
 ## Giorno 353 | Un racconto di Čechov (semplificato)
 obiettivo: Leggere un racconto di Čechov in una versione semplificata.
 breve: **Анто́н Че́хов** (1860-1904): medico e scrittore, maestro del racconto breve.
@@ -150,6 +169,16 @@ breve: Parole chiave: **чино́вник** (impiegato statale), **генера
 ? Come finisce il racconto? {Червяко́в muore | il generale lo perdona | diventano amici}
 > Scrivi «impiegato statale» → чино́вник
 ~ Червяко́в испуга́лся и извини́лся. = Červjakov si spaventò e chiese scusa.
+
+### Traduci
+Мой де́душка был чино́вником. = Mio nonno era un funzionario statale.
+Генера́л ничего́ не отве́тил. = Il generale non ha risposto niente.
+У па́пы уже́ лы́сина. = Papà è già calvo.
+Хва́тит извиня́ться! = Smettila di scusarti!
+Ребёнок испуга́лся соба́ки. = Il bambino si è spaventato del cane.
+Вон отсю́да! = Fuori di qui!
+Ты чита́л расска́зы Че́хова? = Hai letto i racconti di Čechov?
+Он всё вре́мя извиня́ется. = Si scusa continuamente.
 
 ## Giorno 354 | Un'intervista
 obiettivo: Leggere un'intervista e saper fare domande a qualcuno.
@@ -206,6 +235,16 @@ breve: **вдохнове́ние** = ispirazione: **Где вы берёте в
 ? Secondo Luca, il segreto del successo è… {prodotti freschi, lavoro e un po' d'amore | la fortuna | i soldi}
 > Scrivi «cuoco» → по́вар
 ~ Каки́е у вас пла́ны на бу́дущее? = Quali sono i suoi progetti per il futuro?
+
+### Traduci
+Мой брат рабо́тает по́варом. = Mio fratello fa il cuoco.
+Ты меня́ удиви́л! | Ты меня́ удиви́ла! = Mi hai sorpreso!
+Э́то секре́т! = È un segreto!
+Расскажи́ мне свой секре́т! = Raccontami il tuo segreto!
+Му́зыка даёт мне вдохнове́ние. = La musica mi dà ispirazione.
+У меня́ больши́е пла́ны на бу́дущее. = Ho grandi progetti per il futuro.
+Э́то меня́ о́чень удиви́ло. = Questo mi ha molto sorpreso.
+Ма́ма — лу́чший по́вар в ми́ре! = La mamma è la cuoca migliore del mondo!
 
 ## Giorno 355 | Una poesia
 obiettivo: Leggere e capire una delle poesie d'amore più famose della lingua russa.
@@ -270,6 +309,16 @@ Il poeta ha amato una donna che non lo ricambiava. Forse l'amore non è ancora s
 > Scrivi «anima» → душа́
 ~ Я вас люби́л так и́скренно, так не́жно. = Vi ho amata così sinceramente, così teneramente.
 
+### Traduci
+У неё до́брая душа́. = Ha un'anima buona.
+Он не́жно смо́трит на неё. = La guarda con tenerezza.
+Я и́скренно рад тебя́ ви́деть. | Я и́скренно ра́да тебя́ ви́деть. = Sono sinceramente contento di vederti.
+Его́ ре́вность меня́ трево́жит. = La sua gelosia mi inquieta.
+Э́та исто́рия меня́ печа́лит. = Questa storia mi rattrista.
+Дай Бог, всё бу́дет хорошо́! = Se Dio vuole, andrà tutto bene!
+Ты зна́ешь стихи́ Пу́шкина? = Conosci le poesie di Puškin?
+Его́ ро́бость мне нра́вится. = La sua timidezza mi piace.
+
 ## Giorno 356 | Blog e recensioni
 obiettivo: Leggere e scrivere una recensione.
 breve: **о́тзыв** = recensione, opinione: **оста́вить о́тзыв** (lasciare una recensione).
@@ -323,6 +372,16 @@ breve: **обслу́живание** (servizio), **ка́чество** (qualit
 > Scrivi «qualità» → ка́чество
 ~ Рекоменду́ю э́тот рестора́н всем! = Consiglio questo ristorante a tutti!
 
+### Traduci
+Я написа́л о́тзыв о гости́нице. | Я написа́ла о́тзыв о гости́нице. = Ho scritto una recensione sull'albergo.
+Что вы рекоменду́ете? = Cosa consiglia?
+Обслу́живание здесь хоро́шее, но до́рого. = Il servizio qui è buono, ma è caro.
+Мне ва́жно ка́чество. = Per me è importante la qualità.
+Э́тот фильм — настоя́щее разочарова́ние. = Questo film è una vera delusione.
+Однозна́чно рекоменду́ю! = Lo consiglio senza dubbio!
+Ле́том мы посети́м Байка́л. = D'estate visiteremo il Bajkal.
+В це́лом пое́здка была́ хоро́шая. = Nel complesso il viaggio è stato bello.
+
 ## Giorno 357 | Ripasso della settimana
 obiettivo: Leggere una versione semplificata di un altro racconto di Čechov.
 
@@ -344,3 +403,11 @@ obiettivo: Leggere una versione semplificata di un altro racconto di Čechov.
 ? Che lavoro fa il magro? {il piccolo impiegato | il generale | il cuoco}
 ? Perché il magro cambia comportamento? {l'amico ha un grado altissimo | l'amico lo offende | ha fretta}
 ? Come finisce la loro amicizia? {a causa del grado | con un litigio | non finisce}
+
+### Traduci
+Как сообща́ет газе́та, губерна́тор откры́л но́вую шко́лу. = Come riferisce il giornale, il governatore ha inaugurato una nuova scuola.
+Э́то объявле́ние я нашёл в интерне́те. | Э́то объявле́ние я нашла́ в интерне́те. = Questo annuncio l'ho trovato su internet.
+Однозна́чно сто́ит посети́ть Петербу́рг! = Vale senz'altro la pena visitare San Pietroburgo!
+В чём секре́т твоего́ борща́? = Qual è il segreto del tuo boršč?
+Дай Бог тебе́ здоро́вья! = Che Dio ti dia salute!
+Чино́вник испуга́лся и на́чал извиня́ться. = Il funzionario si spaventò e cominciò a scusarsi.
