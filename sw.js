@@ -12,7 +12,9 @@
 //   serve e resta in una cache a parte che sopravvive agli aggiornamenti
 //   dell'app. Se si rigenera il file, cambiare il nome di CACHE_DIZ.
 // - Vika e la ricerca online (altri siti) passano dritte: lì internet serve.
-const CACHE = "russo-v63";
+// - Il dominio è condiviso con altre app (francese, articoli): si cancellano
+//   solo le cache che iniziano con «russo-».
+const CACHE = "russo-v64";
 const CACHE_FONT = "russo-font";
 const CACHE_DIZ = "russo-diz-1";
 
@@ -50,7 +52,7 @@ self.addEventListener("install", e => {
 
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(keys =>
-    Promise.all(keys.filter(k => k !== CACHE && k !== CACHE_FONT && k !== CACHE_DIZ).map(k => caches.delete(k)))
+    Promise.all(keys.filter(k => k.startsWith("russo-") && k !== CACHE && k !== CACHE_FONT && k !== CACHE_DIZ).map(k => caches.delete(k)))
   ).then(() => self.clients.claim()));
 });
 
