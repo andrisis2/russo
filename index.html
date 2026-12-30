@@ -2450,6 +2450,9 @@ function getDailyItems(){
 // I verbi del ripasso: il tempo principale (presente, o futuro semplice per i perfettivi)
 const verboRipassabile = v => v && v.coniugazioni && ['pres','fut'].some(k=>(v.coniugazioni[k]||[]).length===6);
 const verboTempo = v => (v.coniugazioni.pres||[]).length===6 ? 'pres' : 'fut';
+// Nei giri a sorpresa (verbo del giorno, coniugazione mista) entrano i verbi di
+// base e quelli dei giorni del corso già raggiunti; gli altri si consultano.
+const verboInGioco = v => !v.extra && (!v.giorno || v.giorno <= (corsoStato().cur || 0));
 // Battute dei dialoghi a cui rispondere: la tua battuta subito dopo quella dell'altro
 function battuteRisposta(d){
   const mio = dlgMio(d);
@@ -2466,7 +2469,7 @@ function componiRipasso(n){
   const ruota = a => a.map((x,k)=>a[(k+giorno)%a.length]);
 
   // Verbo: quelli con più forme da ripassare (le mai viste contano come da ripassare)
-  const verbi = shuffle((DB.verbi||[]).filter(verboRipassabile));
+  const verbi = shuffle((DB.verbi||[]).filter(v=>verboRipassabile(v) && verboInGioco(v)));
   const daRipassare = v => { const tk = verboTempo(v); return v.coniugazioni[tk].filter((f,p)=>isDue(`conj:${v.inf}:${tk}:${p}`)).length; };
   verbi.sort((a,b)=>daRipassare(b)-daRipassare(a)).slice(0, nVerbi).forEach(v=>out.push({t:'verbo', id:v.id}));
 
@@ -3763,7 +3766,7 @@ function makeVerbConjBlock(v, compact, initialTense){
   function render(){
     box.innerHTML='';
     const forms = coniugazioni[activeTense]||[];
-    const pronouns = CONJ_PRONOUNS_RU[activeTense]||[];
+    const pronouns = v.impersonale ? ['(impers.)'] : CONJ_PRONOUNS_RU[activeTense]||[];
     const tbl = document.createElement('table');
     tbl.className = 'conj-t' + (compact ? ' compact' : '');
     forms.forEach((form,i)=>{
@@ -4331,7 +4334,7 @@ function runVerboDetail(v){
   saveBtn.onclick = ()=>{ addEsesVerbo(v.id); paintSaveBtn(); haptic(true); };
   const train = $(`<button class="btn blue" type="button">${ic('zap')} Allenati su questo verbo</button>`);
   train.onclick = ()=>navigateTo(()=>runConjugation(CONJ_TENSES_RU.map(t=>t.key), [v]));
-  row.append(train, saveBtn);
+  if(v.impersonale) row.append(saveBtn); else row.append(train, saveBtn);
   stage.appendChild(row);
 }
 
@@ -6152,7 +6155,8 @@ function campoCirillico(inp, onInput, locked){
 
 // ---------- 2. CONIUGAZIONE ----------
 function runConjugation(tenseFilter, verbiPool){
-  const verbi = verbiPool || DB.verbi || [];
+  // gli impersonali (хочется) non si coniugano per persona: niente da chiedere
+  const verbi = (verbiPool || (DB.verbi || []).filter(verboInGioco)).filter(v=>!v.impersonale);
   if(!verbi.length){
     const stage = header('Coniugazione');
     emptyDone(stage, '📭', 'Nessun verbo', 'Non ci sono verbi da allenare.');
@@ -7629,11 +7633,16 @@ function frasiConParola(ru){
     ...(DB.dialoghi||[]).flatMap(d=>d.battute.map(b=>({ru:b.ru, it:b.it}))),
     ...(DB.frasiGrammar||[]).map(f=>({ru:f.ru, it:f.it})),
   ];
+  // per un verbo contano solo le sue forme vere: con la radice «уме» finiva
+  // tra gli esempi di уметь anche «умер» (morì)
+  const verbo = (DB.verbi||[]).find(v=>normSearch(v.inf)===w);
+  const forme = verbo && new Set([verbo.inf, ...Object.values(verbo.coniugazioni||{}).flat()]
+    .map(x=>normSearch(x.replace(/ себя$/, ''))).filter(x=>!x.includes(' ')));
   const esatte = [], simili = [];
   tutte.forEach(f=>{
     const ws = paroleFrase(f.ru).map(normSearch);
     if(ws.includes(w)) esatte.push(f);
-    else if(radice.length>=3 && ws.some(x=>x.startsWith(radice))) simili.push(f);
+    else if(forme ? ws.some(x=>forme.has(x)) : radice.length>=3 && ws.some(x=>x.startsWith(radice))) simili.push(f);
   });
   const seen = new Set();
   return [...esatte, ...simili].filter(f=>!seen.has(f.ru) && seen.add(f.ru)).slice(0, 6);
@@ -10810,9 +10819,10 @@ function indiceForme(){
     const base = {lemma:v.inf, it:v.en||'', cat:'verbo', verbo:v};
     _addForma(m, v.inf, Object.assign({}, base, {nota:'infinito'}));
     const cj = v.coniugazioni || {};
-    (cj.pres||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`presente, ${PERS_IT[i]}`})));
-    (cj.fut||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`futuro, ${PERS_IT[i]}`})));
-    (cj.past||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`passato, ${PAST_IT[i]}`})));
+    const chi = (elenco, i) => v.impersonale ? 'impersonale' : elenco[i];
+    (cj.pres||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`presente, ${chi(PERS_IT, i)}`})));
+    (cj.fut||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`futuro, ${chi(PERS_IT, i)}`})));
+    (cj.past||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`passato, ${chi(PAST_IT, i)}`})));
     (cj.imp||[]).forEach((f,i)=>_addForma(m, f, Object.assign({}, base, {nota:`imperativo (${i ? 'вы' : 'ты'})`})));
   });
   (DB.voci||[]).forEach(v=>{
@@ -10857,6 +10867,11 @@ function analizzaParola(tok, prev, gloss){
   const gramm = an.filter(a=>!['voce','gloss'].includes(a.cat));
   if(gramm.length) an = gramm.concat(an.filter(a=>['voce','gloss'].includes(a.cat) && !gramm.some(b=>normW(b.lemma)===normW(a.lemma) || normW(b.lemma)===k)));
   an.sort((a,b)=>(CAT_ORD[a.cat]??5) - (CAT_ORD[b.cat]??5) || (normW(b.lemma)===k) - (normW(a.lemma)===k));
+  // forme che coincidono con un'altra parola (весь, встречу, на берегу): se non
+  // è l'infinito, il nome o la parola del corso vengono prima del verbo
+  const altra = a => a.cat==='nome' || a.cat==='agg' || (a.voce && normW(a.lemma)===k && !/verbo|espress|interiez|vocabolo/i.test(a.voce.tipo||''));
+  const omonimo = a => a.cat==='verbo' && (a.verbo.giorno || a.verbo.extra) && normW(a.lemma)!==k;
+  if(an.some(altra) && an.some(omonimo)) an = an.filter(altra).concat(an.filter(a=>!altra(a)));
   let perche = '';
   const pk = prev ? normW(prev) : '';
   const regola = PREP_INFO[pk] ? PREP_INFO[pk].caso.split(/\s*\/\s*/) : DOPO_234.has(pk) ? ['genitivo singolare'] : DOPO_5.has(pk) ? ['genitivo plurale'] : null;

@@ -14,7 +14,7 @@
 // - Vika e la ricerca online (altri siti) passano dritte: lì internet serve.
 // - Il dominio è condiviso con altre app (francese, articoli): si cancellano
 //   solo le cache che iniziano con «russo-».
-const CACHE = "russo-v65";
+const CACHE = "russo-v66";
 const CACHE_FONT = "russo-font";
 const CACHE_DIZ = "russo-diz-1";
 
