@@ -421,6 +421,8 @@
   .btn.ghost{background:none;box-shadow:none}
   .btn.sm{min-height:40px;padding:8px 14px;font-size:13.5px;border-radius:12px;flex:0 0 auto}
   .btn.block{width:100%;flex:none}
+  .btn.giusta-btn{display:flex;width:fit-content;margin:8px auto 0;align-self:center;background:var(--card);border-color:var(--good)}
+  .giusta-ok{margin:8px auto 0;align-self:center;text-align:center;font-size:14px;font-weight:800;color:var(--good)}
   .btn:disabled{opacity:.6;transform:none}
   .btn .kbd-hint{display:none;font-size:11px;font-weight:700;opacity:.55;border:1px solid currentColor;border-radius:5px;padding:0 4px;line-height:1.4}
   @media (hover:hover) and (pointer:fine){ .btn .kbd-hint{display:inline-block} }
@@ -2787,13 +2789,16 @@ function dueScore(id){
   if(!s || !s.due) return Number.MAX_SAFE_INTEGER;
   return Date.now() - s.due;
 }
+// Sale di una casella: la carta torna fra qualche giorno
+function promuovi(s){
+  s.box = (s.box||0) + 1;
+  s.due = Date.now() + SRS_INTERVALS[Math.min(s.box-1, SRS_INTERVALS.length-1)]*DAY_MS;
+}
 function grade(id, ok){
+  if(_reg && !(id in _reg.srs)) _reg.srs[id] = srs[id] ? Object.assign({}, srs[id]) : null;
   const s = srs[id] || {box:0, seen:0, correct:0};
-  if(ok){
-    s.box = (s.box||0) + 1;
-    const days = SRS_INTERVALS[Math.min(s.box-1, SRS_INTERVALS.length-1)];
-    s.due = Date.now() + days*DAY_MS;
-  } else {
+  if(ok) promuovi(s);
+  else {
     s.box = 0;
     s.due = Date.now();           // torna subito in coda nella sessione
   }
@@ -2804,6 +2809,50 @@ function grade(id, ok){
   // sbagliata: finisce tra gli errori; giusta: se c'era, ne esce
   const x = voceDaId(id);
   if(x){ if(ok) togliErrore(x.ru); else logErrore(x.ru, x.it, x.fonte); }
+}
+
+// ---------- «L'avevo fatta giusta» ----------
+// Quando è l'app a dire che hai sbagliato, puoi correggerla. Mentre si valuta
+// la risposta si annota cosa è cambiato; il pulsante rimette la carta com'era e
+// la conta come giusta (casella, errori, punti), senza toccare il resto.
+let _reg = null;
+function registra(valuta){
+  const reg = _reg = {srs:{}, errori:[], sbagliate:0, extra:[]};
+  try{ valuta(); } finally { _reg = null; }
+  return reg;
+}
+function valeGiusta(reg){
+  const rus = new Set(reg.errori);
+  const ids = Object.keys(reg.srs);
+  ids.forEach(id=>{
+    const s = Object.assign({box:0, seen:0, correct:0}, reg.srs[id]);
+    promuovi(s); s.seen++; s.correct++; s.last = Date.now();
+    srs[id] = s;
+    const x = voceDaId(id); if(x) rus.add(x.ru);
+  });
+  if(ids.length) saveSrs();
+  rus.forEach(togliErrore);
+  if(reg.sbagliate){
+    const log = activityLog(), d = log[todayStr()];
+    if(d){
+      d.ok = Math.min(d.r, d.ok + reg.sbagliate);
+      try{ localStorage.setItem(ACTIVITY_KEY, JSON.stringify(log)); }catch(e){}
+    }
+    addXP(8 * reg.sbagliate);   // 2 già dati per l'errore: in tutto 10
+  }
+  reg.extra.forEach(campo=>contaExtra(campo, true));
+}
+// correggi: aggiorna il punteggio dell'esercizio in corso
+function bottoneGiusta(reg, correggi){
+  const b = $(`<button class="btn sm good giusta-btn" type="button">${ic('check')} L'avevo fatta giusta</button>`);
+  b.onclick = ()=>{
+    if(!b.isConnected) return;
+    valeGiusta(reg);
+    if(correggi) correggi();
+    b.replaceWith($(`<div class="giusta-ok" role="status">✓ Va bene, contata come giusta</div>`));
+    haptic(true);
+  };
+  return b;
 }
 
 // ---------- HOME ----------
@@ -5400,6 +5449,7 @@ function runDaily(){
     const ctx = {
       wrap, kick,
       keys(fn){ onKey = fn; },
+      correggi(){ updDaily(x=>{ x.ok = (x.ok||0) + 1; }); },
       // attività finita: si salva e compare «Avanti» (subito avanti con auto)
       fatto(giuste, totali, auto){
         if(chiuso) return; chiuso = true;
@@ -5422,7 +5472,7 @@ function runDaily(){
 
 // Scelta multipla dentro il ripasso: disegna le opzioni sotto la card e,
 // alla risposta, colora giusta/sbagliata e chiama dopo(ok).
-function rpOpzioni(ctx, opts, giusta, dopo){
+function rpOpzioni(ctx, opts, giusta, dopo, correggi){
   const box = $(`<div class="options"></div>`);
   let answered = false;
   opts.forEach((o,k)=>{
@@ -5437,7 +5487,8 @@ function rpOpzioni(ctx, opts, giusta, dopo){
       b.classList.add(ok ? 'correct' : 'wrong');
       if(!ok){ const g = [...box.children].find(c=>c.dataset.v===giusta); if(g) g.classList.add('correct'); }
       haptic(ok);
-      dopo(ok);
+      const reg = registra(()=>dopo(ok));
+      if(!ok) box.after(bottoneGiusta(reg, correggi || ctx.correggi));
     };
     box.appendChild(b);
   });
@@ -5596,7 +5647,7 @@ const RIPASSO_RENDER = {
           ctx.wrap.appendChild(rv);
           ctx.fatto(giuste, domande.length);
         }
-      });
+      }, ()=>{ if(i < domande.length) giuste++; else ctx.correggi(); });
     }
     via.onclick = domanda;
     ctx.keys(e=>{ if(e.key==='Enter'){ e.preventDefault(); domanda(); } });
@@ -5643,9 +5694,12 @@ const RIPASSO_RENDER = {
       if(answered || scelte.length !== chips.length) return;
       answered = true;
       const ok = scelte.every((j, p)=>chips[j].w === giuste[p]);
-      haptic(ok); contaExtra('cmp', ok);
-      if(!ok) logErrore(f.ru, f.it, 'Componi');
-      grade(f.id, ok);
+      haptic(ok);
+      const reg = registra(()=>{
+        contaExtra('cmp', ok);
+        if(!ok) logErrore(f.ru, f.it, 'Componi');
+        grade(f.id, ok);
+      });
       line.classList.add(ok ? 'ok' : 'ko');
       bank.style.display = 'none'; chk.remove();
       const sol = $(`<div class="cmp-sol"><div class="lab"></div><div class="ru"></div>${f.translit?'<div class="tr"></div>':''}</div>`);
@@ -5654,7 +5708,9 @@ const RIPASSO_RENDER = {
       sol.querySelector('.ru').textContent = f.ru;
       if(f.translit) sol.querySelector('.tr').textContent = f.translit;
       sol.onclick = ()=>speak(onlyCyrillic(f.ru));
-      ctx.wrap.append(sol, azioniTesto(f.ru, f.it, {translit:f.translit}));
+      ctx.wrap.append(sol);
+      if(!ok) ctx.wrap.append(bottoneGiusta(reg, ()=>{ ctx.correggi(); line.classList.replace('ko', 'ok'); }));
+      ctx.wrap.append(azioniTesto(f.ru, f.it, {translit:f.translit}));
       speak(onlyCyrillic(f.ru));
       ctx.fatto(ok?1:0, 1);
     };
@@ -6188,7 +6244,7 @@ function runConjugation(tenseFilter, verbiPool){
       const exact = val===target;
       const loose = normYo(val)===normYo(target);
       const ok = exact || loose;
-      grade(q.id, ok); if(ok) correct++;
+      const reg = registra(()=>grade(q.id, ok)); if(ok) correct++;
       haptic(ok);
       inp.classList.add(ok ? 'ok' : 'ko');
       if(exact){
@@ -6197,6 +6253,10 @@ function runConjugation(tenseFilter, verbiPool){
         fb.className = 'fb near'; fb.innerHTML = `Quasi! Attenzione alla ё: <b>${esc(q.answer)}</b>`;
       } else {
         fb.className = 'fb no'; fb.innerHTML = `La risposta giusta è <b>${esc(q.answer)}</b>`;
+      }
+      if(!ok){
+        const g = bottoneGiusta(reg, ()=>{ correct++; inp.classList.replace('ko', 'ok'); });
+        fb.after(g); ctl.tieni(g);
       }
       speak(q.answer);
 
@@ -6451,7 +6511,8 @@ function runPhrase(level, opts){
       if(!ok) [...optBox.children].find(c=>c.dataset.v===answer).classList.add("correct");
       if(ok) correct++;
       haptic(ok);
-      grade(f.id, ok);
+      const reg = registra(()=>grade(f.id, ok));
+      if(!ok) optBox.after(bottoneGiusta(reg, ()=>{ correct++; }));
       speak(sentence);
       card.querySelector('.q').innerHTML = rawWords.map((w,idx)=>idx===hideIdx?`<span style="color:var(--good)">${esc(w)}</span>`:esc(w)).join(" ");
       // Rivela la traslitterazione completa solo dopo la risposta
@@ -6533,10 +6594,13 @@ function runMCQ(questions, title, restart, hooks){
         haptic(ok);
         if(ok) correct++;
         else [...box.children].find(c=>c.dataset.v===Q.correct).classList.add("correct");
-        if(Q.id) grade(Q.id, ok);
-        if(!ok && Q.err) logErrore(Q.err.ru, Q.err.it, Q.err.fonte);
-        if(hooks.onAnswer) hooks.onAnswer(Q, ok);
-        else if(!Q.id) recordActivity(ok);
+        const reg = registra(()=>{
+          if(Q.id) grade(Q.id, ok);
+          if(!ok && Q.err) logErrore(Q.err.ru, Q.err.it, Q.err.fonte);
+          if(hooks.onAnswer) hooks.onAnswer(Q, ok);
+          else if(!Q.id) recordActivity(ok);
+        });
+        if(!ok) box.after(bottoneGiusta(reg, ()=>{ correct++; }));
         if(Q.speak) speak(Q.speak);
         if(Q.after){ const a = $(`<div class="qsub q-after"></div>`); a.textContent = Q.after; card.appendChild(a); }
         const fr = Q.frase===false ? null : (Q.frase || Q.err);
@@ -6604,7 +6668,10 @@ function updExtra(fn){
   try{ localStorage.setItem(EXTRA_KEY, JSON.stringify(s)); }catch(e){}
   return s;
 }
-const contaExtra = (campo, ok) => { if(ok) updExtra(s=>{ s[campo] = (s[campo]||0) + 1; }); };
+const contaExtra = (campo, ok) => {
+  if(ok) updExtra(s=>{ s[campo] = (s[campo]||0) + 1; });
+  else if(_reg) _reg.extra.push(campo);
+};
 
 // Le sezioni nuove hanno l'etichetta «Nuovo» in home finché non si aprono.
 const NUOVE_SEZIONI = ["dialoghi","frasario","compose","numeri","percorso","letture","cultura","palestra","lampo","traduci"];
@@ -6915,13 +6982,15 @@ function runRecita(d, ruolo){
         parlate++;
         const c = confrontaDetto(detto, b.ru);
         const ok = c.pct >= 70;
-        if(ok) capite++; else logErrore(b.ru, b.it, 'Recita');
+        let reg = null;
+        if(ok) capite++; else reg = registra(()=>logErrore(b.ru, b.it, 'Recita'));
         haptic(ok);
         el.querySelector('.ru').innerHTML = c.html;
         el.classList.add(ok ? 'good' : 'meh');
         const res = $(`<div class="sr-res"></div>`);
         res.textContent = `${ok ? '✓ Bene!' : 'Quasi.'} Hai detto: «${detto}»`;
         el.appendChild(res);
+        if(reg) el.appendChild(bottoneGiusta(reg, ()=>{ capite++; el.classList.replace('meh', 'good'); }));
       } else {
         el.querySelector('.ru').textContent = b.ru;
       }
@@ -7193,8 +7262,12 @@ function runNumDettato(rangeKey){
       answered = true;
       const ok = +v === n;
       if(ok) correct++;
-      haptic(ok); recordActivity(ok); contaExtra('num', ok);
-      if(!ok) logErrore(parole, n.toLocaleString('it-IT'), 'Numeri');
+      haptic(ok);
+      const reg = registra(()=>{
+        recordActivity(ok); contaExtra('num', ok);
+        if(!ok) logErrore(parole, n.toLocaleString('it-IT'), 'Numeri');
+      });
+      if(!ok) wrap.insertBefore(bottoneGiusta(reg, ()=>{ correct++; inp.classList.replace('ko', 'ok'); }), chk);
       inp.disabled = true;
       inp.classList.add(ok ? 'ok' : 'ko');
       const res = $(`<div class="qsub num-res"></div>`);
@@ -7481,9 +7554,12 @@ function runComponi(level, opts){
       answered = true;
       const ok = scelte.every((j, pos)=>chips[j].w === giuste[pos]);
       if(ok) correct++;
-      haptic(ok); contaExtra('cmp', ok);
-      if(!ok) logErrore(f.ru, f.it, 'Componi');
-      if(!f.dlg && /^f\d/.test(f.id)) grade(f.id, ok); else recordActivity(ok);
+      haptic(ok);
+      const reg = registra(()=>{
+        contaExtra('cmp', ok);
+        if(!ok) logErrore(f.ru, f.it, 'Componi');
+        if(!f.dlg && /^f\d/.test(f.id)) grade(f.id, ok); else recordActivity(ok);
+      });
       line.classList.add(ok ? 'ok' : 'ko');
       bank.style.display = 'none';
       const sol = $(`<div class="cmp-sol"><div class="lab"></div><div class="ru"></div>${f.translit?'<div class="tr"></div>':''}</div>`);
@@ -7493,6 +7569,7 @@ function runComponi(level, opts){
       if(f.translit) sol.querySelector('.tr').textContent = f.translit;
       sol.onclick = ()=>speak(onlyCyrillic(f.ru));
       wrap.insertBefore(sol, chk);
+      if(!ok) wrap.insertBefore(bottoneGiusta(reg, ()=>{ correct++; line.classList.replace('ko', 'ok'); }), chk);
       wrap.insertBefore(azioniTesto(f.ru, f.it, {translit:f.translit}), chk);
       speak(onlyCyrillic(f.ru));
       chk.innerHTML = `${i+1<deck.length ? 'Continua' : 'Risultato'} →`;
@@ -7694,6 +7771,7 @@ function erroriStore(){ try{ const a = JSON.parse(localStorage.getItem(ERRORI_KE
 function saveErrori(a){ try{ localStorage.setItem(ERRORI_KEY, JSON.stringify(a.slice(-150))); }catch(e){} }
 function logErrore(ru, it, fonte){
   if(!ru) return;
+  if(_reg) _reg.errori.push(ru);
   const a = erroriStore().filter(x=>x.ru!==ru);
   a.push({ru, it:it||'', fonte:fonte||'', t:Date.now()});
   saveErrori(a);
@@ -8369,14 +8447,21 @@ function runDettatoFrasi(){
       const giuste = solW.map(w=>normWrite(w));
       const ok = scritte.join(' ') === giuste.join(' ');
       if(ok) correct++;
-      haptic(ok); grade(f.id, ok);
-      if(!ok) logErrore(f.ru, f.it, 'Dettato di frasi');
+      haptic(ok);
+      const reg = registra(()=>{
+        grade(f.id, ok);
+        if(!ok) logErrore(f.ru, f.it, 'Dettato di frasi');
+      });
       // parola per parola: verde se giusta nella stessa posizione
       res.innerHTML = `<div class="dt-cmp">${solW.map((w,k)=>`<span class="${scritte[k]===giuste[k]?'ok':'no'}">${esc(w)}</span>`).join(' ')}</div>
         <div class="dt-it"></div>${f.translit?'<div class="dt-tr"></div>':''}`;
       res.querySelector('.dt-it').textContent = f.it;
       if(f.translit) res.querySelector('.dt-tr').textContent = f.translit;
       res.style.display = '';
+      if(!ok){
+        const g = bottoneGiusta(reg, ()=>{ correct++; inp.classList.replace('ko', 'ok'); });
+        res.appendChild(g); ctl.tieni(g);
+      }
       res.appendChild(azioniTesto(f.ru, f.it, {translit:f.translit}));
       inp.classList.add(ok ? 'ok' : 'ko');
       chk.innerHTML = `${ok ? '✓ Giusto! ' : ''}${i+1<deck.length ? 'Continua' : 'Risultato'} →`;
@@ -9183,7 +9268,7 @@ function scriviRisposta(ctx, o){
     hint.remove(); check.remove();
     inp.classList.add(ok ? 'ok' : 'ko');
     haptic(ok);
-    o.dopo(ok);
+    const reg = registra(()=>o.dopo(ok));
     sol.style.display = '';
     const tr = o.tr ? ` &middot; <i>${esc(o.tr)}</i>` : '';
     sol.innerHTML = ok ? `<span style="color:var(--good);font-weight:800">✓ Giusto!</span>${tr}`
@@ -9195,6 +9280,11 @@ function scriviRisposta(ctx, o){
     if(haCirillico(daLeggere)) speak(daLeggere);
     if(haCirillico(daLeggere)) ctx.wrap.insertBefore(azioniTesto(senzaAccento(daLeggere), o.sub && !/^Scrivi/.test(o.sub) ? o.sub : ''), wbox.nextSibling);
     ctx.fatto(ok?1:0, 1);
+    if(!ok){
+      const g = bottoneGiusta(reg, ()=>{ ctx.correggi(); inp.classList.replace('ko', 'ok'); });
+      sol.appendChild(g);
+      if(ctl) ctl.tieni(g);
+    }
   };
   inp.onkeydown = e=>{
     if(e.key !== 'Enter') return;
@@ -9246,9 +9336,12 @@ function esComponi(f, ctx){
     answered = true;
     // parole uguali (anche con accenti diversi) valgono uguale
     const ok = scelte.every((j, p)=>senzaAccento(chips[j].w).toLowerCase() === senzaAccento(giuste[p]).toLowerCase());
-    haptic(ok); contaExtra('cmp', ok);
-    if(!ok) logErrore(senzaAccento(f.ru), f.it, 'Corso');
-    grade(f.id, ok);
+    haptic(ok);
+    const reg = registra(()=>{
+      contaExtra('cmp', ok);
+      if(!ok) logErrore(senzaAccento(f.ru), f.it, 'Corso');
+      grade(f.id, ok);
+    });
     line.classList.add(ok ? 'ok' : 'ko');
     bank.style.display = 'none'; chk.remove();
     const sol = $(`<div class="cmp-sol"><div class="lab"></div><div class="ru" lang="ru"></div></div>`);
@@ -9257,6 +9350,7 @@ function esComponi(f, ctx){
     sol.querySelector('.ru').textContent = f.ru;
     sol.onclick = ()=>speak(f.ru);
     ctx.wrap.append(sol);
+    if(!ok) ctx.wrap.append(bottoneGiusta(reg, ()=>{ ctx.correggi(); line.classList.replace('ko', 'ok'); }));
     if(f.nota){ const n = $(`<div class="nota-box">💡<div></div></div>`); n.querySelector('div').textContent = f.nota; ctx.wrap.appendChild(n); }
     ctx.wrap.appendChild(azioniTesto(senzaAccento(f.ru), f.it));
     speak(f.ru);
@@ -9300,17 +9394,24 @@ function runSessioneCorso(o){
     const it = S.items[S.pos];
     const kick = $(`<div class="rp-kick"><span></span></div>`);
     wrap.appendChild(kick);
-    let chiuso = false;
+    let chiuso = false, rifare = null, avanti = null;
     const ctx = {
       wrap, kick,
       keys(fn){ onKey = fn; },
+      correggi(){
+        S.ok++;
+        const k = S.items.indexOf(rifare);
+        if(k >= 0) S.items.splice(k, 1);
+        sessSet(o.chiave, S);
+        if(avanti) avanti.textContent = `${S.pos < S.items.length ? 'Avanti' : 'Risultato'} →`;
+      },
       fatto(giuste, totali, auto){
         if(chiuso) return; chiuso = true;
         S.pos++; S.ok += giuste; S.tot += totali;
-        if(o.ripeti && !giuste && !it.rq) S.items.push(Object.assign({}, it, {rq:1}));
+        if(o.ripeti && !giuste && !it.rq){ rifare = Object.assign({}, it, {rq:1}); S.items.push(rifare); }
         sessSet(o.chiave, S);
         if(auto) return show();
-        const next = $(`<button class="btn primary block" type="button">${S.pos < S.items.length ? 'Avanti' : 'Risultato'} →</button>`);
+        const next = avanti = $(`<button class="btn primary block" type="button">${S.pos < S.items.length ? 'Avanti' : 'Risultato'} →</button>`);
         next.onclick = show;
         wrap.appendChild(next);
         onKey = e=>{ if(e.key==='Enter'){ e.preventDefault(); show(); } };
@@ -11979,6 +12080,7 @@ function applyTheme(){
 const ACTIVITY_KEY = "russo_activity_v1";
 function activityLog(){ try{ return JSON.parse(localStorage.getItem(ACTIVITY_KEY)||"{}"); }catch(e){ return {}; } }
 function recordActivity(ok){
+  if(_reg && !ok) _reg.sbagliate++;
   xpTotale();                // la prima volta conta i punti delle risposte passate
   const log = activityLog(), t = todayStr();
   const d = log[t] || {r:0, ok:0};
@@ -12338,7 +12440,7 @@ function runScrittura(pool, label, opts){
       ctl.fine();
       hint.style.display = "none";
       inp.classList.add(ok ? "ok" : "ko");
-      grade(c.id, ok);
+      const reg = registra(()=>grade(c.id, ok));
       haptic(ok);
       sol.style.display = "";
       speak(c.ru);
@@ -12359,6 +12461,15 @@ function runScrittura(pool, label, opts){
           <span class="sol">${esc(c.ru)}</span>
           <span style="font-size:13px">${c.translit ? esc(c.translit)+" &middot; " : ""}${esc(c.it)}</span>`;
         check.textContent = "Avanti →";
+        const carta = c;
+        const g = bottoneGiusta(reg, ()=>{
+          const k = queue.lastIndexOf(carta);
+          if(k >= 0) queue.splice(k, 1);   // non torna più in questo giro
+          errori--; mastered++;
+          inp.classList.replace('ko', 'ok');
+          bar.style.width = (mastered/total*100)+"%"; bar.setNum(mastered, total);
+        });
+        sol.appendChild(g); ctl.tieni(g);
       }
     };
 
