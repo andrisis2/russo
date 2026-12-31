@@ -228,6 +228,12 @@ La **г** diventa **ж**, tranne che in **я** e **они́**. Si usa con l'infi
 ---
 #### Уме́ть — saper fare
 Per le **abilità imparate** (nuotare, cucinare, guidare, ballare) il russo usa **уме́ть**, non **мочь**:
+
+| я | ты | он, она́ | мы | вы | они́ |
+|---|---|---|---|---|---|
+| уме́ю | уме́ешь | уме́ет | уме́ем | уме́ете | уме́ют |
+
+È regolare, come **знать**: l'accento resta sempre sulla **е**.
 - **Я уме́ю пла́вать.** — So nuotare.
 - **Она́ уме́ет гото́вить.** — Sa cucinare.
 
